@@ -13,7 +13,7 @@
     <p class="pieza__antetitulo"><a href="index.html#{{ p.seccion }}">{{ p.nombre_seccion }}</a> · {{ p.nombre_tipo }}</p>
     <h1 class="pieza__titulo">{{ p.titulo }}</h1>
     <p class="pieza__entrada">{{ p.entrada }}</p>
-    <p class="pieza__meta">{{ p.minutos|round(1) }} min de lectura · Edición del {{ ed.fecha_larga }}</p>
+    <p class="pieza__meta">{{ p.minutos|min }} de lectura · Edición del {{ ed.fecha_larga }}</p>
   </header>
   {% with img = p.imagen, clase = "pieza__imagen" %}{% include "_imagen.html" %}{% endwith %}
   <div class="pieza__cuerpo">

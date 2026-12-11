@@ -139,3 +139,23 @@ def test_navegacion_entre_piezas(ediciones, salida):
     construir_sitio(ediciones, salida)
     html = leer(salida / "2026-12-14" / "eco-1.html")
     assert 'href="eco-2.html"' in html  # siguiente pieza
+
+
+def test_minigrafico_aparece_si_el_dato_trae_serie(ediciones, salida):
+    construir_sitio(ediciones, salida)
+    html = leer(salida / "index.html")
+    franja = html[html.index('class="datos"'):html.index("</section>")]
+    dolar = franja[franja.index("Dólar"):]
+    dolar = dolar[:dolar.index("</li>")]
+    assert '<svg class="minigrafico' in dolar
+    uf = franja[franja.index(">UF<"):]
+    uf = uf[:uf.index("</li>")]
+    assert "<svg" not in uf
+
+
+def test_minutos_se_muestran_enteros_y_en_espanol(ediciones, salida):
+    construir_sitio(ediciones, salida)
+    html = leer(salida / "index.html")
+    assert "0.5" not in html and "0,5 min" not in html
+    emp2 = html[html.index("Título de prueba emp-2"):]
+    assert "1 min de lectura" in emp2[:300]

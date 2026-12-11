@@ -16,6 +16,7 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from gaceta.graficos import minigrafico
 from gaceta.validar import SECCIONES, validar_edicion
 
 RAIZ_REPO = Path(__file__).resolve().parent.parent
@@ -74,6 +75,11 @@ def fecha_cabecera(iso: str) -> str:
 def formato_numero(valor: float, dec: int = 2) -> str:
     s = f"{abs(valor):,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
     return ("-" if valor < 0 else "") + s
+
+
+def minutos_lectura(m: float) -> str:
+    """Minutos de lectura como entero, mínimo 1: 0.5 → '1 min'."""
+    return f"{max(1, round(m))} min"
 
 
 def presentar_dato(d: dict) -> dict:
@@ -194,6 +200,8 @@ def preparar(ed: dict, dir_ediciones: Path) -> dict:
 def _entorno() -> Environment:
     env = Environment(loader=FileSystemLoader(PLANTILLAS), autoescape=select_autoescape(default=True),
                       trim_blocks=True, lstrip_blocks=True)
+    env.globals["minigrafico"] = minigrafico
+    env.filters["min"] = minutos_lectura
     return env
 
 

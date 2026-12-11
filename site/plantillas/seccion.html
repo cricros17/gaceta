@@ -2,7 +2,7 @@
 <section class="seccion seccion--{{ s.clave }}" id="{{ s.clave }}" aria-labelledby="t-{{ s.clave }}">
   <header class="seccion__cabecera">
     <h2 class="seccion__titulo" id="t-{{ s.clave }}">{{ s.nombre }}</h2>
-    <span class="seccion__min">{{ s.minutos|round|int }} min</span>
+    <span class="seccion__min">{{ s.minutos|min }}</span>
   </header>
   <ol class="seccion__piezas">
   {% for p in s.piezas %}
@@ -13,7 +13,7 @@
         {% if p.tipo in ("caso", "historia") or loop.first %}
         <p class="item__entrada">{{ p.entrada }}</p>
         {% endif %}
-        <span class="item__min">{{ p.minutos|round(1) }} min de lectura</span>
+        <span class="item__min">{{ p.minutos|min }} de lectura</span>
       </a>
     </li>
   {% endfor %}
