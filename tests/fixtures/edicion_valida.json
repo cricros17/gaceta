@@ -1,0 +1,209 @@
+{
+  "fecha": "2026-12-14",
+  "datos": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 950.12,
+      "variacion": -0.4,
+      "unidad": "CLP",
+      "fecha_dato": "2026-12-14",
+      "fuente": "Banco Central de Chile",
+      "serie": [
+        955,
+        953,
+        951,
+        950.12
+      ]
+    },
+    {
+      "nombre": "UF",
+      "valor": 40000.5,
+      "variacion": 0.01,
+      "unidad": "CLP",
+      "fecha_dato": "2026-12-14",
+      "fuente": "Banco Central de Chile"
+    },
+    {
+      "nombre": "IPSA",
+      "valor": 8000.0,
+      "variacion": 0.5,
+      "unidad": "pts",
+      "fecha_dato": "2026-12-12",
+      "fuente": "Bolsa de Santiago"
+    },
+    {
+      "nombre": "Cobre",
+      "valor": 4.5,
+      "variacion": 1.2,
+      "unidad": "USD/lb",
+      "fecha_dato": "2026-12-12",
+      "fuente": "Cochilco"
+    },
+    {
+      "nombre": "IPC",
+      "valor": 0.3,
+      "variacion": null,
+      "unidad": "% mensual",
+      "periodo": "noviembre 2026",
+      "fecha_dato": "2026-11",
+      "fuente": "INE"
+    },
+    {
+      "nombre": "TPM",
+      "valor": 4.5,
+      "variacion": 0,
+      "unidad": "%",
+      "fecha_dato": "2026-12-14",
+      "fuente": "Banco Central de Chile"
+    },
+    {
+      "nombre": "S&P 500",
+      "valor": null,
+      "variacion": null,
+      "fecha_dato": "",
+      "fuente": ""
+    },
+    {
+      "nombre": "Brent",
+      "valor": 70.1,
+      "variacion": -0.8,
+      "unidad": "USD/barril",
+      "fecha_dato": "2026-12-12",
+      "fuente": "EIA"
+    }
+  ],
+  "titular": {
+    "titulo": "Titular de prueba",
+    "bajada": "Bajada de prueba en dos líneas.",
+    "pieza_id": "eco-1",
+    "imagen": {
+      "tipo": "ilustracion",
+      "archivo": "img/2026-12-14/ilustracion.svg",
+      "credito": "La Gaceta",
+      "licencia": "",
+      "alt": "Ilustración de prueba"
+    }
+  },
+  "secciones": {
+    "economia": [
+      {
+        "id": "eco-1",
+        "tipo": "noticia",
+        "titulo": "Título de prueba eco-1",
+        "entrada": "Entrada de prueba con gancho.",
+        "cuerpo": "Primer párrafo de prueba.\n\nSegundo párrafo de prueba.",
+        "minutos": 3,
+        "imagen": {
+          "tipo": "grafico",
+          "archivo": "img/2026-12-14/grafico.svg",
+          "credito": "La Gaceta",
+          "licencia": "",
+          "alt": "Gráfico de prueba"
+        },
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://www.bcentral.cl/",
+            "fecha": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "eco-2",
+        "tipo": "breve",
+        "titulo": "Título de prueba eco-2",
+        "entrada": "Entrada de prueba con gancho.",
+        "cuerpo": "Primer párrafo de prueba.\n\nSegundo párrafo de prueba.",
+        "minutos": 1,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://www.bcentral.cl/",
+            "fecha": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "organizacion": [
+      {
+        "id": "org-1",
+        "tipo": "caso",
+        "titulo": "Título de prueba org-1",
+        "entrada": "Entrada de prueba con gancho.",
+        "cuerpo": "Primer párrafo de prueba.\n\nSegundo párrafo de prueba.",
+        "minutos": 5,
+        "imagen": {
+          "tipo": "ilustracion",
+          "archivo": "img/2026-12-14/ilustracion.svg",
+          "credito": "La Gaceta",
+          "licencia": "",
+          "alt": "Ilustración de prueba"
+        },
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://www.bcentral.cl/",
+            "fecha": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "org-2",
+        "tipo": "noticia",
+        "titulo": "Título de prueba org-2",
+        "entrada": "Entrada de prueba con gancho.",
+        "cuerpo": "Primer párrafo de prueba.\n\nSegundo párrafo de prueba.",
+        "minutos": 2,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://www.bcentral.cl/",
+            "fecha": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "emprendimiento": [
+      {
+        "id": "emp-1",
+        "tipo": "historia",
+        "titulo": "Título de prueba emp-1",
+        "entrada": "Entrada de prueba con gancho.",
+        "cuerpo": "Primer párrafo de prueba.\n\nSegundo párrafo de prueba.",
+        "minutos": 1,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://www.bcentral.cl/",
+            "fecha": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "emp-2",
+        "tipo": "breve",
+        "titulo": "Título de prueba emp-2",
+        "entrada": "Entrada de prueba con gancho.",
+        "cuerpo": "Primer párrafo de prueba.\n\nSegundo párrafo de prueba.",
+        "minutos": 0.5,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://www.bcentral.cl/",
+            "fecha": "2026-12-14"
+          }
+        ]
+      }
+    ]
+  },
+  "para_pensar": "¿Pregunta de prueba?",
+  "fe_de_erratas": [],
+  "verificacion": {
+    "piezas_descartadas": 0,
+    "notas": "Fixture de prueba."
+  }
+}
