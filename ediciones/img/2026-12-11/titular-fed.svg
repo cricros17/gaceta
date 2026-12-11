@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Una escalera que sube junto a una línea de mercado que cae">
+  <defs><pattern id="trama" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#1B2430" opacity=".12"/></pattern></defs>
+  <rect width="1600" height="900" fill="#DDE3DC"/>
+  <rect width="1600" height="900" fill="url(#trama)"/>
+  <!-- escalera de tasas: sube -->
+  <path d="M120 760 H380 V640 H560 V520 H740 V400 H920 V280 H1100 V900 H120 Z" fill="#1B2430"/>
+  <rect x="920" y="250" width="180" height="30" fill="#A9562B"/>
+  <!-- mercado: cae -->
+  <polyline points="160,300 330,260 470,330 620,310 780,450 930,520 1100,640 1280,700 1480,820" fill="none" stroke="#1F6F5F" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="1480" cy="820" r="30" fill="#B03A2E"/>
+  <!-- sol de cobre -->
+  <circle cx="1330" cy="230" r="120" fill="#A9562B"/>
+</svg>

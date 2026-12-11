@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Balsas jaula circulares en un fiordo austral, con montañas al fondo">
+  <defs><pattern id="trama" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#1B2430" opacity=".10"/></pattern></defs>
+  <rect width="1600" height="900" fill="#DDE3DC"/>
+  <rect width="1600" height="520" fill="url(#trama)"/>
+  <!-- sol bajo de cobre -->
+  <circle cx="1390" cy="200" r="100" fill="#A9562B"/>
+  <!-- montañas -->
+  <path d="M0 520 L220 260 L380 420 L560 180 L780 470 L940 300 L1120 520 Z" fill="#1F6F5F"/>
+  <path d="M900 520 L1180 330 L1380 470 L1600 290 V520 Z" fill="#4E8C7E"/>
+  <path d="M560 180 L620 260 L590 250 L560 280 L530 250 L500 260 Z" fill="#FAFAF7"/>
+  <!-- agua -->
+  <rect y="520" width="1600" height="380" fill="#1B2430"/>
+  <rect y="520" width="1600" height="6" fill="#A9562B" opacity=".6"/>
+  <!-- balsas jaula -->
+  <g fill="none" stroke="#FAFAF7" stroke-width="10">
+    <ellipse cx="380" cy="700" rx="150" ry="42"/>
+    <ellipse cx="760" cy="700" rx="150" ry="42"/>
+    <ellipse cx="1140" cy="700" rx="150" ry="42"/>
+    <ellipse cx="570" cy="810" rx="150" ry="42" opacity=".6"/>
+    <ellipse cx="950" cy="810" rx="150" ry="42" opacity=".6"/>
+  </g>
+  <g fill="#FAFAF7"><rect x="372" y="640" width="16" height="60"/><rect x="752" y="640" width="16" height="60"/><rect x="1132" y="640" width="16" height="60"/></g>
+</svg>

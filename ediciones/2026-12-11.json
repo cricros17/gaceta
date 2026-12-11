@@ -1,0 +1,291 @@
+{
+  "fecha": "2026-12-11",
+  "datos": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1029.09,
+      "variacion": 0.48,
+      "variacion_unidad": "%",
+      "unidad": "CLP",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Banco Central de Chile",
+      "serie": [
+        1024.18,
+        1029.09
+      ]
+    },
+    {
+      "nombre": "UF",
+      "valor": 41509.95,
+      "variacion": null,
+      "unidad": "CLP",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Banco Central de Chile"
+    },
+    {
+      "nombre": "IPSA",
+      "valor": 10681.96,
+      "variacion": -1.38,
+      "variacion_unidad": "%",
+      "unidad": "pts",
+      "fecha_dato": "2026-12-10",
+      "fuente": "Bolsa de Santiago, vía La Tercera y Emol"
+    },
+    {
+      "nombre": "Cobre",
+      "valor": 5.57,
+      "variacion": null,
+      "unidad": "US$/lb",
+      "fecha_dato": "2026-12-10",
+      "fuente": "Cochilco (Bolsa de Metales de Londres)"
+    },
+    {
+      "nombre": "IPC",
+      "valor": 0.6,
+      "variacion": null,
+      "unidad": "% mensual",
+      "periodo": "noviembre 2026",
+      "fecha_dato": "2026-11",
+      "fuente": "INE"
+    },
+    {
+      "nombre": "TPM",
+      "valor": 4.5,
+      "variacion": 0,
+      "variacion_unidad": "pb",
+      "unidad": "%",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Banco Central de Chile"
+    },
+    {
+      "nombre": "S&P 500",
+      "valor": 7046.57,
+      "variacion": -2.91,
+      "variacion_unidad": "%",
+      "unidad": "pts",
+      "fecha_dato": "2026-12-10",
+      "fuente": "AP"
+    },
+    {
+      "nombre": "Brent",
+      "valor": null,
+      "variacion": null,
+      "fecha_dato": "",
+      "fuente": ""
+    }
+  ],
+  "titular": {
+    "titulo": "La Fed sube su tasa y deja al peso chileno contra las cuerdas",
+    "bajada": "La Reserva Federal subió su tasa a entre 4% y 4,25% y anticipó más alzas para 2027. Al día siguiente, las bolsas cayeron y el dólar superó los $1.030 en Chile, a cinco días de que el Banco Central decida.",
+    "pieza_id": "eco-fed-sube-tasa",
+    "imagen": {
+      "tipo": "ilustracion",
+      "archivo": "img/2026-12-11/titular-fed.svg",
+      "credito": "Ilustración: La Gaceta",
+      "licencia": "",
+      "alt": "Ilustración: una escalera oscura que sube junto a una línea verde que cae hacia un punto rojo."
+    }
+  },
+  "secciones": {
+    "economia": [
+      {
+        "id": "eco-fed-sube-tasa",
+        "tipo": "noticia",
+        "titulo": "La Fed sube su tasa y las bolsas pagan la cuenta",
+        "entrada": "Kevin Warsh tenía dos presiones encima: una inflación que no cede y un presidente que pedía bajar las tasas. El miércoles 9 eligió pelear contra la primera. El jueves 10, los mercados de medio mundo le respondieron.",
+        "cuerpo": "La Reserva Federal de Estados Unidos (la Fed, el banco central que fija el costo del dinero en dólares) subió su tasa de referencia en 0,25 puntos porcentuales, al rango de 4% a 4,25%. Es el segundo aumento de 2026 y la votación fue unánime: 12 a 0. En su comunicado, el comité justificó la decisión en que la inflación sigue elevada y en su objetivo de devolverla a la meta de 2%.\n\nEl alza ya estaba descontada. Lo que sorprendió fue lo que viene: nueve integrantes del comité proyectan dos alzas más en 2027 y ocho, al menos tres, según CNBC. En la conferencia de prensa, Warsh defendió que la Fed decide con independencia, en una semana en que la prensa reportó que el presidente Donald Trump había pedido bajar las tasas.\n\n## El jueves negro\n\nAl día siguiente se conoció que los precios al consumidor en Estados Unidos estaban en noviembre 3,7% más altos que un año antes, según AP, una cifra en línea con lo esperado. Pero con una Fed que ya promete más alzas, el dato bastó para que los inversionistas vendieran. El S&P 500 cayó 2,91% y cerró en 7.046,57 puntos. El Dow Jones perdió 3,13%, unos 1.587 puntos, y el Nasdaq cedió 3,03%. Aun así, el S&P 500 seguía 2,9% arriba en el año al cierre del jueves.\n\nEn Santiago, el IPSA cayó 1,38% y cerró el jueves en 10.681,96 puntos. El dólar subió $16,85 en la jornada y marcaba $1.038,15 al cierre de edición de La Tercera. El dólar observado que publicó el Banco Central para el viernes 11, que promedia las operaciones del día anterior, quedó en $1.029,09, frente a $1.024,18 del día previo.\n\nLa razón es mecánica: cuando la Fed sube su tasa, los activos en dólares pagan más y parte del dinero sale de mercados emergentes como Chile. Menos demanda por pesos significa un peso más débil, y un dólar más caro encarece la bencina, los insumos importados y los viajes.\n\nLo que viene: el Banco Central de Chile decide su tasa el martes 15 de diciembre, con este dólar y con una inflación local que también sorprendió (ver nota siguiente).",
+        "minutos": 2,
+        "imagen": {
+          "tipo": "grafico",
+          "archivo": "img/2026-12-11/eco-fed-bolsas.svg",
+          "credito": "Gráfico: La Gaceta con datos de AP, La Tercera y Emol",
+          "licencia": "",
+          "alt": "Gráfico de barras: el jueves 10 de diciembre el Dow Jones cayó 3,13%, el Nasdaq 3,03%, el S&P 500 2,91% y el IPSA 1,38%."
+        },
+        "fuentes": [
+          {
+            "medio": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+            "fecha": "2026-12-09"
+          },
+          {
+            "medio": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+            "fecha": "2026-12-09"
+          },
+          {
+            "medio": "El Financiero (México)",
+            "url": "https://www.elfinanciero.com.mx/economia/2026/12/09/tasa-de-la-fed-en-cuanto-quedo-hoy-9-de-diciembre/",
+            "fecha": "2026-12-09"
+          },
+          {
+            "medio": "AP, vía Spectrum News",
+            "url": "https://spectrumlocalnews.com/nc/triad/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "La Tercera (Pulso), IPSA",
+            "url": "https://www.latercera.com/pulso/noticia/wall-street-cae-tras-alza-de-tasas-fed-dato-de-inflacion/",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "Emol",
+            "url": "https://www.emol.com/noticias/Economia/2026/12/10/1219644/desplome-tecnologicas-wall-street-ipsa.html",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "La Tercera (Pulso), dólar",
+            "url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-10-de-diciembre-de-2026/",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://si3.bcentral.cl/indicadoressiete/secure/indicadoresdiarios.aspx",
+            "fecha": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "eco-ipc-noviembre",
+        "tipo": "noticia",
+        "titulo": "La inflación de noviembre le complica al Banco Central su última decisión del año",
+        "entrada": "El Banco Central llega a su última reunión del año con un problema doble: los precios subieron 0,6% en noviembre y el dólar acaba de saltar sobre los $1.030. El martes 15 tiene que decidir si eso basta para mover la tasa.",
+        "cuerpo": "El IPC de noviembre, publicado por el INE el lunes 7 de diciembre, subió 0,6% en el mes. Con eso, la inflación acumula 5,0% en lo que va de 2026 y 4,8% en doce meses. Es bastante más que la meta del Banco Central, que busca una inflación de 3% anual.\n\nLo que más empujó fue el transporte, que subió 1,1%, y vivienda y servicios básicos, con 0,7%. Entre los productos con más peso estuvieron la bencina, la carne y el gas licuado. Según el INE, la gasolina acumula un alza de 29,3% entre enero y noviembre.\n\nHay un matiz importante. El IPC sin volátiles, que deja fuera los precios que más saltan de un mes a otro para mostrar la tendencia de fondo, subió 0,3%. Es decir, buena parte del golpe viene de la energía, aunque la presión no se limita a ella.\n\n## La disyuntiva del martes\n\nLa herramienta del Banco Central es la Tasa de Política Monetaria (TPM), la tasa a la que les presta a los bancos y que termina moviendo el costo de los créditos de personas y empresas. Hoy está en 4,5%, donde el consejo la dejó por unanimidad en su reunión anterior.\n\nSubirla ayudaría a frenar los precios y a sostener el peso frente a una Fed que encarece el dólar. Pero también enfría el crédito y la actividad. Pese al IPC alto, los analistas consultados por la prensa proyectan que el consejo mantendrá la tasa en 4,5%, según The Clinic.\n\nLas fechas a mirar: el martes 15, desde las 18:00, el Banco Central publica su decisión. El miércoles 16 presenta el Informe de Política Monetaria (IPoM), el documento trimestral donde explica cómo ve la economía y hacia dónde cree que irán la inflación y la tasa.",
+        "minutos": 1.5,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "INE",
+            "url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
+            "fecha": "2026-12-07"
+          },
+          {
+            "medio": "The Clinic",
+            "url": "https://www.theclinic.cl/2026/12/07/pese-a-la-elevada-inflacion-analistas-proyectan-que-el-banco-central-mantendra-tasas-de-interes-en-reunion-de-diciembre",
+            "fecha": "2026-12-07"
+          },
+          {
+            "medio": "Duplos",
+            "url": "https://duplos.cl/actualidad/banco-central-chile-cuando-proxima-decision-tasa-diciembre-ipom-rosanna-costa/289837/2026/12/03/",
+            "fecha": "2026-12-03"
+          }
+        ]
+      },
+      {
+        "id": "eco-cobre-semana",
+        "tipo": "breve",
+        "titulo": "El cobre repunta, pero sigue bajo su promedio del año",
+        "entrada": "El jueves 10, el cobre se transó a US$ 5,57 la libra en la Bolsa de Metales de Londres, según Cochilco.",
+        "cuerpo": "La cifra queda cerca de 9% por debajo del promedio de 2026, que según Cochilco va en US$ 6,11 la libra, 36,8% más que a igual fecha de 2025. La comisión atribuyó el repunte de la semana a compras de fabricantes chinos, y apuntó al dólar más fuerte y a las dudas sobre el financiamiento de nuevos centros de datos como factores de presión.\n\nPara Chile el precio importa dos veces: el cobre es su principal exportación y una fuente relevante de ingresos fiscales. Cuando baja, además, el peso tiende a debilitarse.",
+        "minutos": 0.5,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Cochilco",
+            "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-7-al-11-de-diciembre-de-2026/",
+            "fecha": "2026-12-11"
+          }
+        ]
+      }
+    ],
+    "organizacion": [
+      {
+        "id": "org-nova-austral",
+        "tipo": "caso",
+        "titulo": "Nova Austral contrata a un especialista en reestructuraciones para su nueva etapa",
+        "entrada": "Durante casi dos años y medio, el futuro de Nova Austral no se decidió en sus centros de cultivo de Magallanes, sino en tribunales. Ahora que la salmonera evitó la quiebra, su directorio tomó la decisión siguiente: quién la va a dirigir.",
+        "cuerpo": "El elegido es Gino Manríquez Ossandón, ingeniero comercial de la Universidad Católica con un MBA en finanzas. Entrará a la compañía el 1 de enero de 2027, trabajará dos meses junto al gerente general interino, Anton Felmer, y asumirá el cargo el 1 de marzo, según informó la empresa el 10 de diciembre. Su currículum explica la apuesta: conoce la industria del salmón, donde trabajó en Australis Seafoods y Multi X, y conoce algo menos común, que es dirigir una empresa en plena reestructuración.\n\nEse segundo punto es la clave del caso. Nova Austral ya no es la empresa que era: su deuda se reestructuró y el control pasó a sus principales acreedores. El directorio, presidido por César Barros, no buscó solo a alguien que sepa criar salmones. Buscó a alguien que sepa operar bajo la mirada de quienes ahora son, a la vez, dueños y acreedores.\n\n## Cómo se llegó aquí\n\nLos problemas empezaron antes de la crisis financiera. En 2019 y 2020, Sernapesca investigó a la compañía por informar menos mortalidad de peces que la real en sus centros de Magallanes. Según un informe del servicio citado por Radio Porvenir en julio de 2020, la mortalidad no declarada superó los dos millones de salmones, lo que le permitió cosechar 7.208 toneladas adicionales.\n\nA eso se sumaron mortalidades masivas que redujeron la biomasa, la salida obligada de centros ubicados en áreas protegidas y el acceso cada vez más difícil a financiamiento. A fines de junio de 2023, la salmonera, entonces controlada por el fondo noruego Altor, pidió su reorganización judicial ante el Juzgado de Letras y Garantía de Porvenir, según Emol. Sus deudas rondaban los US$ 559 millones, según El Pingüino.\n\nEl primer acuerdo con los acreedores no resistió: algunos lo impugnaron. En 2025, la Corte Suprema acogió el reclamo de Nutreco, dueña de la productora de alimento para salmones Skretting, y ordenó a la empresa presentar una nueva propuesta, según La Prensa Austral.\n\nEl segundo plan se votó en noviembre de 2025 y obtuvo el respaldo del 93% de los acreedores, según El Pingüino. El único voto disidente fue el de Salmonífera Dalcahue. El juzgado de Porvenir lo aprobó y la empresa evitó la liquidación.\n\n## La decisión\n\nCon el plan aprobado, quedaba la pregunta de quién ejecutarlo. Nicolás Larco, gerente general por más de seis años, dejó el cargo en octubre, según Infosalmon. El directorio nombró a un interino y se tomó dos meses para elegir al reemplazo definitivo.\n\nEl nombramiento de Manríquez tiene un antecedente directo. En julio de 2014, cuando Barros presidía La Polar, el directorio de la multitienda nombró a Manríquez, que hasta entonces era su contralor, gerente general interino, según informó Diario Financiero ese mes. Barros elige ahora a alguien con quien ya administró una empresa en crisis.\n\nLa transición también dice algo. En vez de un cambio de un día para otro, el directorio fijó dos meses de traspaso con el interino. En una empresa donde la confianza de los acreedores es el activo más frágil, la continuidad pesa tanto como el nombre.\n\n## Lo que enseña\n\nCuando una empresa sale de una reorganización, cambia la pregunta que debe responder su gerente general. En una sucesión normal, el directorio busca a quien mejor diseñe y ejecute una estrategia. Aquí la estrategia ya está escrita en un plan que aprobó un juez y que votaron los acreedores: el gerente la ejecuta, no la elige. Ya no basta con producir más y mejor. Hay que cumplir un plan de pagos, rendir cuentas a dueños que llegaron a la propiedad cobrando una deuda y reconstruir la relación con un regulador que la investigó. Elegir a alguien que ya pasó por eso es una forma de comprar experiencia. También es una apuesta a que la próxima etapa se parecerá más a la de La Polar que a la de una salmonera en expansión.",
+        "minutos": 3.5,
+        "imagen": {
+          "tipo": "ilustracion",
+          "archivo": "img/2026-12-11/org-nova-austral.svg",
+          "credito": "Ilustración: La Gaceta",
+          "licencia": "",
+          "alt": "Ilustración de balsas jaula circulares en un fiordo austral, con montañas verdes y un sol de cobre."
+        },
+        "fuentes": [
+          {
+            "medio": "Infosalmon",
+            "url": "https://infosalmon.cl/nova-austral-designa-gino-manriquez-gerente-general-2027/",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "El Pingüino",
+            "url": "https://elpinguino.com/noticia/2025/11/22/tribunal-aprueba-el-nuevo-plan-de--reorganizacion-de-nova-austral-",
+            "fecha": "2025-11-22"
+          },
+          {
+            "medio": "La Prensa Austral",
+            "url": "https://laprensaaustral.cl/2025/10/01/corte-suprema-ordena-a-nova-austral-presentar-nueva-propuesta-de-acuerdo-de-reorganizacion/",
+            "fecha": "2025-10-01"
+          },
+          {
+            "medio": "Emol",
+            "url": "https://www.emol.com/noticias/Economia/2023/07/18/1101331/nova-austral-complejo-escenario-estafa.html",
+            "fecha": "2023-07-18"
+          },
+          {
+            "medio": "Radio Porvenir",
+            "url": "https://www.radioporvenir.com/2020/07/10/informe-de-2/",
+            "fecha": "2020-07-10"
+          },
+          {
+            "medio": "Diario Financiero",
+            "url": "https://www.df.cl/empresas/retail/la-polar-nombra-a-gerente-general-interino-en-reemplazo-de-patricio-lecaros",
+            "fecha": "2014-07-22"
+          }
+        ]
+      }
+    ],
+    "emprendimiento": [
+      {
+        "id": "emp-nscale-frena-campus",
+        "tipo": "noticia",
+        "titulo": "Nscale frena su campus de IA y deja al descubierto el costo de financiarla",
+        "entrada": "Construir centros de datos para inteligencia artificial requiere miles de millones de dólares por adelantado. El miércoles 9, una startup que levantaba uno de esos proyectos reconoció que no le estaba alcanzando la plata.",
+        "cuerpo": "Nscale, una empresa británica respaldada por Nvidia, anunció que iniciará un repliegue gradual de la construcción de su Monarch Compute Campus, en el condado de Mason, Virginia Occidental. La compañía atribuyó la decisión sobre todo a la estrechez de su financiamiento, negó los rumores de que vendería el campus y dijo que sigue comprometida con el proyecto, según Reuters.\n\nParte de la cobertura vinculó el campus a un compromiso de US$ 45.000 millones de Anthropic, según Yahoo Finanzas. (Anthropic es la empresa que desarrolla Claude, el sistema de inteligencia artificial con que se escribe esta gaceta.)\n\nLa decisión de frenar en vez de seguir endeudándose tuvo efectos en cadena. El jueves 10, las acciones de empresas que arriendan capacidad de cómputo, como CoreWeave, cayeron antes de la apertura. El viernes 11, Dell, proveedora de equipos, cayó 7% por su exposición a Nscale, según Reuters. El problema de fondo es cómo se arman estos proyectos: con contratos de arriendo de equipos y financiamiento de los mismos proveedores, de modo que el tropiezo de uno toca a varios.\n\nLa decisión es la de cualquier fundador cuando el dinero se encarece, aunque a otra escala: desacelerar y proteger la caja antes que comprometer más deuda. El dato a mirar es si otros desarrolladores de centros de datos anuncian pausas parecidas en las próximas semanas.",
+        "minutos": 1.5,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Reuters, vía KFGO",
+            "url": "https://kfgo.com/2026/12/11/dell-shares-slide-as-nscale-financing-woes-put-ai-data-center-project-on-hold/",
+            "fecha": "2026-12-11"
+          },
+          {
+            "medio": "Yahoo Finanzas",
+            "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html",
+            "fecha": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "id": "emp-c1do1-ronda",
+        "tipo": "noticia",
+        "titulo": "C1DO1 levanta US$ 2,5 millones y apuesta por Estados Unidos y África",
+        "entrada": "Una startup chilena que entrena habilidades prácticas con inteligencia artificial tenía 80 clientes y un solo inversionista: Duoc UC. Ahora tiene una ronda de US$ 2,5 millones y un mapa que salta de Latinoamérica a Estados Unidos y África.",
+        "cuerpo": "C1DO1 cerró una ronda de US$ 2,5 millones liderada por Invexor Venture Partners, con participación de fondos chilenos y mexicanos y de inversionistas ángeles, según Diario Financiero y Startups Latam. La operación se conoció el 4 de diciembre. Antes de esta ronda, la empresa solo había recibido US$ 400 mil de Duoc UC.\n\nSu modelo es vender licencias por alumno a instituciones de educación. Según la empresa, tiene 80 clientes, principalmente carreras de la salud y técnico-profesionales, opera en 16 países y la integran 18 personas.\n\nLa decisión interesante es a quién venderle. En vez de cobrarle a cada estudiante, C1DO1 le vende a la institución, que es la que paga y la que necesita demostrar que sus alumnos saben hacer el trabajo. Es un ciclo de venta más lento, pero cada contrato trae muchos usuarios de una vez.\n\nEl destino del dinero también es una apuesta: la empresa dice que lo usará para crecer en Estados Unidos y llegar a África, dos mercados muy distintos entre sí y lejos de su base. Las cifras de clientes y países son las que entrega la propia compañía.",
+        "minutos": 1,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Startups Latam",
+            "url": "https://startupslatam.com/c1do1-la-startup-chilena-que-entrena-habilidades-practicas-con-ia-levanta-us25-millones-liderada-por-invexor-venture-partners/",
+            "fecha": "2026-12-04"
+          },
+          {
+            "medio": "Diario Financiero",
+            "url": "https://www.df.cl/df-lab/innovacion-y-startups/startup-chilena-de-capacitacion-levanta-capital-con-invexor-para-crecer-en",
+            "fecha": "2026-12-04"
+          }
+        ]
+      }
+    ]
+  },
+  "para_pensar": "Si fueras uno de los acreedores que terminaron siendo dueños de Nova Austral, ¿qué le pedirías primero al nuevo gerente general: hacer crecer la salmonera o dejarla lista para recuperar tu plata cuanto antes? ¿Se pueden hacer las dos cosas a la vez?",
+  "fe_de_erratas": [],
+  "verificacion": {
+    "piezas_descartadas": 2,
+    "notas": "Ensayo general: edición armada la noche del viernes 11. Los indicadores son los disponibles a primera hora de ese día; algunas piezas incluyen hechos del mismo viernes, con su fecha. Se descartaron dos breves: la ronda de Karman Industries (solo una fuente informaba el monto) y la Serie A de AmFi (no se pudo confirmar la fecha de publicación de sus fuentes). En C1DO1, las fuentes coinciden en que la ronda se conoció el 4 de diciembre; esa es la fecha registrada para ambas. Brent sin dato: las cotizaciones de cierre del jueves 10 no coincidían entre fuentes. El cobre se publica sin variación porque no se pudo confirmar el cierre del miércoles 9; la UF, por la misma razón. Adm. y Org. sale con una sola pieza, el caso, después de los descartes."
+  }
+}

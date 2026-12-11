@@ -48,3 +48,14 @@ def test_cli_escribe_el_archivo(tmp_path):
     r = subprocess.run([sys.executable, "-m", "gaceta.graficos", str(spec), str(out)], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
     ET.fromstring(out.read_text(encoding="utf-8"))
+
+
+def test_grafico_respeta_decimales_y_no_monta_etiquetas_negativas():
+    svg = grafico({"tipo": "barras", "titulo": "T", "fuente": "F", "unidad": "%", "decimales": 2,
+                   "etiquetas": ["Dow Jones", "IPSA"], "valores": [-3.13, -1.38]})
+    assert "-3,13" in svg and "-1,38" in svg
+    root = ET.fromstring(svg)
+    ns = "{http://www.w3.org/2000/svg}"
+    ys_valores = [float(t.get("y")) for t in root.iter(ns + "text") if t.text in ("-3,13", "-1,38")]
+    ys_categorias = [float(t.get("y")) for t in root.iter(ns + "text") if t.text in ("Dow Jones", "IPSA")]
+    assert max(ys_valores) < min(ys_categorias) - 20

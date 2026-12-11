@@ -46,6 +46,9 @@ La lista `datos` de la edición, con un objeto por indicador, **en el orden de l
 - Ningún dato puede tener una `fecha_dato` posterior a la fecha de la edición (el validador lo rechaza).
 - No pongas en `datos` indicadores que no estén en la tabla. Si un redactor necesita otro número, lo trae él con su fuente dentro de la pieza.
 - Anota en `verificacion.notas` cualquier dato que quedó en `null` y por qué.
+- **Si no puedes abrir la página oficial** (por bloqueo de red o caída del sitio), busca la cifra publicada por el organismo en el buscador, o en dos medios independientes que la citen con la misma fecha. Si no coinciden, va `null`.
+- Para un dato sin el valor anterior verificado, publica el valor con `"variacion": null`. Nunca calcules la variación contra una cifra dudosa.
+- La edición se arma con los datos disponibles a las 06:30 de Chile: los cierres de mercado son del día hábil anterior.
 
 ## Checklist antes de entregar
 

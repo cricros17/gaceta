@@ -42,6 +42,10 @@ Una pieza que solo responde "qué pasó" está a medio escribir.
 - **No hablamos del lector.** La Gaceta trata del mundo de afuera, no de la vida ni de los proyectos de Cris.
 - **No copiamos.** Leemos a otros medios para informarnos y los citamos como fuente; escribimos con palabras propias.
 - **No inventamos.** Ni una cifra, ni una escena, ni una cita. Lo que no se puede verificar, no se publica.
+## Transparencia
+
+La Gaceta la escribe Claude, un sistema de inteligencia artificial de Anthropic. Cuando una pieza trata de Anthropic o de una empresa con la que tiene un vínculo comercial relevante, la pieza lo dice en una línea. No se ocultan conflictos de interés.
+
 
 ## El estándar
 

@@ -38,6 +38,9 @@ Además:
 - **Imágenes:** ninguna foto de prensa ni de personas reales. Toda `foto_libre` tiene crédito y licencia, y viene de Unsplash, Pexels o Wikimedia Commons. Las ilustraciones no retratan personas ni logos.
 - **Política:** borra cualquier opinión política propia que se haya colado.
 - Anota en `verificacion.notas` lo que descartaste y por qué, en una o dos líneas. Esto se publica al pie de la portada.
+- **Fecha de cada fuente:** la `fecha` de cada fuente es su fecha de publicación, vista en la propia nota. Si no puedes confirmarla, reemplaza la fuente por otra con fecha clara. Si no hay reemplazo, la pieza se cae. *(Lección del ensayo general: se descartó una breve por esto.)*
+- **Minutos:** recalcula los `minutos` de cada pieza con la fórmula de palabras dividido por 200. Los redactores tienden a inflarlos.
+- **Transparencia:** si una pieza trata de Anthropic (la empresa que desarrolla Claude) o de una empresa vinculada a ella, debe decirlo en una línea dentro de la pieza.
 
 ## Checklist antes de entregar
 
