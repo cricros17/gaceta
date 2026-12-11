@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block titulo %}{{ p.titulo }} · La Gaceta{% endblock %}
+{% block clase_body %}pagina-pieza seccion--{{ p.seccion }}{% endblock %}
+{% block cabecera %}
+<header class="barra">
+  <a class="barra__nombre" href="index.html">La Gaceta</a>
+  <span class="barra__fecha"><time datetime="{{ ed.fecha }}">{{ ed.fecha_cabecera }}</time></span>
+</header>
+{% endblock %}
+{% block contenido %}
+<article class="pieza pieza--{{ p.tipo }}">
+  <header class="pieza__cabecera">
+    <p class="pieza__antetitulo"><a href="index.html#{{ p.seccion }}">{{ p.nombre_seccion }}</a> · {{ p.nombre_tipo }}</p>
+    <h1 class="pieza__titulo">{{ p.titulo }}</h1>
+    <p class="pieza__entrada">{{ p.entrada }}</p>
+    <p class="pieza__meta">{{ p.minutos|round(1) }} min de lectura · Edición del {{ ed.fecha_larga }}</p>
+  </header>
+  {% with img = p.imagen, clase = "pieza__imagen" %}{% include "_imagen.html" %}{% endwith %}
+  <div class="pieza__cuerpo">
+  {% for b in p.bloques %}
+    {% if b.tipo == "intertitulo" %}<h2>{{ b.texto }}</h2>{% else %}<p>{{ b.texto }}</p>{% endif %}
+  {% endfor %}
+  </div>
+  <footer class="fuentes">
+    <h2 class="fuentes__titulo">Fuentes</h2>
+    <ul>
+    {% for f in p.fuentes %}
+      <li><a href="{{ f.url }}" rel="noopener noreferrer" target="_blank">{{ f.medio }}</a> · {{ f.fecha_corta }}</li>
+    {% endfor %}
+    </ul>
+  </footer>
+</article>
+<nav class="navegacion" aria-label="Seguir leyendo">
+  {% if p.anterior %}<a class="navegacion__ant" href="{{ p.anterior.id }}.html"><span>Anterior</span>{{ p.anterior.titulo }}</a>{% else %}<span></span>{% endif %}
+  {% if p.siguiente %}<a class="navegacion__sig" href="{{ p.siguiente.id }}.html"><span>Siguiente · {{ p.siguiente.nombre_seccion }}</span>{{ p.siguiente.titulo }}</a>{% else %}<a class="navegacion__sig" href="index.html#t-pensar"><span>Para cerrar</span>Para pensar</a>{% endif %}
+</nav>
+<p class="navegacion__progreso">{{ p.n }} de {{ p.total }} · <a href="index.html">Volver a la portada</a></p>
+{% endblock %}

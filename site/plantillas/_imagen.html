@@ -1,0 +1,15 @@
+{# Figura. Espera: img (con .existe), raiz, clase #}
+{% if img %}
+<figure class="figura figura--{{ img.tipo }} {{ clase|default('') }}">
+  {% if img.existe %}
+  <img src="{{ raiz }}{{ img.archivo }}" alt="{{ img.alt }}" loading="lazy" decoding="async">
+  {% else %}
+  <div class="figura__ausente" role="img" aria-label="{{ img.alt }}"><span>{{ img.alt }}</span></div>
+  {% endif %}
+  {% if img.tipo == "foto_libre" %}
+  <figcaption class="figura__credito">Foto: {{ img.credito }} · {{ img.licencia }}</figcaption>
+  {% elif img.tipo == "grafico" and img.credito %}
+  <figcaption class="figura__credito">{{ img.credito }}</figcaption>
+  {% endif %}
+</figure>
+{% endif %}

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block titulo %}{% if ed %}La Gaceta · {{ ed.fecha_larga }}{% else %}La Gaceta{% endif %}{% endblock %}
+{% block clase_body %}pagina-portada{% endblock %}
+{% block cabecera %}
+<header class="cabecera">
+  <p class="cabecera__fecha">{% if ed %}<time datetime="{{ ed.fecha }}">{{ ed.fecha_larga }}</time>{% endif %}</p>
+  <h1 class="cabecera__nombre"><a href="{{ raiz }}index.html">La Gaceta</a></h1>
+  <p class="cabecera__lema">Economía · Organización · Emprendimiento</p>
+  {% if ed %}<p class="cabecera__lectura">Edición de {{ ed.minutos }} minutos</p>{% endif %}
+</header>
+{% endblock %}
+{% block contenido %}
+{% if not ed %}
+<section class="aviso"><p>Aún no hay ediciones publicadas.</p></section>
+{% else %}
+<section class="datos" aria-label="Datos del día">
+  <h2 class="datos__titulo">Datos del día</h2>
+  <ul class="datos__lista">
+  {% for d in ed.datos %}
+    <li class="dato dato--{{ d.tendencia }}{% if d.sin_dato %} dato--sin{% endif %}">
+      <span class="dato__nombre" title="{{ d.nombre }}">{{ d.corto }}</span>
+      {% if d.sin_dato %}
+      <span class="dato__valor">sin dato</span>
+      {% else %}
+      <span class="dato__valor">{{ d.valor }}</span>
+      {% if d.variacion %}<span class="dato__var"><span aria-hidden="true">{% if d.tendencia == "sube" %}▲{% elif d.tendencia == "baja" %}▼{% else %}■{% endif %}</span> {{ d.variacion }}</span>{% endif %}
+      <span class="dato__fecha">{% if d.periodo %}{{ d.periodo }}{% else %}{{ d.fecha }}{% endif %}</span>
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+  <p class="datos__fuentes">Fuentes: {% for f in ed.datos|map(attribute="fuente")|select|unique %}{{ f }}{% if not loop.last %} · {% endif %}{% endfor %}. Cada dato indica su fecha.</p>
+</section>
+
+<article class="titular">
+  {% with img = ed.titular.imagen, clase = "titular__imagen" %}{% include "_imagen.html" %}{% endwith %}
+  <p class="titular__seccion">{{ ed.titular.pieza.nombre_seccion }}</p>
+  <h2 class="titular__titulo"><a href="{{ base_ed }}{{ ed.titular.pieza_id }}.html">{{ ed.titular.titulo }}</a></h2>
+  <p class="titular__bajada">{{ ed.titular.bajada }}</p>
+  <a class="titular__leer" href="{{ base_ed }}{{ ed.titular.pieza_id }}.html">Leer · {{ ed.titular.pieza.minutos|round(1) }} min</a>
+</article>
+
+<nav class="indice" aria-label="Secciones">
+  {% for s in ed.secciones %}<a href="#{{ s.clave }}">{{ s.corto }}</a>{% endfor %}
+</nav>
+
+<div class="secciones">
+{% for s in ed.secciones %}
+  {% include "seccion.html" %}
+{% endfor %}
+</div>
+
+<aside class="pensar" aria-labelledby="t-pensar">
+  <h2 class="pensar__titulo" id="t-pensar">Para pensar</h2>
+  <p class="pensar__pregunta">{{ ed.para_pensar }}</p>
+</aside>
+
+{% if ed.fe_de_erratas %}
+<aside class="erratas">
+  <h2 class="erratas__titulo">Fe de erratas</h2>
+  <ul>{% for e in ed.fe_de_erratas %}<li>{{ e }}</li>{% endfor %}</ul>
+</aside>
+{% endif %}
+
+<p class="verificacion">Verificación: {{ ed.verificacion.piezas_descartadas }} pieza(s) descartada(s) por no pasar la revisión.{% if ed.verificacion.notas %} {{ ed.verificacion.notas }}{% endif %}</p>
+{% endif %}
+{% endblock %}

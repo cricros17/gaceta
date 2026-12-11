@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block titulo %}Archivo · La Gaceta{% endblock %}
+{% block clase_body %}pagina-archivo{% endblock %}
+{% block cabecera %}
+<header class="barra">
+  <a class="barra__nombre" href="index.html">La Gaceta</a>
+  <span class="barra__fecha">Archivo</span>
+</header>
+{% endblock %}
+{% block contenido %}
+<section class="archivo">
+  <h1 class="archivo__titulo">Ediciones anteriores</h1>
+  {% if not ediciones %}<p>Aún no hay ediciones.</p>{% endif %}
+  <ol class="archivo__lista">
+  {% for ed in ediciones %}
+    <li><a href="{{ ed.fecha }}/index.html"><time datetime="{{ ed.fecha }}">{{ ed.fecha_larga }}</time><strong>{{ ed.titular.titulo }}</strong></a></li>
+  {% endfor %}
+  </ol>
+</section>
+{% endblock %}
