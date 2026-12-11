@@ -1,0 +1,78 @@
+name: Publicar La Gaceta
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    outputs:
+      edicion_valida: ${{ steps.validar.outcome == 'success' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Pruebas
+        run: pytest -q
+
+      - name: Validar la edición más reciente
+        id: validar
+        continue-on-error: true
+        run: |
+          ultima=$(ls ediciones/*.json | sort | tail -n 1)
+          echo "Validando $ultima"
+          python -m gaceta.validar "$ultima"
+
+      - name: Construir el sitio
+        run: python -m gaceta.construir
+
+      - uses: actions/configure-pages@v5
+        if: github.event_name != 'pull_request'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: public
+
+
+  publicar:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  # Si la edición más nueva no valida, el sitio igual se publica con la última
+  # edición válida (el generador salta las inválidas), pero esta alerta deja
+  # la Action en rojo para que se note.
+  avisar:
+    needs: construir
+    if: needs.construir.outputs.edicion_valida == 'false'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::La edición más reciente no pasó el validador. La web sigue mostrando la última edición válida."
+          exit 1
