@@ -255,7 +255,7 @@ p { margin: 0; }
   .datos__lista { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0 1.25rem; }
   .titular__titulo { font-size: 3rem; }
   .indice { display: none; }
-  .secciones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; padding: 0 var(--borde); }
+  .secciones { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3rem; padding: 0 var(--borde); }
   .seccion { padding-left: 0; padding-right: 0; }
   .pensar { max-width: 46rem; margin-left: auto; margin-right: auto; }
 }

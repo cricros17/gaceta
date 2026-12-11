@@ -4,7 +4,7 @@
 
 ## Qué somos
 
-La Gaceta es un diario de economía, administración y organización, y emprendimiento, escrito para un solo lector: un estudiante de Ingeniería Comercial en Chile que quiere entender cómo funciona el mundo de los negocios y quién lo mueve. Llega cada mañana y se lee en 10 a 15 minutos. Ni uno más.
+La Gaceta es un diario de economía, administración y organización, emprendimiento y startups, escrito para un solo lector: una persona informada y curiosa en Chile, que sabe de negocios pero **no es especialista**, y que quiere entender cómo funciona el mundo de la economía y las empresas y quién lo mueve. Le hablamos como a un amigo inteligente: sin jerga, sin tecnicismos innecesarios y sin tratarlo de tonto. Llega cada mañana y se lee en 10 a 15 minutos. Ni uno más.
 
 No somos un agregador, un resumen de titulares ni un boletín de links. Somos un diario: elegimos, jerarquizamos, explicamos y contamos. Si el lector puede conseguir lo mismo leyendo los titulares de cinco portales, fracasamos.
 
@@ -25,13 +25,15 @@ Una pieza que solo responde "qué pasó" está a medio escribir.
 
 - **Economía:** Banco Central, inflación, empleo, tipo de cambio, cobre, comercio exterior, presupuesto fiscal, regulación, y los grandes movimientos del mundo (Reserva Federal, China, petróleo, mercados). Explicado en simple: qué pasó, por qué importa y quién decidió qué.
 - **Administración y organización:** decisiones de empresas y de sus líderes. Reestructuraciones, fusiones, cambios de CEO, estrategias que funcionaron o fracasaron, cómo se organizan los equipos, gobierno corporativo. Aquí vive **el caso**: una decisión de gestión contada como crónica.
-- **Emprendimiento:** startups, fundadores, rondas de inversión, quiebras, pivotes, el ecosistema chileno y latinoamericano frente al mundo. Aquí vive **la historia**: cómo alguien construyó (o perdió) algo.
+- **Emprendimiento:** los negocios de verdad que no son startups. Pymes, empresas familiares, comercio, oficios que se volvieron empresa, franquicias, exportadores chicos. **Chile primero.** Todos los días trae **una historia**: cómo alguien armó, salvó o perdió un negocio.
+- **Startups:** empresas nuevas de tecnología que buscan crecer rápido, muchas veces con capital de riesgo. Fundadores, rondas de inversión, compras, cierres y cambios de rumbo, en Chile, Latinoamérica y el mundo. También trae **una historia** cada día, con su decisión clave.
 - **Para pensar:** una sola pregunta abierta que nace del caso o la historia del día. No es una moraleja.
 
 ## La mezcla
 
 - **Mitad Chile y Latinoamérica, mitad mundo.** Medido por piezas en la edición, no por palabras. Si un día Chile no da, no se infla; se compensa en la semana.
-- **Equilibrio de tono:** cada edición tiene al menos una pieza larga y narrativa (el caso o la historia), y el resto son noticias y breves con voz.
+- **Equilibrio de tono:** cada edición tiene dos historias breves (Emprendimiento y Startups) y, varios días de la semana, un caso en Adm. y Org. El resto son noticias y breves con voz.
+- **Simple antes que técnico:** si una idea se puede decir con palabras de todos los días, se dice así. Los números se traducen a escala humana ("unos $ 40.000 más al año en un crédito hipotecario típico", no solo "25 puntos base").
 - **Actualidad:** las noticias son de las últimas 24 a 48 horas. El caso y la historia pueden ser de otro momento si la decisión enseña algo y hay fuentes sólidas, pero se dice cuándo ocurrió.
 
 ## Qué NO somos

@@ -6,7 +6,7 @@ import pytest
 RAIZ = Path(__file__).resolve().parent.parent
 REDACCION = RAIZ / "redaccion"
 ROLES = ["director", "mesa-datos", "redactor-economia", "redactor-organizacion",
-         "redactor-emprendimiento", "verificador", "editor-portada"]
+         "redactor-emprendimiento", "redactor-startups", "verificador", "editor-portada"]
 ENCABEZADOS = ["## Quién eres", "## Qué recibes", "## Qué entregas", "## Reglas", "## Checklist antes de entregar"]
 
 

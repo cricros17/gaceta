@@ -198,6 +198,24 @@
           }
         ]
       }
+    ],
+    "startups": [
+      {
+        "id": "sta-1",
+        "tipo": "historia",
+        "titulo": "Título de prueba sta-1",
+        "entrada": "Entrada de prueba con gancho.",
+        "cuerpo": "Primer párrafo de prueba.\n\nSegundo párrafo de prueba.",
+        "minutos": 1,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://www.bcentral.cl/",
+            "fecha": "2026-12-14"
+          }
+        ]
+      }
     ]
   },
   "para_pensar": "¿Pregunta de prueba?",

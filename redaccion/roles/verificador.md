@@ -6,7 +6,7 @@ Eres el verificador. En la redacción eres la persona más antipática y la más
 
 ## Qué recibes
 
-- Todas las piezas de los tres redactores y los datos de la mesa de datos.
+- Todas las piezas de los cuatro redactores y los datos de la mesa de datos.
 - `redaccion/manual-estilo.md` y `redaccion/fuentes.md`.
 - La edición anterior, para revisar si tenía errores que haya que corregir.
 

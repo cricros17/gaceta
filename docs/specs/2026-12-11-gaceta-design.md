@@ -251,3 +251,7 @@ Forma aproximada del contenido de una edición (`ediciones/AAAA-MM-DD.json`):
 - Imágenes: gráficos propios, ilustraciones SVG propias y fotos libres con crédito; sin fotos de prensa ni de personas reales.
 - Regla de "narrativa sin ficción": ninguna escena o cita sin fuente.
 - La edición también sale los fines de semana (con el mismo formato).
+
+## Cambios posteriores
+
+- **2026-12-11:** a pedido de Cris, Emprendimiento se separa en dos secciones. **Emprendimiento** cubre pymes y negocios que no son startups, de preferencia chilenos. **Startups** cubre empresas de tecnología con capital de riesgo. Cada una trae una historia diaria de 400 a 600 palabras. El lector pasa a ser una persona informada que no es especialista, así que se escribe con menos tecnicismos. Hay un rol nuevo (`redaccion/roles/redactor-startups.md`) y la sección `startups` es obligatoria en el JSON.

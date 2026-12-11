@@ -159,3 +159,11 @@ def test_minutos_se_muestran_enteros_y_en_espanol(ediciones, salida):
     assert "0.5" not in html and "0,5 min" not in html
     emp2 = html[html.index("Título de prueba emp-2"):]
     assert "1 min de lectura" in emp2[:300]
+
+
+def test_portada_tiene_seccion_startups_despues_de_emprendimiento(ediciones, salida):
+    construir_sitio(ediciones, salida)
+    html = leer(salida / "index.html")
+    assert 'id="startups"' in html
+    assert html.index('id="emprendimiento"') < html.index('id="startups"')
+    assert (salida / "2026-12-14" / "sta-1.html").exists()

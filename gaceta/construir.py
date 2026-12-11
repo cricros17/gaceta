@@ -33,8 +33,9 @@ NOMBRES_SECCION = {
     "economia": "Economía",
     "organizacion": "Administración y organización",
     "emprendimiento": "Emprendimiento",
+    "startups": "Startups",
 }
-NOMBRES_CORTOS_SECCION = {"economia": "Economía", "organizacion": "Adm. y Org.", "emprendimiento": "Emprendimiento"}
+NOMBRES_CORTOS_SECCION = {"economia": "Economía", "organizacion": "Adm. y Org.", "emprendimiento": "Emprendimiento", "startups": "Startups"}
 NOMBRES_TIPO = {"noticia": "Noticia", "caso": "El caso", "historia": "La historia", "breve": "Breve"}
 
 # Cómo se presenta cada indicador: prefijo, sufijo, decimales y etiqueta corta.

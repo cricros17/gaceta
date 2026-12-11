@@ -24,11 +24,9 @@ El archivo `pauta/AAAA-Wnn.md` (semana ISO; por ejemplo, `pauta/2026-W51.md`) co
 - AAAA-MM-DD: qué se publica (organismo)
 
 ## Lunes 14
-- **Pieza larga:** caso | historia
-- **Sección:** organizacion | emprendimiento
-- **Tema:** el caso o la historia en una línea
-- **Ángulo:** la decisión central y por qué enseña algo
-- **Fuentes de partida:** 2–4 links verificables
+- **Caso (organizacion):** tema en una línea, ángulo y 2–4 fuentes de partida, o "no" si hoy no hay caso
+- **Historia de Emprendimiento:** pyme o negocio (de preferencia chileno) en una línea · decisión clave · 2–4 fuentes de partida
+- **Historia de Startups:** startup en una línea · decisión clave · 2–4 fuentes de partida
 - **Temas a seguir hoy:** lo que la redacción debe mirar ese día
 
 ## Martes 15
@@ -39,8 +37,9 @@ Escribe un bloque por cada día, de lunes a domingo, porque la edición también
 
 ## Reglas
 
-- **Alterna** la pieza larga: si el lunes va un caso en Adm./Org., el martes va una historia en Emprendimiento, y así. En la semana debe haber 3 o 4 de cada uno.
-- **Mitad Chile/Latam, mitad mundo** en las piezas largas de la semana.
+- **Todos los días** hay una historia de Emprendimiento y una de Startups (400 a 600 palabras cada una). El caso de Adm./Org. va 3 o 4 días de la semana; los días que no hay caso, esa sección va con noticias.
+- Emprendimiento **no es startups**: pymes, empresas familiares, comercio y oficios. Al menos 4 de las 7 historias de Emprendimiento de la semana son chilenas.
+- **Mitad Chile/Latam, mitad mundo** en el conjunto de casos e historias de la semana.
 - Cada caso o historia debe girar en torno a **una decisión** concreta y tener al menos dos fuentes de partida accesibles (sin muro de pago) o una oficial. Si no las tiene, no entra en la pauta.
 - No repitas empresas ni fundadores tratados en las últimas cuatro semanas, salvo que haya un hecho nuevo importante.
 - Los fines de semana prefieren historias más largas y menos noticias del día, porque hay menos actualidad.

@@ -60,7 +60,7 @@ Los ejemplos usan empresas y personas **ficticias**, creadas solo para este manu
 
 ## 4. Estructura de casos e historias (crónica o reportaje)
 
-El caso (Adm. y Org.) y la historia (Emprendimiento) tienen 700 a 1.000 palabras y siguen este orden:
+El caso (Adm. y Org.) tiene 700 a 1.000 palabras. Las historias de Emprendimiento y de Startups son más cortas: 400 a 600 palabras, una de cada sección todos los días. Todos siguen este orden (en la historia, cada paso es más breve):
 
 1. **Entrada:** una escena o un momento decisivo (documentado), o la tensión.
 2. **Párrafo clave:** en dos o tres frases, de qué se trata y por qué importa. El lector que se queda aquí ya entendió lo esencial.
@@ -84,7 +84,10 @@ El caso (Adm. y Org.) y la historia (Emprendimiento) tienen 700 a 1.000 palabras
 - Se alternan frases cortas y largas. Una frase de cuatro palabras después de una de treinta despierta al lector.
 - Se usan verbos activos: "el directorio cerró", no "fue cerrado por el directorio".
 - Los detalles concretos (cifras, lugares, nombres, plazos) reemplazan a los adjetivos. "Récord", "histórico" y "clave" solo se usan si un dato lo demuestra.
-- El lenguaje es claro para un estudiante de Ingeniería Comercial. **Cada término técnico se explica en una línea la primera vez:** "la TPM, la tasa a la que el Banco Central presta a los bancos y que mueve el costo de todos los créditos".
+- **El lector sabe, pero no es especialista.** Escribe como le explicarías la noticia a un amigo inteligente que no trabaja en finanzas. **Cada término técnico se explica en una línea la primera vez:** "la TPM, la tasa a la que el Banco Central presta a los bancos y que mueve el costo de todos los créditos".
+- **Si hay una palabra simple, úsala.** Mal: "la compañía experimentó una compresión de márgenes producto de presiones inflacionarias en sus costos". Bien: "a la empresa le subieron los costos y no pudo traspasarlos a los precios, así que gana menos por cada venta".
+- **Traduce los números a algo que se entienda.** Un porcentaje solo dice poco. Compáralo con algo cotidiano o di qué significa para alguien: "el dólar subió $ 5, lo que encarece un poco los celulares y los pasajes que se pagan en dólares".
+- **Una idea por párrafo y pocas siglas.** Si una pieza necesita más de tres siglas, sobra alguna.
 - Se escribe en español de Chile, con "ustedes", "plata" en registro informal moderado, y con "dólar observado" y "UF" sin explicar después de la primera vez en la semana.
 - **Prohibido:** "cabe destacar", "en el marco de", "en ese sentido", "a nivel de", "es importante mencionar", "en un mundo cada vez más…", "sin lugar a dudas", "apuesta" (salvo que haya una apuesta real), "disruptivo" y "ecosistema" sin sustantivo.
 

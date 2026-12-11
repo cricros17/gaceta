@@ -141,3 +141,8 @@ def test_cli_sale_con_0_si_es_valida(tmp_path, edicion):
     f.write_text(json.dumps(edicion), encoding="utf-8")
     r = subprocess.run([sys.executable, "-m", "gaceta.validar", str(f)], capture_output=True, text=True)
     assert r.returncode == 0, r.stdout
+
+
+def test_seccion_startups_es_obligatoria(edicion):
+    del edicion["secciones"]["startups"]
+    assert any("startups" in e for e in errores(edicion))

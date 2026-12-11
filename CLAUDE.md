@@ -1,6 +1,6 @@
 # La Gaceta — contexto para Claude
 
-La Gaceta es un diario personal de economía, administración y organización, y emprendimiento, en español de Chile.
+La Gaceta es un diario personal de economía, administración y organización, emprendimiento (pymes, de preferencia chilenas) y startups, en español de Chile, para un lector informado pero no especialista.
 Lo escribe cada mañana una redacción autónoma (Claude Duet) siguiendo los roles de `redaccion/`.
 Se lee en 10–15 minutos, sobre todo en iPhone. Su sello: mirar las noticias desde las decisiones.
 Contenido y diseño van separados: Duet escribe `ediciones/AAAA-MM-DD.json` y el código arma la web.

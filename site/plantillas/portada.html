@@ -5,7 +5,7 @@
 <header class="cabecera">
   <p class="cabecera__fecha">{% if ed %}<time datetime="{{ ed.fecha }}">{{ ed.fecha_larga }}</time>{% endif %}</p>
   <h1 class="cabecera__nombre"><a href="{{ raiz }}index.html">La Gaceta</a></h1>
-  <p class="cabecera__lema">Economía, organización y emprendimiento</p>
+  <p class="cabecera__lema">Economía, organización, emprendimiento y startups</p>
   {% if ed %}<p class="cabecera__lectura">Edición de {{ ed.minutos }} minutos</p>{% endif %}
 </header>
 {% endblock %}

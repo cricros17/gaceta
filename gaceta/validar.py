@@ -13,7 +13,7 @@ import sys
 from datetime import date
 from pathlib import Path, PurePosixPath
 
-SECCIONES = ("economia", "organizacion", "emprendimiento")
+SECCIONES = ("economia", "organizacion", "emprendimiento", "startups")
 TIPOS_PIEZA = {"noticia", "caso", "historia", "breve"}
 TIPOS_IMAGEN = {"grafico", "ilustracion", "foto_libre"}
 INDICADORES = ("Dólar observado", "UF", "IPSA", "Cobre", "IPC", "TPM", "S&P 500", "Brent")
