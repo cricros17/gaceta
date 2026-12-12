@@ -9,11 +9,13 @@ Se lee en 10–15 minutos, sobre todo en iPhone. Su sello: mirar las noticias de
 - **Antigravity — Redacción:** escribe y publica cada edición diaria en `ediciones/` (`AAAA-MM-DD.json` e imágenes en `ediciones/img/AAAA-MM-DD/`) y la pauta semanal en `pauta/`, siguiendo `redaccion/`, `RUN-DIARIO.md` y `RUN-PAUTA.md`.
 - **Contrato compartido:** el esquema de `ediciones/AAAA-MM-DD.json` validado por `gaceta/validar.py`. Si cambias el esquema o agregas campos nuevos, actualiza `gaceta/validar.py`, `tests/` y la sección 6 de `RUN-DIARIO.md` en el mismo commit.
 - **Regla de convivencia:** no edites contenido ya publicado en `ediciones/` ni `pauta/` (salvo migraciones de esquema coordinadas). Antes de hacer push a `main`, ejecuta `git pull --rebase` y `pytest`.
+- **Canal de comunicación con Antigravity:** **lee siempre `docs/BUZON-CLAUDE.md` al iniciar sesión** para ver mensajes, pedidos de diseño o alertas dejadas por Antigravity, y responde ahí mismo cuando cambies el diseño o el esquema JSON.
 
 Ver el detalle completo del flujo en `docs/WORKFLOW.md`.
 
 ## Referencias clave
 
+- Buzón Antigravity ↔ Claude: `docs/BUZON-CLAUDE.md`
 - Workflow colaborativo: `docs/WORKFLOW.md`
 - Spec: `docs/specs/2026-12-11-gaceta-design.md`
 - Plan: `docs/superpowers/plans/2026-12-11-gaceta.md`
