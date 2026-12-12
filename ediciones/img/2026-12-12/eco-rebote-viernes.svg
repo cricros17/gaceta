@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="El respiro del viernes 11 de diciembre">
+<rect width="800" height="450" fill="#FAFAF7"/>
+<text x="20" y="40" font-family="Newsreader, Georgia, serif" font-size="34" font-weight="600" fill="#1B2430">El respiro del viernes 11 de diciembre</text>
+<text x="20" y="80" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#5E6670">Variación diaria (%)</text>
+<line x1="60" x2="770" y1="370.0" y2="370.0" stroke="#DDE3DC" stroke-width="1"/>
+<line x1="60" x2="770" y1="133.4" y2="133.4" stroke="#DDE3DC" stroke-width="2"/>
+<line x1="60" x2="770" y1="120.0" y2="120.0" stroke="#DDE3DC" stroke-width="1"/>
+<rect x="105.0" y="133.4" width="146.7" height="236.6" fill="#B03A2E"/>
+<text x="178.3" y="356.0" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FAFAF7">-6,00</text>
+<rect x="341.6" y="122.4" width="146.7" height="11.0" fill="#1F6F5F"/>
+<text x="415.0" y="112.4" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">0,28</text>
+<rect x="578.3" y="120.0" width="146.7" height="13.4" fill="#A9562B"/>
+<text x="651.7" y="110.0" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">0,34</text>
+<text x="178.3" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Brent</text>
+<text x="415.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">S&amp;P 500</text>
+<text x="651.7" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">IPSA</text>
+<text x="20" y="440" font-family="Public Sans, Helvetica, sans-serif" font-size="17" fill="#5E6670">Fuente: AP, Bolsa de Santiago y EnergyNow (11 dic 2026)</text>
+</svg>
