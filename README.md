@@ -1,12 +1,14 @@
 # La Gaceta
 
-Diario personal de economía, administración y organización, y emprendimiento.
-Lo escribe cada mañana una redacción autónoma (Claude Duet) y se publica como web estática en GitHub Pages.
+Diario personal de economía, administración y organización, emprendimiento (pymes) y startups.
+Funciona en colaboración entre **Antigravity** (redacción diaria y pauta semanal) y **Claude** (diseño y código), y se publica como web estática.
 
+- **Workflow Antigravity ↔ Claude:** [`docs/WORKFLOW.md`](docs/WORKFLOW.md)
 - **Qué es y por qué:** [`docs/specs/2026-12-11-gaceta-design.md`](docs/specs/2026-12-11-gaceta-design.md)
 - **Cómo se construyó:** [`docs/superpowers/plans/2026-12-11-gaceta.md`](docs/superpowers/plans/2026-12-11-gaceta.md)
 - **La redacción:** [`redaccion/`](redaccion/) (línea editorial, manual de estilo, fuentes y roles)
-- **Lo que hace Duet:** [`RUN-DIARIO.md`](RUN-DIARIO.md) cada mañana, [`RUN-PAUTA.md`](RUN-PAUTA.md) los domingos, y [`docs/DUET.md`](docs/DUET.md) para configurarlo.
+- **Operación de Antigravity:** [`RUN-DIARIO.md`](RUN-DIARIO.md) cada mañana y [`RUN-PAUTA.md`](RUN-PAUTA.md) los domingos.
+- **Contexto de Claude (diseño y código):** [`CLAUDE.md`](CLAUDE.md)
 
 ## Uso local
 

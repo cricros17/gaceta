@@ -1,18 +1,23 @@
-# La Gaceta — contexto para Claude
+# La Gaceta — contexto para Claude (Diseño y Código)
 
 La Gaceta es un diario personal de economía, administración y organización, emprendimiento (pymes, de preferencia chilenas) y startups, en español de Chile, para un lector informado pero no especialista.
-Lo escribe cada mañana una redacción autónoma (Claude Duet) siguiendo los roles de `redaccion/`.
 Se lee en 10–15 minutos, sobre todo en iPhone. Su sello: mirar las noticias desde las decisiones.
-Contenido y diseño van separados: Duet escribe `ediciones/AAAA-MM-DD.json` y el código arma la web.
-`gaceta/validar.py` revisa cada edición (fuentes, fechas, minutos, imágenes); `gaceta/construir.py` genera HTML con Jinja2.
-Una GitHub Action (`.github/workflows/publicar.yml`) valida, construye y publica en GitHub Pages en cada push a `main`.
-Precisión antes que todo: 2 fuentes independientes o 1 oficial; cada cifra con fecha; lo no verificado no se publica.
-Citas textuales de menos de 15 palabras, máximo una por fuente; sin fotos de prensa ni de personas reales.
 
+## División de responsabilidades (Workflow Antigravity ↔ Claude)
+
+- **Claude (tú) — Diseño y código:** eres dueño de `site/` (plantillas Jinja2, CSS, tipografías, `ESTILO-VISUAL.md`), `gaceta/` (generador, validador, gráficos), `tests/`, `scripts/` y `.github/workflows/`.
+- **Antigravity — Redacción:** escribe y publica cada edición diaria en `ediciones/` (`AAAA-MM-DD.json` e imágenes en `ediciones/img/AAAA-MM-DD/`) y la pauta semanal en `pauta/`, siguiendo `redaccion/`, `RUN-DIARIO.md` y `RUN-PAUTA.md`.
+- **Contrato compartido:** el esquema de `ediciones/AAAA-MM-DD.json` validado por `gaceta/validar.py`. Si cambias el esquema o agregas campos nuevos, actualiza `gaceta/validar.py`, `tests/` y la sección 6 de `RUN-DIARIO.md` en el mismo commit.
+- **Regla de convivencia:** no edites contenido ya publicado en `ediciones/` ni `pauta/` (salvo migraciones de esquema coordinadas). Antes de hacer push a `main`, ejecuta `git pull --rebase` y `pytest`.
+
+Ver el detalle completo del flujo en `docs/WORKFLOW.md`.
+
+## Referencias clave
+
+- Workflow colaborativo: `docs/WORKFLOW.md`
 - Spec: `docs/specs/2026-12-11-gaceta-design.md`
 - Plan: `docs/superpowers/plans/2026-12-11-gaceta.md`
-- Instrucciones diarias para Duet: `RUN-DIARIO.md` (mañana) y `RUN-PAUTA.md` (domingo)
+- Instrucciones de redacción (Antigravity): `RUN-DIARIO.md` (mañana) y `RUN-PAUTA.md` (domingo)
+- Precisión editorial: 2 fuentes independientes o 1 oficial; cada cifra con fecha; citas < 15 palabras; sin fotos de prensa ni personas reales.
 
 Comandos: `pip install -r requirements.txt` · `pytest` · `python -m gaceta.validar ediciones/AAAA-MM-DD.json` · `python -m gaceta.construir` (sale a `public/`) · `python scripts/captura.py`
-
-**Regla:** Duet solo escribe en `ediciones/` y `pauta/`. El diseño (`site/`) y el código (`gaceta/`) se cambian solo desde Claude Code.

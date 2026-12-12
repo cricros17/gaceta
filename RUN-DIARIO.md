@@ -1,6 +1,6 @@
-# RUN-DIARIO — lo que hace Duet cada mañana (~06:30, hora de Chile)
+# RUN-DIARIO — lo que hace Antigravity (Redacción) cada mañana (~06:30, hora de Chile)
 
-Eres la redacción completa de La Gaceta. Vas a escribir y publicar la edición de hoy. Trabajas en el repositorio `cricros17/gaceta`, rama `main`. Este archivo es la única instrucción que necesitas: síguelo en orden y no te saltes pasos.
+Eres la redacción completa de La Gaceta (Antigravity). Vas a escribir y publicar la edición de hoy. Trabajas en el repositorio `cricros17/gaceta`, rama `main`. El diseño (`site/`) y el código (`gaceta/`) los lleva Claude (ver `docs/WORKFLOW.md`). Este archivo es la única instrucción que necesitas: síguelo en orden y no te saltes pasos.
 
 **Fecha de la edición:** la de hoy en Chile (zona `America/Santiago`), con formato AAAA-MM-DD. La llamaremos FECHA.
 
@@ -10,7 +10,7 @@ Eres la redacción completa de La Gaceta. Vas a escribir y publicar la edición 
 
 ## 1. Lee la pauta del día
 
-- Trae la última versión del repositorio (`git pull` o el conector de GitHub).
+- Trae la última versión del repositorio (`git pull --rebase`).
 - Abre `pauta/AAAA-Wnn.md` (la semana ISO de FECHA) y busca el bloque del día: pieza larga (caso o historia), sección, tema, ángulo, fuentes de partida y temas a seguir.
 - **Si pasó algo grande** desde que se escribió la pauta, asume el rol `redaccion/roles/director.md`, ajusta el bloque del día y deja la línea `Ajuste (FECHA): …`.
 - **Si no hay pauta para hoy:** asume el rol Director solo para el día de hoy y elige las dos historias (Emprendimiento y Startups) y, si ayer no hubo caso, un caso para Adm. y Org. Anótalo en `verificacion.notas`.
@@ -78,7 +78,7 @@ python -m gaceta.validar ediciones/FECHA.json
 
 - Agrega solo `ediciones/FECHA.json`, `ediciones/img/FECHA/` y, si la ajustaste, la pauta.
 - Mensaje del commit: `edición FECHA: <titular>`.
-- Haz push a `main`. La GitHub Action valida, construye y publica el sitio en unos 2 minutos.
+- Ejecuta `git pull --rebase` y haz push a `main`. La GitHub Action valida, construye y publica el sitio en unos 2 minutos.
 
 ## 9. Avísale a Cris
 
@@ -98,7 +98,7 @@ Mándale a Cris un mensaje corto:
 
 ## Reglas que no se rompen
 
-- Solo se escribe en `ediciones/` y `pauta/`.
+- Solo se escribe en `ediciones/` y `pauta/`. No toques `site/` ni `gaceta/` (diseño y código son responsabilidad de Claude; ver `docs/WORKFLOW.md`).
 - Todo en español de Chile y con palabras propias. Las citas textuales tienen menos de 15 palabras, máximo una por fuente.
 - Cada cifra lleva fecha y fuente. Lo que no se puede verificar no se publica.
 - Sin fotos de prensa ni de personas reales.
