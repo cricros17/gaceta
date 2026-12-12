@@ -38,8 +38,8 @@ def main(argv: list[str]) -> int:
     problemas = 0
     with sync_playwright() as p:
         nav = lanzar(p)
-        for ancho in (390, 1280):
-            ctx = nav.new_context(viewport={"width": ancho, "height": 844 if ancho == 390 else 900}, device_scale_factor=1)
+        for ancho in (360, 390, 1280):
+            ctx = nav.new_context(viewport={"width": ancho, "height": 900 if ancho == 1280 else 800}, device_scale_factor=1)
             pag = ctx.new_page()
             for nombre, ruta in paginas.items():
                 pag.goto(ruta.resolve().as_uri())
@@ -48,6 +48,10 @@ def main(argv: list[str]) -> int:
                 if desborde > 0:
                     problemas += 1
                     print(f"[!] {nombre} a {ancho}px se desborda {desborde}px")
+                indice = pag.evaluate("(() => { const e = document.querySelector('.indice'); return e && e.offsetParent ? e.scrollWidth - e.clientWidth : 0; })()")
+                if indice > 0:
+                    problemas += 1
+                    print(f"[!] el índice de {nombre} a {ancho}px no cabe: faltan {indice}px")
                 archivo = salida / f"{nombre}-{ancho}.png"
                 pag.screenshot(path=str(archivo), full_page=True)
                 print(f"captura: {archivo}")

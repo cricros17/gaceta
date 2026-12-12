@@ -128,7 +128,7 @@ p { margin: 0; }
 /* ---------- Índice de secciones ---------- */
 .indice {
   position: sticky; top: 0; z-index: 5;
-  display: flex; gap: 1.25rem; overflow-x: auto;
+  display: flex; justify-content: space-between; gap: .75rem; overflow-x: auto;
   padding: .7rem var(--borde);
   background: rgba(250, 250, 247, .96);
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
@@ -138,6 +138,8 @@ p { margin: 0; }
 }
 .indice a { color: var(--tinta); text-decoration: none; white-space: nowrap; padding: .2rem 0; }
 .indice a:hover { color: var(--cardenillo); }
+@media (max-width: 400px) { .indice { font-size: .8125rem; gap: .5rem; letter-spacing: -.005em; } }
+@media (min-width: 560px) { .indice { justify-content: flex-start; gap: 1.5rem; } }
 
 /* ---------- Secciones en portada ---------- */
 .seccion { padding: 1.6rem var(--borde) .6rem; scroll-margin-top: 3rem; }
