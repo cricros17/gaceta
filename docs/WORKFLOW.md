@@ -57,3 +57,17 @@ La interfaz única entre ambos agentes es el esquema JSON de `ediciones/AAAA-MM-
 - **Rama principal:** ambos trabajan sobre `main` (con `git pull --rebase` antes de cada `git push`). Como escriben en carpetas disjuntas, los cambios no generan conflictos entre sí.
 - **Publicación automática:** cada push a `main` dispara `.github/workflows/publicar.yml`, que corre `pytest`, valida la última edición, construye `public/` y publica la web.
 - **Aislamiento de fallos:** si una edición nueva no valida, el generador salta la edición inválida y la web mantiene publicada la última edición válida mientras CI avisa en rojo.
+
+---
+
+## 5. Tareas programadas en Antigravity
+
+Para que Antigravity ejecute la redacción de forma automática, crea dos tareas programadas en Antigravity (usando `/schedule` o el panel de automatizaciones sobre este proyecto con el repo `cricros17/gaceta` conectado):
+
+### Tarea 1 — Pauta semanal (domingos, 18:00 hora de Chile)
+
+> Abre el repositorio `cricros17/gaceta` (rama `main`), ejecuta `git pull --rebase`, lee `RUN-PAUTA.md` y síguelo al pie de la letra de principio a fin. Escribe solo en `pauta/`. No toques `site/` ni `gaceta/` (son de Claude). Si algo falla, no dejes nada a medias y avísame exactamente qué falló.
+
+### Tarea 2 — Edición diaria (todos los días, 06:30 hora de Chile)
+
+> Abre el repositorio `cricros17/gaceta` (rama `main`), ejecuta `git pull --rebase`, lee `RUN-DIARIO.md` y síguelo al pie de la letra de principio a fin. Escribe solo en `ediciones/` y `pauta/` (nunca toques `site/` ni `gaceta/`, que son de Claude). Valida con `python3 -m gaceta.validar ediciones/FECHA.json` antes de hacer commit y push. Al terminar, respóndeme con el titular, los minutos de lectura y el link de la edición. Si después de 2 intentos no pasa el validador o falla el push, no publiques nada y avísame exactamente qué falló.
