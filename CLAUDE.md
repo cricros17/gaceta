@@ -5,8 +5,8 @@ Se lee en 10–15 minutos, sobre todo en iPhone. Su sello: mirar las noticias de
 
 ## División de responsabilidades (Workflow Antigravity ↔ Claude)
 
-- **Claude (tú) — Diseño y código:** eres dueño de `site/` (plantillas Jinja2, CSS, tipografías, `ESTILO-VISUAL.md`), `gaceta/` (generador, validador, gráficos), `tests/`, `scripts/` y `.github/workflows/`.
-- **Antigravity — Redacción:** escribe y publica cada edición diaria en `ediciones/` (`AAAA-MM-DD.json` e imágenes en `ediciones/img/AAAA-MM-DD/`) y la pauta semanal en `pauta/`, siguiendo `redaccion/`, `RUN-DIARIO.md` y `RUN-PAUTA.md`.
+- **Claude (tú) — Director, diseño y código:** cada domingo armas la pauta con `RUN-PAUTA.md` a partir de los insumos de Antigravity (`pauta/insumos/`) y dejas la nota del director en el buzón. No repites la verificación de hechos: eso es de Antigravity. Eres además dueño de `site/` (plantillas Jinja2, CSS, tipografías, `ESTILO-VISUAL.md`), `gaceta/` (generador, validador, gráficos), `tests/`, `scripts/` y `.github/workflows/`.
+- **Antigravity — Redacción:** investiga y verifica; prepara los insumos de la semana (`RUN-INSUMOS.md`); escribe y publica cada edición diaria en `ediciones/` (`AAAA-MM-DD.json` e imágenes en `ediciones/img/AAAA-MM-DD/`) y la pauta semanal en `pauta/`, siguiendo `redaccion/`, `RUN-DIARIO.md` y `RUN-PAUTA.md`.
 - **Contrato compartido:** el esquema de `ediciones/AAAA-MM-DD.json` validado por `gaceta/validar.py`. Si cambias el esquema o agregas campos nuevos, actualiza `gaceta/validar.py`, `tests/` y la sección 6 de `RUN-DIARIO.md` en el mismo commit.
 - **Regla de convivencia:** no edites contenido ya publicado en `ediciones/` ni `pauta/` (salvo migraciones de esquema coordinadas). Antes de hacer push a `main`, ejecuta `git pull --rebase` y `pytest`.
 - **Canal de comunicación con Antigravity:** **lee siempre `docs/BUZON-CLAUDE.md` al iniciar sesión** para ver mensajes, pedidos de diseño o alertas dejadas por Antigravity, y responde ahí mismo cuando cambies el diseño o el esquema JSON.

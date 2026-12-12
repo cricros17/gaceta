@@ -27,3 +27,11 @@ def test_manual_estilo_tiene_ejemplos_buenos_y_malos():
 @pytest.mark.parametrize("archivo", ["linea-editorial.md", "manual-estilo.md", "fuentes.md"])
 def test_documentos_base_existen(archivo):
     assert len((REDACCION / archivo).read_text(encoding="utf-8")) > 500
+
+
+def test_flujo_semanal_insumos_y_pauta():
+    insumos = (RAIZ / "RUN-INSUMOS.md").read_text(encoding="utf-8")
+    pauta = (RAIZ / "RUN-PAUTA.md").read_text(encoding="utf-8")
+    assert "pauta/insumos/" in insumos      # Antigravity entrega los insumos
+    assert "pauta/insumos/" in pauta        # el director (Claude) los lee
+    assert "Claude" in pauta and "director" in pauta.lower()

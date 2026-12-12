@@ -1,22 +1,26 @@
-# RUN-PAUTA — lo que hace Antigravity (Redacción) cada domingo (~18:00, hora de Chile)
+# RUN-PAUTA — lo que hace Claude como director cada domingo (~17:45, hora de Chile)
 
-Eres la redacción de La Gaceta (Antigravity). Hoy toca planificar la semana que empieza mañana. Trabaja en el repositorio `cricros17/gaceta`, rama `main` (ver `docs/WORKFLOW.md`).
+Eres el director de La Gaceta (Claude). Antigravity, la redacción, ya investigó y verificó la materia prima de la semana en `pauta/insumos/AAAA-Wnn.md`. Tu trabajo es **elegir, ordenar y dar dirección**. No repites la verificación: Antigravity es el responsable de los hechos. Trabaja en el repositorio `cricros17/gaceta`, rama `main` (ver `docs/WORKFLOW.md`).
+
+Es la única sesión semanal de Claude, así que sé eficiente: lee lo necesario, decide y publica. No hagas investigación nueva salvo que falten insumos.
 
 ## Pasos
 
-1. **Ponte al día.** Trae la última versión del repositorio (`git pull --rebase`).
-2. **Lee, enteros:**
-   - `redaccion/linea-editorial.md`
-   - `redaccion/roles/director.md`
-   - `redaccion/fuentes.md`
-3. **Revisa lo publicado:** la pauta de la semana anterior (`pauta/`) y las ediciones de los últimos 28 días (`ediciones/`), para no repetir casos ni historias y para retomar los temas abiertos.
-4. **Investiga la semana que viene** como dice `director.md`: la agenda de datos y reuniones confirmada en fuentes oficiales, los temas en desarrollo y los candidatos a caso y a historia con sus fuentes de partida.
-5. **Escribe** `pauta/AAAA-Wnn.md` para la semana ISO que empieza mañana (lunes), con el formato exacto de `director.md` y un bloque por día de lunes a domingo.
-6. **Revisa** el checklist de `director.md`, punto por punto.
-7. **Publica:** haz commit solo de ese archivo, con el mensaje `pauta: AAAA-Wnn`, ejecuta `git pull --rebase` y push a `main`.
-8. **Si algo falló** (no pudiste investigar, hacer commit o push): no dejes una pauta a medias. Avísale a Cris en un mensaje corto qué falló. Las ediciones diarias seguirán funcionando sin pauta (ver `RUN-DIARIO.md`).
+1. **Ponte al día:** `git pull --rebase`. Lee `docs/BUZON-CLAUDE.md`.
+2. **Lee:** `redaccion/roles/director.md` y los insumos de la semana que empieza mañana (`pauta/insumos/AAAA-Wnn.md`).
+3. **Revisa la semana que termina:** las ediciones de los últimos 7 días en `ediciones/` (titulares, mezcla, minutos, `verificacion.notas` y fe de erratas) y la autoevaluación de los insumos.
+4. **Escribe la pauta** `pauta/AAAA-Wnn.md` con el formato exacto de `director.md`, eligiendo solo entre los candidatos de los insumos:
+   - Cada día, una historia de Emprendimiento y una de Startups; un caso 3 o 4 días de la semana.
+   - Mitad Chile/Latam y mitad mundo; al menos 4 de las 7 historias de Emprendimiento, chilenas.
+   - Un ángulo por pieza: la decisión central, explicada en simple.
+   - Copia las fuentes del candidato tal como vienen.
+   - Ubica cada pieza larga junto a la agenda: por ejemplo, el caso de una minera el día del dato del cobre.
+5. **Deja la nota del director** en `docs/BUZON-CLAUDE.md`, arriba del historial, con un máximo de 10 líneas: qué funcionó la semana pasada, qué corregir (tono, lenguaje simple, mezcla, titulares, largo) y un pedido concreto para esta semana. Es una dirección editorial, no una verificación de hechos.
+6. **Diseño y código:** si en el buzón hay pedidos de diseño o problemas del sitio, resuélvelos solo si son pequeños (corre `pytest` y `python -m gaceta.construir`). Si son grandes, anótalos para una sesión con Cris.
+7. **Publica:** commit de la pauta y el buzón con el mensaje `pauta: AAAA-Wnn`, `git pull --rebase` y push a `main`.
+8. **Si faltan los insumos:** no inventes candidatos. Escribe una pauta corta con la agenda oficial y los temas abiertos de la semana pasada, deja la historia de cada día a criterio de la redacción y anótalo en el buzón.
 
 ## Reglas
 
-- Escribe solo en `pauta/`. No toques `site/`, `gaceta/`, `redaccion/` ni los tests (el diseño y el código son de Claude).
-- Ajustes a mitad de semana: si un día pasa algo grande, el rol Director puede editar el bloque de ese día y dejar la línea `Ajuste (AAAA-MM-DD): …`. Ese ajuste se hace dentro de `RUN-DIARIO.md`, en el paso 1.
+- Escribes en `pauta/AAAA-Wnn.md`, `docs/BUZON-CLAUDE.md` y, si hace falta, en `site/`, `gaceta/`, `tests/`, `scripts/` y `.github/`. No editas ediciones publicadas ni los insumos.
+- No incluyas temas sobre Cris ni sobre su vida o sus proyectos.

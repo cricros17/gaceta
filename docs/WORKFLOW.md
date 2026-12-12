@@ -2,8 +2,10 @@
 
 La Gaceta funciona con dos agentes conectados al mismo repositorio (`cricros17/gaceta`), con fronteras claras para trabajar en paralelo sin pisarse:
 
-- **Antigravity** se encarga de **la redacción**: investigación, pauta semanal, redacción diaria, verificación, gráficos/ilustraciones de cada edición y publicación del contenido.
-- **Claude** se encarga de **el diseño y el código**: arquitectura visual, CSS, plantillas HTML, generador estático, validador, pruebas y automatización CI/CD.
+- **Antigravity es la redacción:** genera los recursos. Investiga, verifica los hechos, prepara los insumos de la semana, escribe y publica la edición diaria y hace sus gráficos e ilustraciones. **Es el responsable de la precisión.**
+- **Claude es el director, y además diseño y código:** organiza. Una vez por semana elige y ordena la pauta a partir de los insumos, da dirección editorial en el buzón y mantiene el sitio, el validador y el CI. **No repite la verificación de hechos.**
+
+**Por qué así (decisión de Cris, 2026-12-12):** Antigravity verifica mejor y llega a las fuentes oficiales. Claude (Opus) cuesta bastante más, así que se usa donde una sesión rinde más: una vez por semana para decidir, no cada día para ejecutar.
 
 ---
 
@@ -13,13 +15,15 @@ La Gaceta funciona con dos agentes conectados al mismo repositorio (`cricros17/g
 |---|---|---|---|
 | `ediciones/*.json` | **Antigravity** | Solo lectura (salvo migración de esquema) | Contenido estructurado de cada edición |
 | `ediciones/img/AAAA-MM-DD/` | **Antigravity** | Solo lectura | Gráficos SVG e ilustraciones de la edición |
-| `pauta/` | **Antigravity** | Solo lectura | Pauta editorial semanal (`AAAA-Wnn.md`) |
+| `pauta/insumos/` | **Antigravity** | Lectura | Candidatos verificados y agenda de la semana (`AAAA-Wnn.md`) |
+| `pauta/AAAA-Wnn.md` | **Claude** (director) | Ajustes de mitad de semana (`Ajuste (FECHA): …`) | Pauta editorial semanal |
 | `redaccion/` | **Antigravity** (bajo pedido de Cris) | Lectura | Línea editorial, manual de estilo, fuentes y roles |
 | `site/` | **Claude** | Lectura (`ESTILO-VISUAL.md`, plantilla SVG) | Plantillas Jinja2, `gaceta.css`, fuentes, guía visual |
 | `gaceta/` | **Claude** | Ejecución (`validar`, `graficos`, `construir`) | Validador, generador de sitio y gráficos |
 | `tests/`, `scripts/` | **Claude** | Ejecución (`pytest`) | Pruebas automatizadas y capturas |
 | `.github/workflows/` | **Claude** | Solo lectura | Validación y publicación automática |
-| `RUN-DIARIO.md`, `RUN-PAUTA.md` | Compartido | Actualizar si cambia el esquema o el flujo | Manual operativo de Antigravity |
+| `RUN-DIARIO.md`, `RUN-INSUMOS.md` | Compartido | Actualizar si cambia el esquema o el flujo | Manual operativo de Antigravity |
+| `RUN-PAUTA.md` | **Claude** | Lectura | Manual del director (domingo) |
 | `CLAUDE.md`, `docs/WORKFLOW.md` | Compartido | Mantener sincronizado | Contexto y reglas de convivencia |
 
 ---
@@ -42,10 +46,13 @@ La interfaz única entre ambos agentes es el esquema JSON de `ediciones/AAAA-MM-
 ## 3. Flujo operativo paso a paso
 
 ### Flujo de Redacción (Antigravity)
-- **Domingos (~18:00 Chile):** sigue `RUN-PAUTA.md` → genera `pauta/AAAA-Wnn.md` → commit `pauta: AAAA-Wnn` → `git pull --rebase` → push a `main`.
+- **Domingos (~14:00 Chile):** sigue `RUN-INSUMOS.md` → genera `pauta/insumos/AAAA-Wnn.md` → commit `insumos: AAAA-Wnn` → `git pull --rebase` → push a `main`.
 - **Diario (~06:30 Chile):** sigue `RUN-DIARIO.md` → genera `ediciones/AAAA-MM-DD.json` + `ediciones/img/AAAA-MM-DD/` → valida con `python -m gaceta.validar` → commit `edición AAAA-MM-DD: <titular>` → `git pull --rebase` → push a `main`.
 
-### Flujo de Diseño (Claude)
+### Flujo de Dirección (Claude, tarea programada)
+- **Domingos (~17:45 Chile):** sigue `RUN-PAUTA.md` → lee los insumos y la semana publicada → escribe `pauta/AAAA-Wnn.md` y la nota del director en `docs/BUZON-CLAUDE.md` → commit `pauta: AAAA-Wnn` → push a `main`.
+
+### Flujo de Diseño (Claude, bajo pedido de Cris)
 - Abre el repo, lee `CLAUDE.md` y revisa la última edición en `ediciones/` para diseñar con contenido real.
 - Edita `site/` y/o `gaceta/`, verifica con `pytest`, `python -m gaceta.construir` y (si aplica) `python scripts/captura.py`.
 - Commit con prefijo claro (`diseño: ...`, `feat: ...`, `fix: ...`) → `git pull --rebase` → push a `main` (o PR si es un rediseño grande).
@@ -64,9 +71,9 @@ La interfaz única entre ambos agentes es el esquema JSON de `ediciones/AAAA-MM-
 
 Para que Antigravity ejecute la redacción de forma automática, crea dos tareas programadas en Antigravity (usando `/schedule` o el panel de automatizaciones sobre este proyecto con el repo `cricros17/gaceta` conectado):
 
-### Tarea 1 — Pauta semanal (domingos, 18:00 hora de Chile)
+### Tarea 1 — Insumos de la semana (domingos, 14:00 hora de Chile)
 
-> Abre el repositorio `cricros17/gaceta` (rama `main`), ejecuta `git pull --rebase`, lee `RUN-PAUTA.md` y síguelo al pie de la letra de principio a fin. Escribe solo en `pauta/`. No toques `site/` ni `gaceta/` (son de Claude). Si algo falla, no dejes nada a medias y avísame exactamente qué falló.
+> Abre el repositorio `cricros17/gaceta` (rama `main`), ejecuta `git pull --rebase`, lee `RUN-INSUMOS.md` y síguelo al pie de la letra de principio a fin. Escribe solo en `pauta/insumos/`. La pauta la arma Claude a las 17:45 con tus insumos. No toques `site/` ni `gaceta/`. Si algo falla, no dejes nada a medias y avísame exactamente qué falló.
 
 ### Tarea 2 — Edición diaria (todos los días, 06:30 hora de Chile)
 
