@@ -1,12 +1,12 @@
 ---
 name: gaceta-redaccion
-description: Ejecuta la redacción diaria (RUN-DIARIO.md) y los insumos semanales (RUN-INSUMOS.md) de La Gaceta en modo Solo Orchestrator, optimizando tokens (<=5 turnos) sin sacrificar precisión, verificación ni calidad editorial.
+description: Ejecuta la redacción diaria (RUN-DIARIO.md) y los insumos semanales (RUN-INSUMOS.md) de La Gaceta priorizando Orchestrator (otros agentes solo a discreción si aportan calidad), optimizando tokens (<=5 turnos) sin bajar precisión ni calidad editorial.
 ---
 
-# La Gaceta — Redacción en Solo Orchestrator
+# La Gaceta — Redacción optimizada (prioridad Orchestrator)
 
 ## Reglas invariantes
-- **Solo Orchestrator:** prohibido usar `invoke_subagent`, `define_subagent`, `swarm`, `teamwork` y `browser` (salvo orden explícita del usuario).
+- **Prioridad Orchestrator:** ejecuta por defecto en el agente principal (Orchestrator); usa otros agentes o subagentes solo a discreción cuando el beneficio en calidad o verificación justifique los tokens extra.
 - **Frontera con Claude:** escribe solo en `ediciones/`, `pauta/insumos/`, ajustes de mitad de semana en `pauta/AAAA-Wnn.md` y `docs/BUZON-CLAUDE.md`. Nunca modifiques `RUN-PAUTA.md`, `site/`, `gaceta/`, `tests/`, `scripts/` ni `.github/`.
 - **Calidad:** lee `redaccion/GUIA-COMPACTA.md` (no los 11 docs ni JSON completos). Exige 2 fuentes independientes o 1 oficial (el sitio propio de una empresa NO cuenta como 2.ª fuente), citas en `«»` ≤ 14 pal., español de Chile simple, 10–15 min y SVG sin `<text>`.
 

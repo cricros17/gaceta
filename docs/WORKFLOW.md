@@ -18,7 +18,7 @@ La Gaceta funciona con dos agentes conectados al mismo repositorio (`cricros17/g
 | `pauta/insumos/` | **Antigravity** | Lectura | Candidatos verificados y agenda de la semana (`AAAA-Wnn.md`) |
 | `pauta/AAAA-Wnn.md` | **Claude** (director) | Ajustes de mitad de semana (`Ajuste (FECHA): …`) | Pauta editorial semanal |
 | `redaccion/` (incl. `GUIA-COMPACTA.md`) | **Antigravity** (bajo pedido de Cris) | Lectura | Línea editorial, manual de estilo, guía compacta, fuentes y roles |
-| `AGENTS.md`, `.agents/skills/gaceta-redaccion/` | **Antigravity** | Lectura | Reglas de Solo Orchestrator y optimización de tokens |
+| `AGENTS.md`, `.agents/skills/gaceta-redaccion/` | **Antigravity** | Lectura | Reglas de prioridad Orchestrator y optimización de tokens |
 | `site/` | **Claude** | Lectura (`ESTILO-VISUAL.md`, plantilla SVG) | Plantillas Jinja2, `gaceta.css`, fuentes, guía visual |
 | `gaceta/` | **Claude** | Ejecución (`validar`, `graficos`, `construir`) | Validador, generador de sitio y gráficos |
 | `tests/`, `scripts/` | **Claude** | Ejecución (`pytest`) | Pruebas automatizadas y capturas |
@@ -47,12 +47,12 @@ La interfaz única entre ambos agentes es el esquema JSON de `ediciones/AAAA-MM-
 
 ## 3. Flujo operativo paso a paso
 
-### Flujo de Redacción (Antigravity — Solo Orchestrator)
+### Flujo de Redacción (Antigravity — prioridad Orchestrator)
 - **Domingos (~14:00 Chile):** sigue `RUN-INSUMOS.md` en ≤ 4 turnos → genera `pauta/insumos/AAAA-Wnn.md` → commit `insumos: AAAA-Wnn` → `git pull --rebase` → push a `main`.
 - **Diario (~06:30 Chile):** sigue `RUN-DIARIO.md` en ≤ 5 turnos → genera `ediciones/AAAA-MM-DD.json` + `ediciones/img/AAAA-MM-DD/` → valida + audita + construye → commit `edición AAAA-MM-DD: <titular>` → `git pull --rebase` → push a `main`.
 
-### Optimización de tokens y modo Solo Orchestrator
-- **Solo Orchestrator:** todas las corridas se ejecutan únicamente en el agente principal (sin `invoke_subagent`, `define_subagent`, `swarm`, `teamwork` ni `browser` salvo orden explícita).
+### Optimización de tokens y prioridad de Orchestrator
+- **Prioridad Orchestrator:** por defecto todo corre en el agente principal (Orchestrator); el uso de otros agentes o subagentes queda a discreción de Antigravity solo cuando su aporte en calidad o verificación justifique el costo extra de tokens.
 - **Ahorro sin bajar la calidad:** Antigravity lee [`redaccion/GUIA-COMPACTA.md`](../redaccion/GUIA-COMPACTA.md) (~5 KB en lugar de 11 archivos), resume antecedentes de `ediciones/*.json` por Python y agrupa búsquedas, verificación y escritura en lotes paralelos. La regla probatoria (2 fuentes independientes o 1 oficial; el sitio propio no cuenta como 2.ª fuente), las citas ≤ 14 palabras y el español de Chile simple son innegociables.
 
 ### Flujo de Dirección (Claude, tarea programada)
@@ -79,8 +79,8 @@ Para que Antigravity ejecute la redacción de forma automática, crea dos tareas
 
 ### Tarea 1 — Insumos de la semana (domingos, 14:00 hora de Chile)
 
-> Usa solo el agente Orchestrator (sin subagentes, swarm ni teamwork), aplica la skill `gaceta-redaccion` y optimiza tokens (≤ 4 turnos) sin bajar la calidad editorial ni de verificación. Abre el repositorio `cricros17/gaceta` (rama `main`), ejecuta `git pull --rebase`, lee `RUN-INSUMOS.md` y síguelo al pie de la letra de principio a fin. Escribe solo en `pauta/insumos/`. La pauta la arma Claude a las 17:45 con tus insumos. No toques `RUN-PAUTA.md`, `site/` ni `gaceta/`. Si algo falla, no dejes nada a medias y avísame exactamente qué falló.
+> Prioriza el agente Orchestrator (usa otros agentes solo a tu discreción si realmente justifican el gasto extra de tokens), aplica la skill `gaceta-redaccion` y optimiza tokens (≤ 4 turnos) sin bajar la calidad editorial ni de verificación. Abre el repositorio `cricros17/gaceta` (rama `main`), ejecuta `git pull --rebase`, lee `RUN-INSUMOS.md` y síguelo al pie de la letra de principio a fin. Escribe solo en `pauta/insumos/`. La pauta la arma Claude a las 17:45 con tus insumos. No toques `RUN-PAUTA.md`, `site/` ni `gaceta/`. Si algo falla, no dejes nada a medias y avísame exactamente qué falló.
 
 ### Tarea 2 — Edición diaria (todos los días, 06:30 hora de Chile)
 
-> Usa solo el agente Orchestrator (sin subagentes, swarm ni teamwork), aplica la skill `gaceta-redaccion` y optimiza tokens (≤ 5 turnos) sin bajar la calidad editorial ni de verificación. Abre el repositorio `cricros17/gaceta` (rama `main`), ejecuta `git pull --rebase`, lee `RUN-DIARIO.md` y síguelo al pie de la letra de principio a fin. Escribe solo en `ediciones/` y ajustes puntuales de `pauta/AAAA-Wnn.md` (nunca toques `RUN-PAUTA.md`, `site/` ni `gaceta/`, que son de Claude). Valida con `python3 -m gaceta.validar ediciones/FECHA.json` y corre la auditoría antes de hacer commit y push. Al terminar, respóndeme solo con el titular, los minutos de lectura y el link de la edición. Si después de 2 intentos no pasa el validador o falla el push, no publiques nada y avísame exactamente qué falló.
+> Prioriza el agente Orchestrator (usa otros agentes solo a tu discreción si realmente justifican el gasto extra de tokens), aplica la skill `gaceta-redaccion` y optimiza tokens (≤ 5 turnos) sin bajar la calidad editorial ni de verificación. Abre el repositorio `cricros17/gaceta` (rama `main`), ejecuta `git pull --rebase`, lee `RUN-DIARIO.md` y síguelo al pie de la letra de principio a fin. Escribe solo en `ediciones/` y ajustes puntuales de `pauta/AAAA-Wnn.md` (nunca toques `RUN-PAUTA.md`, `site/` ni `gaceta/`, que son de Claude). Valida con `python3 -m gaceta.validar ediciones/FECHA.json` y corre la auditoría antes de hacer commit y push. Al terminar, respóndeme solo con el titular, los minutos de lectura y el link de la edición. Si después de 2 intentos no pasa el validador o falla el push, no publiques nada y avísame exactamente qué falló.

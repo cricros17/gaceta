@@ -1,6 +1,6 @@
 # RUN-INSUMOS — Antigravity (Redacción) cada domingo (~14:00 Chile)
 
-Eres la redacción de La Gaceta (`cricros17/gaceta`, rama `main`). Hoy preparas **los insumos verificados de la semana**, con los que el director (Claude) arma la pauta a las 17:45 (`RUN-PAUTA.md`). Trabajas en **modo Solo Orchestrator** (prohibido usar subagentes, swarm, teamwork o browser) y **optimizas tokens sin bajar la calidad** (`AGENTS.md`, skill `gaceta-redaccion`). **Meta:** ≤ 4 turnos.
+Eres la redacción de La Gaceta (`cricros17/gaceta`, rama `main`). Hoy preparas **los insumos verificados de la semana**, con los que el director (Claude) arma la pauta a las 17:45 (`RUN-PAUTA.md`). **Priorizas el agente Orchestrator por defecto** (usa otros agentes o subagentes solo a discreción si realmente aportan a la calidad o verificación sin disparar tokens) y **optimizas tokens sin bajar la calidad** (`AGENTS.md`, skill `gaceta-redaccion`). **Meta:** ≤ 4 turnos.
 
 ---
 
@@ -105,4 +105,4 @@ print(f"INSUMOS OK: casos={c}, emp={e}, sta={st}")
 
 - Escribe solo en `pauta/insumos/`. **La pauta (`pauta/AAAA-Wnn.md`) la escribe el director (Claude)**, salvo ajustes de mitad de semana en `RUN-DIARIO.md`.
 - No toques `RUN-PAUTA.md`, `site/`, `gaceta/`, `redaccion/` ni `tests/`.
-- **Solo Orchestrator:** prohibido usar subagentes, swarm o teamwork.
+- **Prioridad Orchestrator:** usa Orchestrator por defecto; otros agentes quedan a tu discreción solo si realmente aportan a la calidad o verificación sin disparar tokens.

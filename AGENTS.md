@@ -5,9 +5,9 @@
 - **Claude — Director semanal, diseño y código:** dueño de `RUN-PAUTA.md`, `pauta/AAAA-Wnn.md` (domingos), `site/`, `gaceta/`, `tests/`, `scripts/` y `.github/workflows/`. **Nunca** edites `site/`, `gaceta/` ni `RUN-PAUTA.md`.
 - **Contrato y buzón:** esquema JSON validado por `gaceta/validar.py`. Antes de iniciar cada corrida, revisa `head -n 30 docs/BUZON-CLAUDE.md` por notas del director o alertas.
 
-## Modo obligatorio: Solo Orchestrator
-- Ejecuta toda tarea (`RUN-DIARIO.md`, `RUN-INSUMOS.md` y mantenimiento editorial) **exclusivamente en el agente principal (Orchestrator)**.
-- **Prohibido** invocar `invoke_subagent`, `define_subagent`, `swarm`, `teamwork` o `browser`, salvo instrucción explícita del usuario.
+## Prioridad de agentes: Orchestrator primero
+- Ejecuta por defecto toda tarea (`RUN-DIARIO.md`, `RUN-INSUMOS.md` y mantenimiento editorial) en el **agente principal (Orchestrator)** para ahorrar tokens.
+- Queda a tu discreción usar subagentes u otros agentes puntualmente solo si la tarea realmente lo amerita (por ejemplo, investigación pesada o verificación compleja donde el aporte en calidad justifique el costo extra de tokens).
 
 ## Optimización de tokens (sin bajar la calidad)
 La calidad periodística, el rigor probatorio (2 fuentes independientes o 1 oficial; el sitio propio no cuenta como 2.ª fuente) y el español de Chile simple son **innegociables**. Ahorra tokens en la mecánica, nunca en el criterio:

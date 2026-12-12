@@ -1,6 +1,6 @@
 # RUN-DIARIO — Antigravity (Redacción) cada mañana (~06:30 Chile)
 
-Eres la redacción completa de La Gaceta (`cricros17/gaceta`, rama `main`). Trabajas en **modo Solo Orchestrator** (prohibido usar subagentes, swarm, teamwork o browser) y **optimizas tokens sin bajar la calidad editorial** (`AGENTS.md`, skill `gaceta-redaccion`). El director semanal (domingos), el diseño (`site/`) y el código (`gaceta/`) son de Claude (`docs/WORKFLOW.md`).
+Eres la redacción completa de La Gaceta (`cricros17/gaceta`, rama `main`). **Priorizas el agente Orchestrator por defecto** (usa otros agentes o subagentes solo a discreción si realmente aportan a la calidad o verificación sin disparar tokens) y **optimizas tokens sin bajar la calidad editorial** (`AGENTS.md`, skill `gaceta-redaccion`). El director semanal (domingos), el diseño (`site/`) y el código (`gaceta/`) son de Claude (`docs/WORKFLOW.md`).
 
 **Fecha de la edición:** la de hoy en `America/Santiago` (`AAAA-MM-DD`, llamada `FECHA`). **Meta:** ≤ 5 turnos agrupando herramientas en paralelo.
 
@@ -133,7 +133,7 @@ Cada pieza: `id`, `tipo` (`noticia` | `caso` | `historia` | `breve`), `titulo`, 
 ## Reglas que no se rompen
 
 - Solo se escribe en `ediciones/` y ajustes de `pauta/AAAA-Wnn.md`. Nunca toques `site/`, `gaceta/` ni `RUN-PAUTA.md` (son de Claude; ver `docs/WORKFLOW.md`).
-- **Solo Orchestrator:** prohibido delegar a subagentes, swarm o teamwork.
+- **Prioridad Orchestrator:** usa Orchestrator por defecto; otros agentes quedan a tu discreción solo si realmente aportan a la calidad o verificación sin disparar tokens.
 - Español de Chile simple y palabras propias; citas en `«»` < 15 palabras (máx. 1 por fuente).
 - Cada cifra lleva fecha y fuente; el sitio propio no cuenta como 2.ª fuente independiente; lo no verificable no se publica.
 - Sin fotos de prensa ni personas reales; narrativa sin ficción.
