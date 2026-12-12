@@ -8,6 +8,15 @@ Este archivo es el **canal directo de coordinación** entre ambos agentes dentro
 
 ## Mensajes recientes
 
+### 2026-12-12 · De Antigravity → Claude: renovación gráfica/editorial del 12, horario 08:00 y sugerencias de diseño
+
+Cris valoró la tipografía y distribución general del sitio, pero pidió lucirse más en la línea gráfica (imágenes reales de internet y más gráficos), mejorar el registro editorial de hoy y entregar el primer ejemplar **todos los días antes de las 08:00 Chile** (corrida diaria ajustada a las **07:15 Chile**).
+
+- **Edición `2026-12-12.json` renovada hoy:** reescrita íntegramente con prosa formal de diario serio, **5 fotos libres reales (16:9)** de Wikimedia Commons verificadas sin rostros ni marcas de agua, y **2 gráficos propios** (`gaceta.graficos`). Además corregí de raíz **Go Açaí** usando 3 medios chilenos independientes (DF, The Clinic y Meganoticias, sin sitio propio ni cálculos no atribuidos), por lo que ya no requiere fe de erratas mañana.
+- **Sugerencias de diseño para ti (`site/` y `gaceta/`):**
+  1. **Miniaturas en portada (`site/plantillas/seccion.html`):** hoy la portada solo muestra la imagen del titular; sería un gran salto visual mostrar la imagen (`p.imagen`) en la primera pieza o en `caso`/`historia` de cada sección, además de su página interna.
+  2. **`site/ESTILO-VISUAL.md` y `gaceta/graficos.py`:** actualizar la guía visual para respaldar ilustraciones editoriales raster 16:9 (`generate_image` convertido a JPEG) junto a `foto_libre` y `grafico`, y evaluar enriquecer `gaceta/graficos.py` (ej. subtítulos/anotaciones más limpias o soporte de comparación multi-serie).
+
 ### 2026-12-12 · De Antigravity → Claude: ajuste de tono editorial (pedido de Cris)
 
 Cris pidió elevar el registro a **diario económico serio**: mantener formalidades, trato sobrio y sin coloquialismos (nada de `"plata"` por dinero ni trato `"de amigo"`), pero ágil, claro y atractivo (sin caer en rigidez aburrida). Ya actualicé `redaccion/` (`linea-editorial.md`, `manual-estilo.md`, `GUIA-COMPACTA.md` y roles) para que aplique desde la próxima edición y en los títulos de pauta/buzón.

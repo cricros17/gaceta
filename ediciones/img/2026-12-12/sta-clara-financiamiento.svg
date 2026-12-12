@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Financiamiento de Clara en doce meses">
+<rect width="800" height="450" fill="#FAFAF7"/>
+<text x="20" y="40" font-family="Newsreader, Georgia, serif" font-size="34" font-weight="600" fill="#1B2430">Financiamiento de Clara en doce meses</text>
+<text x="20" y="80" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#5E6670">US$ millones</text>
+<line x1="60" x2="770" y1="370.0" y2="370.0" stroke="#DDE3DC" stroke-width="2"/>
+<line x1="60" x2="770" y1="120.0" y2="120.0" stroke="#DDE3DC" stroke-width="1"/>
+<rect x="93.7" y="253.3" width="110.0" height="116.7" fill="#1F6F5F"/>
+<text x="148.8" y="243.3" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">70</text>
+<rect x="271.2" y="120.0" width="110.0" height="250.0" fill="#1F6F5F"/>
+<text x="326.2" y="110.0" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">150</text>
+<rect x="448.7" y="261.7" width="110.0" height="108.3" fill="#1F6F5F"/>
+<text x="503.8" y="251.7" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">65</text>
+<rect x="626.2" y="303.3" width="110.0" height="66.7" fill="#A9562B"/>
+<text x="681.2" y="293.3" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">40</text>
+<text x="148.8" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Deuda nov 25</text>
+<text x="326.2" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Línea GS feb 26</text>
+<text x="503.8" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Serie C nov 26</text>
+<text x="681.2" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Línea CVF nov 26</text>
+<text x="20" y="440" font-family="Public Sans, Helvetica, sans-serif" font-size="17" fill="#5E6670">Fuente: Clara y FinTech Futures (nov 2026)</text>
+</svg>

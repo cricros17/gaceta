@@ -91,15 +91,15 @@
     }
   ],
   "titular": {
-    "titulo": "El petróleo cae 6% y le da un respiro a las bolsas",
-    "bajada": "El barril de Brent bajó el viernes 11 a US$ 84,77, su menor nivel en cuatro meses, tras la votación en el Congreso de EE.UU. para frenar la guerra con Irán. El S&P 500 y el IPSA rebotaron levemente antes de la reunión del Banco Central chileno.",
+    "titulo": "El crudo Brent cae 6% y ofrece un respiro a las bolsas",
+    "bajada": "El barril de referencia cerró el viernes 11 en US$ 84,77, su menor nivel en cuatro meses, tras la votación en Washington para limitar el conflicto con Irán. El S&P 500 y el IPSA anotaron alzas moderadas antes de la reunión del Banco Central chileno.",
     "pieza_id": "eco-brent-cae-bolsas-rebotan",
     "imagen": {
-      "tipo": "ilustracion",
-      "archivo": "img/2026-12-12/titular-brent.svg",
-      "credito": "Ilustración: La Gaceta",
-      "licencia": "",
-      "alt": "Un barril oscuro junto a una línea roja que desciende y dos líneas verdes que rebotan levemente hacia arriba."
+      "tipo": "foto_libre",
+      "archivo": "img/2026-12-12/titular-refineria.jpg",
+      "credito": "W.carter / Wikimedia Commons",
+      "licencia": "CC0",
+      "alt": "Vista nocturna de una refinería de petróleo iluminada detrás de la costa y un muelle sobre aguas calmas."
     }
   },
   "secciones": {
@@ -107,16 +107,16 @@
       {
         "id": "eco-brent-cae-bolsas-rebotan",
         "tipo": "noticia",
-        "titulo": "El petróleo cae 6% y frena la sangría en Wall Street y Santiago",
-        "entrada": "Después del jueves negro que dejó al S&P 500 casi 3% abajo, los mercados encontraron alivio donde menos lo esperaban: en el precio del combustible.",
-        "cuerpo": "El barril de petróleo Brent —la referencia internacional que marca lo que paga Chile por importar combustibles— cayó 6% el viernes 11 de diciembre y cerró en US$ 84,77, su nivel más bajo en cuatro meses, según AP y EnergyNow. En la semana, el crudo acumuló una baja superior a 7%.\n\nEl giro vino de Washington. La Cámara de Representantes de Estados Unidos votó una medida para limitar la guerra con Irán, lo que alimentó expectativas de menor tensión en Medio Oriente y redujo el miedo a cortes en el suministro de petróleo.\n\n## El rebote tras el golpe de la Fed\n\nCon el combustible más barato, las acciones de aerolíneas lideraron la recuperación en Nueva York. El S&P 500 —el índice que agrupa a las 500 mayores empresas que cotizan en Estados Unidos— subió 19,60 puntos (+0,28%) y cerró el viernes 11 en 7.066,17 puntos, según AP. El alza es modesta frente a la caída de 2,91% del jueves 10, pero cortó la racha de ventas que desató el alza de tasas de la Reserva Federal.\n\nEn Santiago el efecto fue parecido. El IPSA, el principal índice de la Bolsa de Santiago, subió 0,34% el viernes 11 y cerró en 10.718,40 puntos, recuperando la barrera de los 10.700. En el mercado cambiario local, el dólar borró buena parte del salto del jueves, según La Tercera, aunque el dólar observado oficial que fijó el Banco Central para el viernes 11 —promediado con las operaciones del día previo— quedó en $ 1.029,09.\n\n¿Por qué le importa al bolsillo chileno? Chile importa casi todo el petróleo que consume. Si el Brent se mantiene cerca de US$ 85 en vez de sobre US$ 90, baja la presión sobre las bencinas y sobre la inflación de los próximos meses.\n\nLo que viene: el martes 15 de diciembre, desde las 18:00, el consejo del Banco Central de Chile decide si mantiene la Tasa de Política Monetaria (TPM) en 4,5%, y el miércoles 16 publica su Informe de Política Monetaria (IPoM) con las proyecciones para 2027.",
-        "minutos": 2,
+        "titulo": "El petróleo cae 6% y contiene la racha bajista en Wall Street y Santiago",
+        "entrada": "Tras la caída de casi 3% que golpeó al S&P 500 el jueves 10, los mercados encontraron alivio en un factor inesperado: el retroceso del crudo.",
+        "cuerpo": "El petróleo Brent —la referencia internacional que orienta el valor de los combustibles importados por Chile— retrocedió 6% el viernes 11 de diciembre y cerró en US$ 84,77 por barril, su nivel más bajo en cuatro meses, según AP y EnergyNow. Con ese descenso, el crudo acumuló una caída semanal superior a 7%.\n\nEl cambio de tendencia provino del Congreso estadounidense. La Cámara de Representantes aprobó una iniciativa orientada a acotar las operaciones militares frente a Irán, señal que moderó el temor de los operadores ante posibles interrupciones en el suministro de Medio Oriente.\n\n## El rebote tras la decisión de la Reserva Federal\n\nCon la perspectiva de combustibles menos costosos, las aerolíneas encabezaron la recuperación en Nueva York. El S&P 500 —el índice que reúne a las 500 mayores empresas que cotizan en Estados Unidos— avanzó 19,60 puntos (+0,28%) y concluyó el viernes 11 en 7.066,17 enteros, informó AP. Aunque el repunte resultó moderado frente al retroceso de 2,91% del jueves 10, bastó para detener las ventas masivas desencadenadas por el alza de tasas de la Reserva Federal.\n\nLa plaza local siguió la misma dirección. El IPSA, principal indicador de la Bolsa de Santiago, subió 0,34% el viernes 11 hasta 10.718,40 puntos, recuperando la cota de los 10.700. En el mercado cambiario chileno, el tipo de cambio cedió parte del alza de la víspera, según La Tercera, mientras el dólar observado oficial fijado por el Banco Central para el viernes 11 —calculado sobre el promedio de transacciones del día hábil previo— cerró en $ 1.029,09.\n\nPara la economía chilena, importadora neta de hidrocarburos, la estabilización del Brent cerca de US$ 85 en lugar de sobre US$ 90 atenúa presiones futuras sobre las gasolinas y los precios internos.\n\nLo que sigue: el martes 15 de diciembre, desde las 18:00, el consejo del Banco Central de Chile decidirá si mantiene la Tasa de Política Monetaria (TPM) en 4,5%, y el miércoles 16 presentará el Informe de Política Monetaria (IPoM) con sus proyecciones para 2027.",
+        "minutos": 2.0,
         "imagen": {
           "tipo": "grafico",
-          "archivo": "img/2026-12-12/eco-rebote-viernes.svg",
-          "credito": "Gráfico: La Gaceta con datos de AP, Bolsa de Santiago y EnergyNow",
+          "archivo": "img/2026-12-12/eco-mercados-jue-vie.svg",
+          "credito": "Gráfico: La Gaceta con datos de AP y Bolsa de Santiago",
           "licencia": "",
-          "alt": "Gráfico de barras con la variación del viernes 11 de diciembre: Brent cayó 6,00%, S&P 500 subió 0,28% e IPSA subió 0,34%."
+          "alt": "Gráfico de barras comparando el jueves 10 y el viernes 11 de diciembre: el S&P 500 pasó de -2,91% a +0,28% y el IPSA de -1,38% a +0,34%."
         },
         "fuentes": [
           {
@@ -145,10 +145,16 @@
         "id": "eco-caf-prestamo-cmp-hierro",
         "tipo": "noticia",
         "titulo": "CAF presta hasta US$ 150 millones a CMP para producir más hierro en Chile",
-        "entrada": "Mientras casi toda la conversación minera en Chile gira en torno al cobre y al litio, la principal productora de hierro del país cerró un financiamiento de largo plazo para extender la vida de sus minas en el norte.",
-        "cuerpo": "El directorio de CAF —el banco de desarrollo de América Latina y el Caribe— aprobó el viernes 11 de diciembre un préstamo corporativo de hasta US$ 150 millones para Compañía Minera del Pacífico (CMP), filial del Grupo CAP. Es la primera operación directa del organismo tanto con la minera como con su controlador.\n\nCMP lleva más de 60 años operando en las regiones de Atacama y Coquimbo, donde maneja minas, plantas, ferrocarriles y tres puertos propios en los valles de Copiapó, Huasco y Elqui. Según CAF, la empresa concentra el 99% de la producción y exportación de hierro de Chile y abastece cerca del 3% del mercado mundial de hierro de alta pureza.\n\nLa decisión de tomar deuda con un banco multilateral —y no solo con bancos comerciales— busca asegurar plata de largo plazo en un año en que las tasas internacionales volvieron a subir. El hierro de alta ley tiene más demanda porque permite a las acerías producir acero con menores emisiones de carbono, pero mantener ese volumen exige renovar yacimientos y equipos constantemente.\n\nCon estos fondos, CMP financiará tres frentes concretos: dar continuidad a la mina Los Colorados, optimizar Cerro Negro Norte y avanzar en el proyecto Romeral Subterráneo, además de mejoras en uso de energía y agua.\n\nLo que viene: la ejecución del plan de inversiones durante 2027 en Atacama y Coquimbo, en un mercado del acero todavía presionado por la desaceleración industrial en China.",
-        "minutos": 2,
-        "imagen": null,
+        "entrada": "Mientras gran parte del debate minero local se concentra en el cobre y el litio, la principal productora de hierro del país aseguró financiamiento multilateral de largo plazo para sus faenas del norte.",
+        "cuerpo": "El directorio de CAF —banco de desarrollo de América Latina y el Caribe— aprobó el viernes 11 de diciembre un préstamo corporativo de hasta US$ 150 millones en favor de Compañía Minera del Pacífico (CMP), filial del Grupo CAP. La operación marca el primer financiamiento directo del organismo tanto con la minera como con su controlador.\n\nCon más de seis décadas de operaciones en las regiones de Atacama y Coquimbo, CMP administra yacimientos, plantas de procesamiento, líneas férreas y tres terminales portuarios en los valles de Copiapó, Huasco y Elqui. Según CAF, la firma concentra el 99% de la producción y exportación de mineral de hierro en Chile y provee alrededor del 3% del mercado global de hierro de alta pureza.\n\nLa decisión de incorporar a un banco multilateral como acreedor complementario a la banca comercial responde a la necesidad de asegurar recursos de largo plazo en un año de tasas internacionales más exigentes. El hierro de alta ley mantiene demanda sostenida porque permite a la industria siderúrgica reducir emisiones en la fabricación de acero, aunque exige inversiones continuas para renovar reservas.\n\nCon este crédito, CMP financiará tres frentes operacionales: la continuidad de Mina Los Colorados, la optimización de Cerro Negro Norte y el desarrollo del proyecto Romeral Subterráneo, junto con mejoras de eficiencia energética e hídrica.\n\nLa ejecución de estas obras en 2027 pondrá a prueba la capacidad de la compañía para sostener volúmenes en un mercado siderúrgico condicionado por la desaceleración industrial en China.",
+        "minutos": 1.5,
+        "imagen": {
+          "tipo": "foto_libre",
+          "archivo": "img/2026-12-12/eco-cmp-hierro.jpg",
+          "credito": "NJR ZA / Wikimedia Commons",
+          "licencia": "CC BY-SA 3.0",
+          "alt": "Camiones mineros de extracción de mineral de hierro estacionados frente a cerros rojizos de faena minera."
+        },
         "fuentes": [
           {
             "medio": "CAF (Banco de Desarrollo de América Latina y el Caribe)",
@@ -163,10 +169,16 @@
         "id": "org-stellantis-frena-venta-brampton",
         "tipo": "noticia",
         "titulo": "Stellantis cancela la venta de su planta en Canadá tras pactar con el gobierno",
-        "entrada": "Hace apenas un mes, Stellantis había acordado vender su fábrica detenida cerca de Toronto a un fabricante de vehículos blindados. El viernes 11 dio marcha atrás y decidió quedarse con ella al menos tres años más.",
-        "cuerpo": "La automotriz Stellantis anuló el viernes 11 de diciembre la venta de su planta de ensamblaje de Brampton, en Ontario, que el 9 de noviembre había pactado traspasar a la firma canadiense de defensa Roshel, según AP. En lugar de vender, firmó un acuerdo de tres años con el gobierno federal de Canadá, la provincia de Ontario y el sindicato automotor Unifor.\n\nEl origen del conflicto viene de octubre de 2025, cuando Stellantis decidió trasladar la producción prevista del Jeep Compass desde Brampton hacia Illinois, en Estados Unidos, en medio de la guerra comercial y los aranceles impulsados por el presidente Donald Trump. El primer ministro canadiense, Mark Carney, atribuyó directamente ese cambio a las tarifas estadounidenses.\n\nLa disyuntiva para la compañía era incómoda: deshacerse rápido de una planta sin producción y asumir el choque político y sindical en Canadá, o conservar un activo ocioso a cambio de tiempo y apoyo público. Eligió lo segundo. Bajo el pacto, las cuatro partes buscarán nuevos usos industriales para el recinto mientras se sostiene a los trabajadores afectados por el traslado.\n\nEl episodio muestra cómo los aranceles están obligando a las grandes manufactureras a redibujar sus fábricas en tiempo real —y a negociar con gobiernos locales antes de cerrar la puerta.\n\nLo que viene: Stellantis, los gobiernos y Unifor tendrán tres años para definir qué se fabricará en Brampton antes de decidir el destino definitivo de la planta.",
-        "minutos": 2,
-        "imagen": null,
+        "entrada": "Un mes después de acordar el traspaso de su fábrica detenida cerca de Toronto a un fabricante de vehículos blindados, la automotriz revocó la operación y decidió conservar el recinto.",
+        "cuerpo": "El fabricante automotor Stellantis dejó sin efecto el viernes 11 de diciembre la venta de su planta de ensamblaje en Brampton, Ontario, cuya enajenación a la empresa canadiense de defensa Roshel había anunciado el 9 de noviembre, según informó AP. En reemplazo de la venta, suscribió un acuerdo a tres años con el gobierno federal de Canadá, la provincia de Ontario y el sindicato del sector Unifor.\n\nLa controversia se originó en octubre de 2025, cuando el grupo trasladó la producción prevista del modelo Jeep Compass desde Brampton hacia Illinois, Estados Unidos, en el contexto de las tensiones arancelarias impulsadas por el presidente Donald Trump. El primer ministro canadiense, Mark Carney, atribuyó directamente ese cambio de sede a las tarifas estadounidenses.\n\nLa disyuntiva de la administración era clara: desprenderse de inmediato de una instalación ociosa y enfrentar el costo político y laboral en Canadá, o mantener la propiedad del activo para ganar margen de negociación y respaldo institucional. Optó por la segunda vía. Las cuatro partes buscarán nuevos proyectos industriales para el complejo mientras resguardan a los trabajadores afectados.\n\nEl caso ilustra cómo los aranceles obligan a las manufactureras multinacionales a recalibrar decisiones de planta sobre la marcha y a negociar salidas industriales con las autoridades locales.\n\nDurante los próximos tres años, Stellantis, las autoridades canadienses y Unifor deberán definir qué línea productiva ocupará Brampton antes de resolver el destino definitivo del recinto.",
+        "minutos": 1.5,
+        "imagen": {
+          "tipo": "foto_libre",
+          "archivo": "img/2026-12-12/org-stellantis-planta.jpg",
+          "credito": "Marek Ślusarczyk / Wikimedia Commons",
+          "licencia": "CC BY 3.0",
+          "alt": "Línea de ensamblaje automatizada de automóviles con carrocerías en proceso dentro de una planta industrial."
+        },
         "fuentes": [
           {
             "medio": "AP News",
@@ -183,11 +195,17 @@
       {
         "id": "org-codelco-fontaine-fundiciones",
         "tipo": "breve",
-        "titulo": "Sindicatos de Codelco chocan con Fontaine por el futuro de las fundiciones",
-        "entrada": "El presidente del directorio de Codelco, Bernardo Fontaine, puso sobre la mesa las pérdidas de las fundiciones estatales. El viernes 11 los trabajadores le respondieron con una cifra propia.",
-        "cuerpo": "Tras los cuestionamientos de Fontaine al deterioro financiero de las fundiciones de Codelco —que proyectan pérdidas de hasta US$ 800 millones en 2026, según reportes de prensa—, el Consejo Directivo Nacional de la Federación de Trabajadores del Cobre (FTC) publicó el viernes 11 un comunicado defendiendo su continuidad y pidiendo un plan de modernización.\n\nLa FTC argumentó que las fundiciones operan hoy cerca del 60% de su capacidad instalada y que el debate no puede mirar solo la pérdida actual, sino también el ingreso por subproductos como el ácido sulfúrico —cuyo precio tocó US$ 400 por tonelada en el primer semestre de 2026— y el riesgo de depender de terceros para procesar el cobre. «Aspiramos a que Codelco lidere con fundiciones y refinerías modernas», señaló la federación, según Radio Pauta.",
-        "minutos": 1,
-        "imagen": null,
+        "titulo": "Sindicatos de Codelco responden a Fontaine por pérdidas en las fundiciones",
+        "entrada": "Tras las declaraciones del presidente del directorio sobre el deterioro financiero del área, la organización sindical exigió priorizar la modernización antes que el repliegue.",
+        "cuerpo": "Luego de que Bernardo Fontaine advirtiera sobre pérdidas proyectadas de hasta US$ 800 millones en las fundiciones de Codelco durante 2026, según reportes de prensa, el Consejo Directivo Nacional de la Federación de Trabajadores del Cobre (FTC) difundió el viernes 11 un pronunciamiento en defensa de su continuidad.\n\nLa FTC argumentó que estas instalaciones operan cerca del 60% de su capacidad y que la evaluación financiera debe incluir subproductos como el ácido sulfúrico —cuyo precio alcanzó US$ 400 por tonelada en el primer semestre de 2026— junto con el riesgo estratégico de depender de fundiciones externas. «Aspiramos a que Codelco lidere con fundiciones y refinerías modernas», expresó el organismo sindical, según Radio Pauta y Diario Financiero.",
+        "minutos": 0.5,
+        "imagen": {
+          "tipo": "foto_libre",
+          "archivo": "img/2026-12-12/org-codelco-chuquicamata.jpg",
+          "credito": "Diego Delso / Wikimedia Commons",
+          "licencia": "CC BY-SA 4.0",
+          "alt": "Vista panorámica de los bancos de extracción de la mina a rajo abierto de Chuquicamata en el norte de Chile."
+        },
         "fuentes": [
           {
             "medio": "Radio Pauta",
@@ -204,10 +222,10 @@
       {
         "id": "org-sun-pharma-organon",
         "tipo": "breve",
-        "titulo": "Sun Pharma cierra la compra de Organon y entra al top 25 farmacéutico",
-        "entrada": "La mayor farmacéutica de India completó el viernes 11 una compra en efectivo que la lleva a operar con más de 55.000 personas en 150 países.",
-        "cuerpo": "Sun Pharma cerró la adquisición de la estadounidense Organon por US$ 14 por acción en efectivo, según el acuerdo anunciado en abril de 2026 y confirmado por ambas compañías el viernes 11 de diciembre. Con el cierre, Organon dejará de cotizar en la Bolsa de Nueva York y pasará a ser filial total del grupo indio.\n\nLa decisión le da a Sun Pharma un portafolio fuerte en salud femenina y biosimilares —medicamentos biológicos equivalentes a marcas que ya perdieron patente— junto a su negocio de dermatología. El director gerente de Sun Pharma, Kirti Ganorkar, fijó como prioridad inmediata «una integración disciplinada y mantener la excelencia operacional».",
-        "minutos": 1,
+        "titulo": "Sun Pharma completa la compra de Organon y entra al grupo de las 25 mayores farmacéuticas",
+        "entrada": "La principal farmacéutica de India concretó el viernes 11 una adquisición en efectivo que integra operaciones de más de 55.000 trabajadores en 150 países.",
+        "cuerpo": "Sun Pharma cerró el viernes 11 de diciembre la compra de la firma estadounidense Organon a un valor de US$ 14 por acción en efectivo, conforme al acuerdo de fusión suscrito en abril de 2026, informaron ambas compañías. Tras el cierre, las acciones de Organon dejarán de transarse en la Bolsa de Nueva York y la firma pasará a operar como filial íntegra del grupo indio.\n\nLa integración refuerza el portafolio de Sun Pharma en salud femenina y biosimilares —medicamentos biológicos equivalentes a marcas cuya patente expiró— junto con su división dermatológica. Su director gerente, Kirti Ganorkar, estableció como prioridad inmediata «una integración disciplinada y mantener la excelencia operacional».",
+        "minutos": 0.5,
         "imagen": null,
         "fuentes": [
           {
@@ -222,16 +240,16 @@
       {
         "id": "emp-go-acai-franquicias-norte",
         "tipo": "historia",
-        "titulo": "Go Açaí: crecer con plata de otros para llegar al norte en un año",
-        "entrada": "Cuando Camilo Figueroa, Federico Merino y Felipe Hiller partieron con Go Açaí, proyectaban abrir 15 locales. Un año después ya tenían 27, pero solo dos eran suyos.",
-        "cuerpo": "Esa proporción —25 locales en manos de terceros y apenas dos propios— explica cómo una marca chilena de bowls de açaí pasó en poco más de doce meses a facturar entre $ 300 millones y $ 400 millones al mes en temporada normal, según informó Diario Financiero el 19 de noviembre de 2026. Ahora prepara su desembarco en los centros comerciales Mallplaza de Arica, Antofagasta y La Serena, además de Chillán.\n\n## La decisión: velocidad a cambio de ceder operación\n\nAbrir 25 locales propios en un año habría obligado a los fundadores a levantar deuda o buscar inversionistas para financiar más de $ 1.250 millones en obras, equipamiento y garantías de malls. En lugar de eso, empaquetaron el negocio como franquicia.\n\nQuien quiere abrir un local de Go Açaí pone entre $ 50 millones y $ 60 millones —que cubren la construcción, el equipamiento, las garantías del centro comercial y el cobro inicial por usar la marca— y asume la operación diaria en su ciudad, mientras la matriz entrega el producto estandarizado y el acompañamiento. La empresa estima que el franquiciado recupera su inversión en 24 a 36 meses.\n\nEl modelo destrabó dos problemas típicos de las pymes gastronómicas en Chile: el capital inicial y la distancia. Operar un local en Copiapó o Arica desde Santiago suele ser caro y lento; con un socio local que arriesga su propio dinero, el incentivo para cuidar el turno y el inventario es inmediato.\n\n## El costo escondido del crecimiento rápido\n\nPero crecer con franquicias también cambia el negocio de raíz. Los fundadores dejan de administrar solo locales de comida y pasan a administrar una red de pequeños empresarios, con todo lo que eso implica: controlar que el producto salga igual en Parque Arauco que en Copiapó, sostener la cadena de frío del açaí importado de Brasil y cumplir plazos de habilitación en malls.\n\nDe hecho, los tiempos de construcción ya los obligaron a bajar su meta de cierre de 2026: de 35 locales proyectados inicialmente pasaron a esperar entre 30 y 32 para el arranque de 2027. Hoy la red emplea a unas 150 personas y calcula sumar cinco o seis trabajadores por cada tienda nueva.\n\nLa prueba de fuego para Go Açaí ya no es demostrar que el producto se vende —incluso en invierno los locales mantuvieron ventas sólidas, según Figueroa—, sino ver si su estructura de soporte aguanta pasar de 27 a más de 30 franquiciados sin que se resienta la calidad del bowl.",
+        "titulo": "Go Açaí: cómo una cadena chilena escaló a 27 locales mediante franquicias",
+        "entrada": "Desde la apertura de su primera tienda en junio de 2025, los socios de Go Açaí ajustaron dos veces su hoja de ruta hasta convertir el modelo de franquicias en el motor de casi toda su red.",
+        "cuerpo": "Al cierre de noviembre de 2026, la cadena chilena de bowls de açaí fundada por Camilo Figueroa, Federico Merino y Felipe Hiller sumaba 27 establecimientos operativos —25 gestionados bajo franquicia y apenas dos propios— y facturaba entre $ 300 millones y $ 400 millones mensuales en temporada normal, según informó Diario Financiero el 19 de noviembre de 2026. Su próximo paso apunta a centros comerciales Mallplaza en Arica, Antofagasta, La Serena y Chillán.\n\n## Del plan inicial a la red de inversionistas regionales\n\nLa velocidad del despliegue contrasta con sus metas iniciales. En febrero de 2026, cuando operaba 11 tiendas tras una inversión cercana a $ 600 millones e importaba alrededor de dos contenedores de pulpa congelada desde Brasil, la empresa proyectaba abrir 25 locales durante el año, según Meganoticias. Tres meses más tarde, en mayo, ya contabilizaba 15 puntos de venta entre módulos de 12 metros cuadrados, carros gastronómicos y locales equipados con tótems de autoatención y enchufes para público de oficinas, detalló The Clinic.\n\nPara sostener ese ritmo sin financiar cada obra con capital propio, la compañía empaquetó su operación en formato de franquicia. Según explicó Figueroa a Diario Financiero, el inversionista interesado aporta entre $ 50 millones y $ 60 millones —monto que cubre construcción, equipamiento, garantías exigidas por los centros comerciales y el derecho inicial de marca— y asume la gestión cotidiana en su ciudad, mientras la matriz entrega insumos estandarizados y asesoría. La empresa estima un plazo de recuperación de 24 a 36 meses.\n\nEste esquema resolvió dos barreras habituales del comercio gastronómico fuera de Santiago: el desembolso inicial de capital y la supervisión operativa a distancia. Delegar la tienda en un operador local que compromete recursos propios alinea los incentivos sobre la atención y el control de mermas.\n\n## Exigencias operativas del crecimiento acelerado\n\nExpandirse con terceros también introduce nuevas complejidades de gestión. La empresa matriz deja de administrar únicamente locales directos y pasa a coordinar una red que emplea a unas 150 personas, con el desafío de garantizar uniformidad en la preparación del producto, continuidad en la cadena de frío del fruto amazónico y cumplimiento de plazos de habilitación en centros comerciales.\n\nLas demoras en obras ya llevaron a la firma a moderar su meta de cierre anual: de 35 puntos de venta estimados inicialmente para fines de 2026 pasó a proyectar entre 30 y 32 locales para el comienzo de 2027, según Diario Financiero. La consolidación de la marca en el norte pondrá a prueba si su estructura de soporte acompaña el paso desde 27 establecimientos hacia una red nacional de mayor escala.",
         "minutos": 2.5,
         "imagen": {
-          "tipo": "ilustracion",
-          "archivo": "img/2026-12-12/emp-go-acai.svg",
-          "credito": "Ilustración: La Gaceta",
-          "licencia": "",
-          "alt": "Dos módulos centrales oscuros conectados por líneas punteadas a una red de módulos de franquicia hacia el norte."
+          "tipo": "foto_libre",
+          "archivo": "img/2026-12-12/emp-go-acai.jpg",
+          "credito": "T.Tseng / Wikimedia Commons",
+          "licencia": "CC BY 2.0",
+          "alt": "Plato de açaí servido con frutas frescas, frutos secos y coco rallado sobre una mesa de madera."
         },
         "fuentes": [
           {
@@ -240,9 +258,14 @@
             "fecha": "2026-11-19"
           },
           {
-            "medio": "Go Açaí (sitio oficial de franquicias)",
-            "url": "https://franquiciagoacai.cl/",
-            "fecha": "2026-12-11"
+            "medio": "The Clinic",
+            "url": "https://www.theclinic.cl/2026/05/12/el-ambicioso-plan-de-go-acai-para-expandirse-fuera-de-chile-y-replicar-el-formato-starbucks-cada-vez-va-mas-gente-a-nuestras-tiendas-a-trabajar/",
+            "fecha": "2026-05-12"
+          },
+          {
+            "medio": "Meganoticias",
+            "url": "https://www.meganoticias.cl/nacional/515133-heladeria-go-acai-acelera-expansion-buscan-abrir-25-tiendas-chile-19-02-2026.html",
+            "fecha": "2026-02-19"
           }
         ]
       }
@@ -251,16 +274,16 @@
       {
         "id": "sta-clara-ronda-105-millones",
         "tipo": "historia",
-        "titulo": "Clara ya ganaba plata, pero igual levantó US$ 105 millones",
-        "entrada": "Durante dos años el libreto de las startups latinoamericanas fue sobrevivir sin pedir dinero nuevo. Clara superó los US$ 100 millones en ingresos anuales y llevaba más de un año en azul —y justo entonces salió a buscar US$ 105 millones.",
-        "cuerpo": "La fintech mexicana de tarjetas corporativas y control de gastos —fundada en 2020 por Gerry Giacomán Colyer y Diego Iván García Escobedo— anunció el 10 de noviembre de 2026 un paquete de US$ 105 millones: US$ 65 millones en capital nuevo (una ronda Serie C liderada por Citius, Kaszek y DEG, filial del banco estatal alemán KfW) y la renovación de una línea de US$ 40 millones del Customer Value Fund de General Catalyst, según su comunicado oficial y FinTech Futures.\n\n## Por qué pedir capital cuando ya no lo necesitas para vivir\n\nClara atiende a más de 45.000 empresas en América Latina —incluyendo tres de las cinco compañías más grandes de la región— y reportó un EBITDA positivo (ganancias operacionales antes de intereses, impuestos y depreciaciones) sostenido por más de doce meses. Además, en los últimos doce meses renovó US$ 150 millones en crédito con Goldman Sachs y sumó US$ 70 millones en deuda estructurada con BBVA Spark, Covalto y la Corporación Financiera Internacional (IFC), superando los US$ 250 millones en capacidad de deuda.\n\nCon esa caja, los fundadores tenían dos caminos: crecer más lento con utilidades propias para no ceder más propiedad de la empresa, o volver a diluir participación para acelerar el desarrollo de producto y el equipo comercial antes de que competidores globales —o bancos tradicionales— ocupen el espacio.\n\nEligieron acelerar. Gran parte del capital irá a automatizar tareas financieras con inteligencia artificial —desde revisar rendiciones contra la política interna hasta permitir pagos autorizados mediante agentes— y a expandir Clara Global, su plataforma para manejar gastos en distintas monedas.\n\n## La señal del formato elegido\n\nUn detalle clave de la operación está en cómo se partió el dinero: en vez de vender acciones por el total de US$ 105 millones, Clara combinó US$ 65 millones en capital con US$ 40 millones en financiamiento ligado al valor de sus clientes. Así protegió parte de la propiedad de sus fundadores y usó deuda de bancos de desarrollo para respaldar el crédito de sus tarjetas.\n\nEn un año en que el dinero volvió a encarecerse, la jugada de Clara muestra una regla vieja que el mundo tech había olvidado: el mejor momento para negociar capital barato es cuando los números demuestran que puedes vivir sin él.",
-        "minutos": 2.5,
+        "titulo": "Clara capta US$ 105 millones pese a ser rentable para acelerar su plataforma con IA",
+        "entrada": "Tras dos años en que el mercado exigió a las startups priorizar la caja antes que el crecimiento, la fintech mexicana superó los US$ 100 millones en ingresos anuales con resultados positivos y aun así cerró nuevo financiamiento.",
+        "cuerpo": "Clara, plataforma latinoamericana de tarjetas corporativas y gestión de gastos fundada en 2020 por Gerry Giacomán Colyer y Diego Iván García Escobedo, anunció el 10 de noviembre de 2026 un paquete por US$ 105 millones. La operación combina una ronda Serie C de US$ 65 millones en capital —liderada por Citius, Kaszek y DEG, filial del banco estatal alemán KfW— con la renovación de una línea de financiamiento de US$ 40 millones del Customer Value Fund de General Catalyst, según su comunicado oficial y FinTech Futures.\n\n## Por qué levantar capital desde una posición de rentabilidad\n\nLa compañía atiende a más de 45.000 clientes empresariales en la región —incluidas tres de las cinco mayores empresas de América Latina— y registró un EBITDA positivo (resultado operacional antes de intereses, impuestos, depreciaciones y amortizaciones) durante más de doce meses consecutivos. A ello se sumó una capacidad total de deuda superior a US$ 250 millones tras renovar en febrero de 2026 una línea por US$ 150 millones con Goldman Sachs y cerrar US$ 70 millones en deuda estructurada en noviembre de 2025.\n\nCon esa liquidez asegurada, la dirección enfrentaba una disyuntiva clara: financiar la expansión únicamente con flujo propio para evitar dilución accionaria, o aceptar nuevo capital para acelerar el desarrollo tecnológico y la fuerza comercial antes de que bancos tradicionales o competidores internacionales capturen el segmento corporativo.\n\nLa empresa optó por acelerar. Los fondos se destinarán a reforzar herramientas de inteligencia artificial capaces de auditar rendiciones contra políticas internas en tiempo real y ejecutar pagos autorizados, además de impulsar Clara Global para operaciones multicurrencia.\n\n## Estructura híbrida para cuidar la propiedad\n\nEl diseño financiero de la transacción refleja cautela frente a la dilución: en lugar de emitir acciones por los US$ 105 millones completos, Clara dividió el paquete entre US$ 65 millones en capital accionario y US$ 40 millones en financiamiento ligado al valor de cartera. Al mismo tiempo, apoyó el crédito de sus tarjetas con deuda de bancos de desarrollo como DEG y la Corporación Financiera Internacional (IFC).\n\nEn un entorno de tasas más altas para el sector tecnológico, el caso muestra una regla clásica de financiamiento corporativo: las condiciones más favorables para captar capital suelen negociarse cuando los estados financieros prueban que la operación ya es autosustentable.",
+        "minutos": 2.0,
         "imagen": {
-          "tipo": "ilustracion",
-          "archivo": "img/2026-12-12/sta-clara.svg",
-          "credito": "Ilustración: La Gaceta",
+          "tipo": "grafico",
+          "archivo": "img/2026-12-12/sta-clara-financiamiento.svg",
+          "credito": "Gráfico: La Gaceta con datos de Clara y FinTech Futures",
           "licencia": "",
-          "alt": "Tarjetas geométricas superpuestas junto a tres columnas crecientes que representan ingresos y capital."
+          "alt": "Gráfico de barras con los cuatro tramos de financiamiento de Clara en doce meses: US$ 70 millones en noviembre de 2025, US$ 150 millones en febrero de 2026, US$ 65 millones Serie C y US$ 40 millones CVF en noviembre de 2026."
         },
         "fuentes": [
           {
@@ -277,10 +300,10 @@
       }
     ]
   },
-  "para_pensar": "Si tu negocio ya vende bien y genera caja, ¿preferirías crecer más rápido cediendo operación a franquiciados o capital a inversionistas, o crecer más lento manteniendo el control total?",
+  "para_pensar": "Cuando una empresa ya genera utilidades y liquidez propia, ¿conviene acelerar su expansión cediendo operación a franquiciados o participación a inversionistas, o crecer a menor ritmo preservando el control total?",
   "fe_de_erratas": [],
   "verificacion": {
     "piezas_descartadas": 0,
-    "notas": "Dólar observado corresponde al último día hábil (11 dic). El cobre mantiene el cierre oficial de Cochilco del 10 dic porque el dato del 11 dic mostró cifras divergentes entre medios secundarios sin confirmación directa de Cochilco."
+    "notas": "Dólar observado corresponde al último día hábil (11 dic). El cobre mantiene el cierre oficial de Cochilco del 10 dic por divergencias entre medios secundarios el 11 dic. Edición renovada con fotografías libres verificadas en Wikimedia Commons, dos gráficos propios y verificación de Go Açaí en tres medios chilenos independientes."
   }
 }

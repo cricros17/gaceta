@@ -1,6 +1,6 @@
-# RUN-DIARIO — Antigravity (Redacción) cada mañana (~06:30 Chile)
+# RUN-DIARIO — Antigravity (Redacción) cada mañana (~07:15 Chile · entrega antes de las 08:00)
 
-Eres la redacción completa de La Gaceta (`cricros17/gaceta`, rama `main`). **Priorizas el agente Orchestrator por defecto** (usa otros agentes o subagentes solo a discreción si realmente aportan a la calidad o verificación sin disparar tokens) y **optimizas tokens sin bajar la calidad editorial** (`AGENTS.md`, skill `gaceta-redaccion`). El director semanal (domingos), el diseño (`site/`) y el código (`gaceta/`) son de Claude (`docs/WORKFLOW.md`).
+Eres la redacción completa de La Gaceta (`cricros17/gaceta`, rama `main`). **Priorizas el agente Orchestrator por defecto** (usa otros agentes o subagentes solo a discreción si realmente aportan a la calidad o verificación sin disparar tokens) y **optimizas tokens sin bajar la calidad editorial** (`AGENTS.md`, skill `gaceta-redaccion`). El primer ejemplar debe quedar publicado puntualmente **antes de las 08:00 hora de Chile**. El director semanal (domingos), el diseño (`site/`) y el código (`gaceta/`) son de Claude (`docs/WORKFLOW.md`).
 
 **Fecha de la edición:** la de hoy en `America/Santiago` (`AAAA-MM-DD`, llamada `FECHA`). **Meta:** ≤ 5 turnos agrupando herramientas en paralelo.
 
@@ -37,25 +37,25 @@ if eds:
 - **Si pasó algo grande** desde que se escribió la pauta, ajusta el bloque del día en `pauta/AAAA-Wnn.md` dejando `Ajuste (FECHA): …`.
 - **Si no hay pauta para hoy:** elige dos historias (Emprendimiento y Startups) y, si ayer no hubo caso, un caso para Adm. y Org., y anótalo en `verificacion.notas`.
 
-## Turno 2 — Investigación paralela (1 lote)
+## Turno 2 — Investigación y curaduría visual paralela (1 lote)
 
-Lanza todas las `google_search` necesarias en paralelo:
-- Los 8 indicadores (`Dólar observado`, `UF`, `IPSA`, `Cobre`, `IPC`, `TPM`, `S&P 500`, `Brent`).
-- Noticias de economía y organización de las últimas 24–48 h (Chile/Latam + mundo).
-- Respaldo independiente (2 fuentes serias o 1 oficial; **nunca el sitio propio de la empresa como 2.ª fuente**) para las historias de Emprendimiento y Startups.
+Lanza en paralelo:
+- Todas las `google_search` necesarias: los 8 indicadores (`Dólar observado`, `UF`, `IPSA`, `Cobre`, `IPC`, `TPM`, `S&P 500`, `Brent`), noticias de las últimas 24–48 h (Chile/Latam + mundo) y respaldo independiente para Emprendimiento y Startups (**nunca el sitio propio de la empresa como 2.ª fuente**).
+- Búsqueda de imágenes libres (`foto_libre`, ideal 4–5 por edición + titular) vía API de Wikimedia Commons (o Unsplash/Pexels), descargándolas y recortándolas a **16:9 (`1280×720` JPEG < 250 KB)** en `ediciones/img/FECHA/`. Para temas conceptuales sin foto limpia, prepara `generate_image` (`16:9`, estilo prensa económica sobria, sin texto, personas ni logos) convertido a `1280×720` JPEG.
 
-## Turno 3 — Verificación primaria (1 lote paralelo)
+## Turno 3 — Verificación primaria e inspección visual (1 lote paralelo)
 
-Abre con `google:browse` en paralelo **solo** las URLs directas/primarias accesibles para confirmar cifras, fechas reales de publicación (`AAAA-MM-DD`), nombres, cargos y citas textuales (≤ 14 palabras, máx. 1 por fuente). Si un dato está tras muro de pago sin respaldo abierto, se descarta.
+Abre en paralelo:
+- `google:browse` sobre **solo** las URLs directas/primarias accesibles para confirmar cifras, fechas reales de publicación (`AAAA-MM-DD`), nombres, cargos y citas textuales (≤ 14 palabras, máx. 1 por fuente). Si un dato está tras muro de pago sin respaldo abierto, se descarta.
+- `view_file` obligatorio sobre cada `.jpg` descargado o generado en `ediciones/img/FECHA/` para comprobar nitidez, cero marcas de agua y **cero rostros reconocibles de personas reales**.
 
 ## Turno 4 — Producción en paralelo
 
-Asume en memoria la secuencia completa de roles (**mesa de datos → 4 redactores → verificador → editor de portada**) respetando todas las reglas de `redaccion/GUIA-COMPACTA.md`, recalcula `minutos` (`palabras/200` redondeado a `0.5`, total **10 a 15**) y revisa si la edición anterior requiere `fe_de_erratas`.
+Asume en memoria la secuencia completa de roles (**mesa de datos → 4 redactores → verificador → editor de portada**) respetando el registro de diario serio y todas las reglas de `redaccion/GUIA-COMPACTA.md`, recalcula `minutos` (`palabras/200` redondeado a `0.5`, total **10 a 15**) y revisa si la edición anterior requiere `fe_de_erratas`.
 
 Emite en **un solo lote paralelo**:
 - `write_to_file` de `ediciones/FECHA.json` (`indent=2`, UTF-8 legible) con la estructura exacta de la sección 6.
-- `write_to_file` de las ilustraciones SVG en `ediciones/img/FECHA/*.svg` (`viewBox="0 0 1600 900"`, máx. 5 colores de `site/ESTILO-VISUAL.md`, **sin `<text>`**, < 40 KB).
-- Si agregas un gráfico de datos, `run_command` con `python3 -m gaceta.graficos spec.json ediciones/img/FECHA/<id>.svg`.
+- `run_command` generando **1 a 2 gráficos de datos** con `python3 -m gaceta.graficos` en `ediciones/img/FECHA/<id>.svg`.
 
 ## Turno 5 — Validación, auditoría editorial, build y push (1 comando)
 
@@ -83,9 +83,16 @@ print(f"TOTAL MIN: {tot}")
 for who, im in imgs:
     if not im: continue
     f = Path("ediciones") / im["archivo"]
-    assert f.is_file() and f.stat().st_size < 40960, f"SVG inválido {who}: {f}"
-    if im["tipo"] == "ilustracion":
-        assert "<text" not in f.read_text(encoding="utf-8").lower(), f"<text prohibido en {f}"
+    assert f.is_file(), f"Falta imagen {who}: {f}"
+    sz = f.stat().st_size
+    if f.suffix.lower() == ".svg":
+        assert sz < 40960, f"SVG >40KB {who}: {f}"
+        if im["tipo"] == "ilustracion":
+            assert "<text" not in f.read_text(encoding="utf-8").lower(), f"<text prohibido en {f}"
+    else:
+        assert f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp") and 1000 < sz < 512000, f"Imagen inválida {who}: {f} ({sz}B)"
+    if im["tipo"] == "foto_libre":
+        assert im.get("credito", "").strip() and im.get("licencia", "").strip(), f"foto_libre sin crédito/licencia en {who}"
 ' && python3 -m gaceta.construir && git add ediciones/FECHA.json ediciones/img/FECHA/ && git commit -m "edición FECHA: <titular>" && git pull --rebase && git push origin main
 ```
 
@@ -107,7 +114,7 @@ Al terminar, respóndele a Cris **solo** este aviso corto:
 {
   "fecha": "FECHA",
   "datos": [ ...8 indicadores, en el orden exacto de GUIA-COMPACTA.md... ],
-  "titular": {"titulo": "", "bajada": "", "pieza_id": "", "imagen": {"tipo": "ilustracion", "archivo": "img/FECHA/....svg", "credito": "Ilustración: La Gaceta", "licencia": "", "alt": ""}},
+  "titular": {"titulo": "", "bajada": "", "pieza_id": "", "imagen": {"tipo": "foto_libre", "archivo": "img/FECHA/....jpg", "credito": "...", "licencia": "...", "alt": ""}},
   "secciones": {
     "economia": [ ...1 a 4 piezas... ],
     "organizacion": [ ...1 a 4 piezas... ],

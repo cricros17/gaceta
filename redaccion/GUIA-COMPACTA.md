@@ -39,7 +39,8 @@ Referencia densa para `RUN-DIARIO.md` y `RUN-INSUMOS.md` (`redaccion/*.md` queda
 - **Orden y suma:** caso/historia primero, luego importancia. Total: **10 a 15 min**.
 - **`titular` y `para_pensar`:** `titulo` ≤ 12 pal. con verbo; `bajada` 25–40 pal. (quién/por qué); `pieza_id` válido; `imagen` obligatoria. `para_pensar`: 1 pregunta abierta del caso/historia que obligue a tomar posición.
 
-## 6. Visual (SVG) e Insumos (`RUN-INSUMOS.md`)
-- **Paleta:** `#FAFAF7` Papel · `#1B2430` Tinta · `#1F6F5F` Cardenillo · `#A9562B` Cobre · `#B03A2E` Baja · `#5E6670` Gris · `#DDE3DC` Niebla.
-- **Ilustraciones:** `viewBox="0 0 1600 900"`, planas (`plantilla.svg`), máx. 5 colores, sin degradados/sombras, **sin `<text>`**, sin personas/logos, **< 40 KB** (`tipo: "ilustracion"`, `credito: "Ilustración: La Gaceta"`, `licencia: ""`). Gráficos: `python3 -m gaceta.graficos spec.json ediciones/img/FECHA/<id>.svg`. Fotos libres: Unsplash/Pexels/Wikimedia sin personas, con `credito` y `licencia`.
+## 6. Línea gráfica y de datos + Insumos (`RUN-INSUMOS.md`)
+- **Estándar visual por edición:** titular con imagen potente (`foto_libre` o ilustración `generate_image`) + **4 a 5 piezas con visual propio**, incluyendo **1 a 2 gráficos de datos (`gaceta.graficos`)** bien escalados. Paleta: `#FAFAF7` · `#1B2430` · `#1F6F5F` · `#A9562B` · `#B03A2E` · `#5E6670` · `#DDE3DC`.
+- **Fotos libres (`foto_libre`, preferida):** Wikimedia Commons (API JSON), Unsplash o Pexels, recortada a **16:9 (`1280×720` JPEG < 250 KB)** en `ediciones/img/FECHA/<id>.jpg`, **inspeccionada con `view_file`** (nitidez, cero marcas de agua, cero rostros reconocibles), con `credito` y `licencia`.
+- **Ilustraciones conceptuales (`ilustracion`):** si no hay foto adecuada, usar **`generate_image`** (`16:9`, estilo grabado/editorial sobrio con paleta de marca, sin texto, personas ni logos) convertido a `1280×720` JPEG (`credito: "Ilustración: La Gaceta"`). Evitar SVGs geométricos básicos salvo respaldo. Gráficos: `python3 -m gaceta.graficos spec.json ediciones/img/FECHA/<id>.svg`.
 - **Insumos (`pauta/insumos/AAAA-Wnn.md`, dom 14:00):** `Agenda confirmada`, `Temas en desarrollo`, 4–6 casos, 7–9 Emprendimiento (>50% chilenas), 7–9 Startups y `La semana que pasó`. Solo verificados (≥ 2 fuentes o 1 oficial; sin sitio propio), sin repetir empresas en 28 días. La pauta la arma Claude (17:45).

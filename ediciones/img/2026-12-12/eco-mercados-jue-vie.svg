@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Del golpe de la Fed al respiro del viernes">
+<rect width="800" height="450" fill="#FAFAF7"/>
+<text x="20" y="40" font-family="Newsreader, Georgia, serif" font-size="34" font-weight="600" fill="#1B2430">Del golpe de la Fed al respiro del viernes</text>
+<text x="20" y="80" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#5E6670">Variación diaria (%)</text>
+<line x1="60" x2="770" y1="370.0" y2="370.0" stroke="#DDE3DC" stroke-width="1"/>
+<line x1="60" x2="770" y1="146.2" y2="146.2" stroke="#DDE3DC" stroke-width="2"/>
+<line x1="60" x2="770" y1="120.0" y2="120.0" stroke="#DDE3DC" stroke-width="1"/>
+<rect x="93.7" y="146.2" width="110.0" height="223.8" fill="#B03A2E"/>
+<text x="148.8" y="356.0" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FAFAF7">-2,91</text>
+<rect x="271.2" y="146.2" width="110.0" height="106.2" fill="#B03A2E"/>
+<text x="326.2" y="238.3" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FAFAF7">-1,38</text>
+<rect x="448.7" y="124.6" width="110.0" height="21.5" fill="#1F6F5F"/>
+<text x="503.8" y="114.6" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">0,28</text>
+<rect x="626.2" y="120.0" width="110.0" height="26.2" fill="#A9562B"/>
+<text x="681.2" y="110.0" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">0,34</text>
+<text x="148.8" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">S&amp;P 500 (10 dic)</text>
+<text x="326.2" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">IPSA (10 dic)</text>
+<text x="503.8" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">S&amp;P 500 (11 dic)</text>
+<text x="681.2" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">IPSA (11 dic)</text>
+<text x="20" y="440" font-family="Public Sans, Helvetica, sans-serif" font-size="17" fill="#5E6670">Fuente: AP y Bolsa de Santiago (10–11 dic 2026)</text>
+</svg>
