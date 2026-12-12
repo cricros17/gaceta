@@ -8,7 +8,7 @@ description: Ejecuta la redacción diaria (RUN-DIARIO.md) y los insumos semanale
 ## Reglas invariantes
 - **Prioridad Orchestrator:** ejecuta por defecto en el agente principal (Orchestrator); usa otros agentes o subagentes solo a discreción cuando el beneficio en calidad o verificación justifique los tokens extra.
 - **Frontera con Claude:** escribe solo en `ediciones/`, `pauta/insumos/`, ajustes de mitad de semana en `pauta/AAAA-Wnn.md` y `docs/BUZON-CLAUDE.md`. Nunca modifiques `RUN-PAUTA.md`, `site/`, `gaceta/`, `tests/`, `scripts/` ni `.github/`.
-- **Calidad:** lee `redaccion/GUIA-COMPACTA.md` (no los 11 docs ni JSON completos). Exige 2 fuentes independientes o 1 oficial (el sitio propio de una empresa NO cuenta como 2.ª fuente), citas en `«»` ≤ 14 pal., español de Chile simple, 10–15 min y SVG sin `<text>`.
+- **Calidad:** lee `redaccion/GUIA-COMPACTA.md` (no los 11 docs ni JSON completos). Exige 2 fuentes independientes o 1 oficial (el sitio propio de una empresa NO cuenta como 2.ª fuente), citas en `«»` ≤ 14 pal., español de Chile formal, claro y ágil (diario serio, sin coloquialismos), 10–15 min y SVG sin `<text>`.
 
 ## Flujo diario (`RUN-DIARIO.md`, ≤ 5 turnos)
 1. **Turno 1 (Arranque):** en paralelo, `view_file redaccion/GUIA-COMPACTA.md` + `run_command` único (`git pull --rebase`, fecha Chile, `head -n 30 docs/BUZON-CLAUDE.md`, `pauta/AAAA-Wnn.md` y resumen Python de `datos` + `(id, titulo)` de la última edición).

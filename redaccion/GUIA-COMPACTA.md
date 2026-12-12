@@ -3,7 +3,7 @@
 Referencia densa para `RUN-DIARIO.md` y `RUN-INSUMOS.md` (`redaccion/*.md` queda como respaldo).
 
 ## 1. Identidad, foco y mezcla
-- **Lector y lengua:** lector informado en Chile, **no especialista**. Español de Chile sobrio ("ustedes", "plata" moderado). **10 a 15 min** totales (preferir 9 piezas sólidas a 12 con relleno).
+- **Lector y lengua:** lector informado en Chile, **no especialista**. **Registro de diario serio y ágil:** español de Chile culto y formal, interesante pero sin coloquialismos ("plata" por dinero, "pegarle", modismos) ni tono acartonado. **10 a 15 min** totales (preferir 9 piezas sólidas a 12 con relleno).
 - **Mezcla:** ~**50% Chile/Latam, ~50% mundo** (por piezas).
 - **Sello — decisiones:** responder (1) **quién** (nombre/cargo), (2) **qué** (cifra/fecha), (3) **por qué** (datos o cita; si no se sabe, se dice), (4) **disyuntiva**, (5) **organización** y (6) **impacto**.
 - **Transparencia:** si trata de **Anthropic** o **Google** (o vínculo comercial relevante), declararlo en 1 línea.
@@ -14,7 +14,7 @@ Referencia densa para `RUN-DIARIO.md` y `RUN-INSUMOS.md` (`redaccion/*.md` queda
 - **Títulos:** ≤ 12 palabras, con verbo, minúscula inicial (salvo nombres propios), sin `!` ni preguntas retóricas.
 - **Lenguaje:** explicar términos técnicos en 1 línea la 1.ª vez (TPM, IPoM, EBITDA, Serie A, valoración, capital semilla, pivotear); traducir % a escala cotidiana; máx. **3 siglas**/pieza.
 - **Cifras:** formato chileno (`1.250.000`, `4,5%`, `$`, `US$`, `US$ 120 millones`), comparadas. Cálculos propios derivados se marcan como tales o se omiten.
-- **Prohibiciones:** `"cabe destacar"`, `"en el marco de"`, `"en ese sentido"`, `"a nivel de"`, `"es importante mencionar"`, `"en un mundo cada vez más..."`, `"sin lugar a dudas"`, `"apuesta"` (sin apuesta real), `"disruptivo"`, `"ecosistema"` sin sustantivo; motivacional (`pasión`, `sueño`, `resiliencia`, `salir de la zona de confort`); opinión política; cierres `"solo el tiempo dirá"`/`"habrá que esperar"`; alusiones a Cris.
+- **Prohibiciones:** `"cabe destacar"`, `"en el marco de"`, `"en ese sentido"`, `"a nivel de"`, `"es importante mencionar"`, `"en un mundo cada vez más..."`, `"sin lugar a dudas"`, `"apuesta"` (sin apuesta real), `"disruptivo"`, `"ecosistema"` sin sustantivo; coloquialismos (`"plata"` por dinero, `"pegarle"`, `"súper"` fuera de cita, modismos informales); motivacional (`pasión`, `sueño`, `resiliencia`, `salir de la zona de confort`); opinión política; cierres `"solo el tiempo dirá"`/`"habrá que esperar"`; alusiones a Cris.
 
 ## 3. Verificación y no ficción
 - **Respaldo:** **2 fuentes independientes** de medios serios **o 1 fuente oficial primaria** (BCCh, INE, CMF, Hacienda, Cochilco, SEC, Fed, BCE). Cables repetidos = **1 fuente**. **El sitio propio de la empresa NO cuenta como 2.ª fuente independiente.**

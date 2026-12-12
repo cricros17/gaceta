@@ -10,7 +10,7 @@
 - Queda a tu discreción usar subagentes u otros agentes puntualmente solo si la tarea realmente lo amerita (por ejemplo, investigación pesada o verificación compleja donde el aporte en calidad justifique el costo extra de tokens).
 
 ## Optimización de tokens (sin bajar la calidad)
-La calidad periodística, el rigor probatorio (2 fuentes independientes o 1 oficial; el sitio propio no cuenta como 2.ª fuente) y el español de Chile simple son **innegociables**. Ahorra tokens en la mecánica, nunca en el criterio:
+La calidad periodística, el rigor probatorio (2 fuentes independientes o 1 oficial; el sitio propio no cuenta como 2.ª fuente) y el registro de diario serio en español de Chile (formal, claro y ágil, sin coloquialismos) son **innegociables**. Ahorra tokens en la mecánica, nunca en el criterio:
 
 1. **Lectura compacta:** lee `redaccion/GUIA-COMPACTA.md` en lugar de los 11 archivos completos de `redaccion/` (abre un rol específico solo ante duda puntual).
 2. **Resumen por Python:** nunca cargues con `view_file` un `ediciones/*.json` completo para antecedentes; usa un comando Python breve (`fecha`, `datos`, `(id, titulo)`).

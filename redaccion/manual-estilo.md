@@ -30,7 +30,7 @@ Los ejemplos usan empresas y personas **ficticias**, creadas solo para este manu
 
 ### Entrada buena
 
-> Durante catorce meses, Salmones del Sur mantuvo abiertos sus seis centros de cultivo aunque tres perdían plata. El martes, su directorio dejó de esperar: cerrará la mitad, despedirá a 410 personas en Aysén y apostará todo a los tres centros que todavía dan margen.
+> Durante catorce meses, Salmones del Sur mantuvo abiertos sus seis centros de cultivo aunque tres perdían dinero. El martes, su directorio dejó de esperar: cerrará la mitad, despedirá a 410 personas en Aysén y apostará todo a los tres centros que todavía dan margen.
 
 **Por qué funciona:** hay tiempo (catorce meses), una tensión (seguir perdiendo o cortar), una decisión con cifras concretas (tres de seis, 410 personas) y un lugar. Todo se puede verificar en el hecho esencial a la CMF.
 
@@ -84,12 +84,12 @@ El caso (Adm. y Org.) tiene 700 a 1.000 palabras. Las historias de Emprendimient
 - Se alternan frases cortas y largas. Una frase de cuatro palabras después de una de treinta despierta al lector.
 - Se usan verbos activos: "el directorio cerró", no "fue cerrado por el directorio".
 - Los detalles concretos (cifras, lugares, nombres, plazos) reemplazan a los adjetivos. "Récord", "histórico" y "clave" solo se usan si un dato lo demuestra.
-- **El lector sabe, pero no es especialista.** Escribe como le explicarías la noticia a un amigo inteligente que no trabaja en finanzas. **Cada término técnico se explica en una línea la primera vez:** "la TPM, la tasa a la que el Banco Central presta a los bancos y que mueve el costo de todos los créditos".
+- **El lector sabe, pero no es especialista.** Escribe con el pulso de un diario económico serio pero ágil: mantiene las formalidades de la prensa escrita y explica con claridad, sin caer en tono acartonado ni en lenguaje coloquial. **Cada término técnico se explica en una línea la primera vez:** "la TPM, la tasa a la que el Banco Central presta a los bancos y que mueve el costo de todos los créditos".
 - **Si hay una palabra simple, úsala.** Mal: "la compañía experimentó una compresión de márgenes producto de presiones inflacionarias en sus costos". Bien: "a la empresa le subieron los costos y no pudo traspasarlos a los precios, así que gana menos por cada venta".
 - **Traduce los números a algo que se entienda.** Un porcentaje solo dice poco. Compáralo con algo cotidiano o di qué significa para alguien: "el dólar subió $ 5, lo que encarece un poco los celulares y los pasajes que se pagan en dólares".
 - **Una idea por párrafo y pocas siglas.** Si una pieza necesita más de tres siglas, sobra alguna.
-- Se escribe en español de Chile, con "ustedes", "plata" en registro informal moderado, y con "dólar observado" y "UF" sin explicar después de la primera vez en la semana.
-- **Prohibido:** "cabe destacar", "en el marco de", "en ese sentido", "a nivel de", "es importante mencionar", "en un mundo cada vez más…", "sin lugar a dudas", "apuesta" (salvo que haya una apuesta real), "disruptivo" y "ecosistema" sin sustantivo.
+- Se escribe en español de Chile culto y formal —propio de prensa seria— (tratamiento sobrio en tercera persona o "usted", sin modismos ni coloquialismos como "plata" por dinero, "pegarle" o "al tiro"; usa "dinero", "capital", "impactar"), manteniendo "dólar observado" y "UF" sin explicar después de la primera vez en la semana.
+- **Prohibido:** "cabe destacar", "en el marco de", "en ese sentido", "a nivel de", "es importante mencionar", "en un mundo cada vez más…", "sin lugar a dudas", "apuesta" (salvo que haya una apuesta real), "disruptivo", "ecosistema" sin sustantivo, y coloquialismos o muletillas informales ("plata" por dinero, "pegarle", "al tiro", "súper" fuera de cita textual).
 
 ## 8. Cifras y fechas
 

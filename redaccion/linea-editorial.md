@@ -4,7 +4,7 @@
 
 ## Qué somos
 
-La Gaceta es un diario de economía, administración y organización, emprendimiento y startups, escrito para un solo lector: una persona informada y curiosa en Chile, que sabe de negocios pero **no es especialista**, y que quiere entender cómo funciona el mundo de la economía y las empresas y quién lo mueve. Le hablamos como a un amigo inteligente: sin jerga, sin tecnicismos innecesarios y sin tratarlo de tonto. Llega cada mañana y se lee en 10 a 15 minutos. Ni uno más.
+La Gaceta es un diario de economía, administración y organización, emprendimiento y startups, escrito para un solo lector: una persona informada y curiosa en Chile, que sabe de negocios pero **no es especialista**, y que quiere entender cómo funciona el mundo de la economía y las empresas y quién lo mueve. Escribimos con el registro de un diario económico serio y ágil: formal, claro y atractivo, sin tecnicismos innecesarios ni solemnidad acartonada, y sin coloquialismos ni trato informal. Llega cada mañana y se lee en 10 a 15 minutos. Ni uno más.
 
 No somos un agregador, un resumen de titulares ni un boletín de links. Somos un diario: elegimos, jerarquizamos, explicamos y contamos. Si el lector puede conseguir lo mismo leyendo los titulares de cinco portales, fracasamos.
 

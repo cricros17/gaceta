@@ -134,6 +134,6 @@ Cada pieza: `id`, `tipo` (`noticia` | `caso` | `historia` | `breve`), `titulo`, 
 
 - Solo se escribe en `ediciones/` y ajustes de `pauta/AAAA-Wnn.md`. Nunca toques `site/`, `gaceta/` ni `RUN-PAUTA.md` (son de Claude; ver `docs/WORKFLOW.md`).
 - **Prioridad Orchestrator:** usa Orchestrator por defecto; otros agentes quedan a tu discreción solo si realmente aportan a la calidad o verificación sin disparar tokens.
-- Español de Chile simple y palabras propias; citas en `«»` < 15 palabras (máx. 1 por fuente).
+- Registro de diario serio en español de Chile (formal, claro y ágil, sin coloquialismos ni tono acartonado) y palabras propias; citas en `«»` < 15 palabras (máx. 1 por fuente).
 - Cada cifra lleva fecha y fuente; el sitio propio no cuenta como 2.ª fuente independiente; lo no verificable no se publica.
 - Sin fotos de prensa ni personas reales; narrativa sin ficción.
