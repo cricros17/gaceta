@@ -1,0 +1,345 @@
+{
+  "fecha": "2026-12-13",
+  "datos": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1029.09,
+      "variacion": 0.48,
+      "variacion_unidad": "%",
+      "unidad": "CLP",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Banco Central de Chile",
+      "serie": [
+        1024.18,
+        1029.09
+      ]
+    },
+    {
+      "nombre": "UF",
+      "valor": 41533.99,
+      "variacion": 0.02,
+      "variacion_unidad": "%",
+      "unidad": "CLP",
+      "fecha_dato": "2026-12-13",
+      "fuente": "Banco Central de Chile / SII",
+      "serie": [
+        41501.94,
+        41509.95,
+        41517.96,
+        41525.97,
+        41533.99
+      ]
+    },
+    {
+      "nombre": "IPSA",
+      "valor": 10718.4,
+      "variacion": 0.34,
+      "variacion_unidad": "%",
+      "unidad": "pts",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Bolsa de Santiago",
+      "serie": [
+        10681.96,
+        10718.4
+      ]
+    },
+    {
+      "nombre": "Cobre",
+      "valor": 5.57,
+      "variacion": null,
+      "unidad": "US$/lb",
+      "fecha_dato": "2026-12-10",
+      "fuente": "Cochilco (Bolsa de Metales de Londres)"
+    },
+    {
+      "nombre": "IPC",
+      "valor": 0.6,
+      "variacion": null,
+      "unidad": "% mensual",
+      "periodo": "noviembre 2026",
+      "fecha_dato": "2026-11",
+      "fuente": "INE"
+    },
+    {
+      "nombre": "TPM",
+      "valor": 4.5,
+      "variacion": 0,
+      "variacion_unidad": "pb",
+      "unidad": "%",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Banco Central de Chile"
+    },
+    {
+      "nombre": "S&P 500",
+      "valor": 7066.17,
+      "variacion": 0.28,
+      "variacion_unidad": "%",
+      "unidad": "pts",
+      "fecha_dato": "2026-12-11",
+      "fuente": "AP",
+      "serie": [
+        7046.57,
+        7066.17
+      ]
+    },
+    {
+      "nombre": "Brent",
+      "valor": 84.77,
+      "variacion": -6.0,
+      "variacion_unidad": "%",
+      "unidad": "US$/bbl",
+      "fecha_dato": "2026-12-11",
+      "fuente": "AP y EnergyNow"
+    }
+  ],
+  "titular": {
+    "titulo": "El Banco Central decide tasas ante contracción del PIB e inflación",
+    "bajada": "El Consejo definirá este martes la Tasa de Política Monetaria —en 4,5%— en la antesala de su informe trimestral. Las encuestas del ente emisor proyectan una contracción de 0,4% del PIB en 2026 y tasas sin recortes cercanos.",
+    "pieza_id": "eco-bcch-ultima-reunion-2026",
+    "imagen": {
+      "tipo": "foto_libre",
+      "archivo": "img/2026-12-13/titular-banco-central.jpg",
+      "credito": "Banco Central de Chile / Wikimedia Commons",
+      "licencia": "CC0",
+      "alt": "Fachada principal del edificio del Banco Central de Chile en Santiago, con sus puertas de bronce iluminadas."
+    }
+  },
+  "secciones": {
+    "economia": [
+      {
+        "id": "eco-bcch-ultima-reunion-2026",
+        "tipo": "noticia",
+        "titulo": "El Banco Central enfrenta su última reunión de tasas con el PIB en contracción",
+        "entrada": "El Consejo definirá este martes 15 si mantiene la tasa rectora en 4,5%, nivel vigente desde diciembre de 2025, antes de presentar su último informe trimestral del año.",
+        "cuerpo": "La autoridad monetaria chilena afronta una disyuntiva estrecha entre un enfriamiento de la actividad interna y una inflación que volvió a acelerarse. El martes 15 de diciembre, desde las 18:00 horas, el Consejo comunicará su decisión sobre la Tasa de Política Monetaria (TPM) —el tipo de interés de referencia con que orienta los créditos de corto plazo en el país—, un día antes de publicar el Informe de Política Monetaria de diciembre.\n\nLas encuestas difundidas el 10 de diciembre por el propio instituto emisor muestran un consenso claro para el corto plazo, aunque con matices hacia 2027. En la consulta mensual a economistas y académicos (con 50 a 51 participantes), la mediana proyecta que el Producto Interno Bruto (PIB) —la suma de bienes y servicios producidos en el país— se contraerá 0,4% en 2026, dentro de un rango entre deciles de -0,6% a 0,0%, antes de recuperarse 2,9% en 2027 y 2,7% en 2028.\n\nEn materia de precios, el Índice de Precios al Consumidor (IPC) anotó en noviembre un alza mensual de 0,6%, presionando el cierre anual. Sin embargo, los 60 participantes de la consulta a operadores financieros anticipan una baja puntual de -0,1% en diciembre (48 de ellos prevén una variación negativa), seguida de avances de 0,3% en enero y febrero. Pese a ese respiro transitorio, las expectativas inflacionarias a 12 y 24 meses permanecen en 3,2%, sobre la meta oficial de 3%.\n\nCon la Reserva Federal de Estados Unidos retomando alzas de tasas y un dólar observado que cerró el viernes 11 en $ 1.029,09 —con estimaciones de $ 1.025 a $ 1.030 en las próximas cuatro semanas según los operadores—, ningún sondeo espera recortes inmediatos: los economistas prevén la TPM en 4,5% durante todo 2027, mientras los operadores ya incorporan un alza gradual hacia 4,63% en abril y 4,75% en junio del próximo año.",
+        "imagen": {
+          "tipo": "grafico",
+          "archivo": "img/2026-12-13/eco-bcch-tpm-eof.svg",
+          "credito": "Gráfico: La Gaceta con datos del Banco Central de Chile",
+          "alt": "Gráfico de líneas con la mediana esperada de la Tasa de Política Monetaria en Chile entre diciembre de 2026 (4,50%) y diciembre de 2027 (4,75%)."
+        },
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile (Encuesta de Expectativas Económicas)",
+            "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/anuncio/encuesta-de-expectativas-economicas-diciembre-2026",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "Banco Central de Chile (Encuesta de Operadores Financieros)",
+            "url": "https://www.bcentral.cl/en/content/-/detalle/prensa/anuncio/encuesta-operadores-financieros-pre-reunion-de-politica-monetaria-diciembre-2026",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "Economista.cl",
+            "url": "https://www.economista.cl/analisis/operadores-financieros-esperan-caida-ipc-diciembre-tpm-475-2027/",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "PYME Noticias",
+            "url": "https://www.pymenoticias.com/post/chile-expectativas-economicas-pib-contraccion-dolar",
+            "fecha": "2026-12-12"
+          }
+        ],
+        "minutos": 1.5
+      },
+      {
+        "id": "eco-bancos-centrales-cierre-2026",
+        "tipo": "noticia",
+        "titulo": "Europa, Reino Unido y Japón alistan alzas de tasas para cerrar 2026",
+        "entrada": "Tras el giro restrictivo de la Reserva Federal y el Banco de Canadá, las mayores autoridades monetarias del mundo desarrollado coinciden esta semana en contener el repunte inflacionario.",
+        "cuerpo": "La recta final de 2026 encuentra a los principales bancos centrales de las economías desarrolladas alineados en el endurecimiento del crédito, revirtiendo la pausa de comienzos de año ante el encarecimiento energético ligado al conflicto en Medio Oriente. La semana pasada, la Reserva Federal de Estados Unidos situó su rango de referencia entre 4,00% y 4,25% y proyectó al menos dos alzas adicionales en 2027, luego de un movimiento similar en Canadá.\n\n## El turno de Fráncfort, Londres y Tokio\n\nEste jueves 17 de diciembre, el Banco Central Europeo (BCE) entregaría su tercer incremento del año en 25 puntos básicos —centésimas de punto porcentual— para llevar su tasa de depósito a 2,75%, el mayor nivel desde febrero de 2025, según estimaciones recogidas por AFP. Aunque la inflación de la eurozona bajó a 3,7% en noviembre, sigue por encima del objetivo de 2%, mientras la Unión Europea elevó su proyección de crecimiento del Producto Interno Bruto (PIB) regional para 2026 a 1,2%.\n\nLa sesión será además la penúltima encabezada por Christine Lagarde al frente del BCE antes de ceder la presidencia en febrero al exgobernador español Pablo Hernández de Cos. Ese mismo jueves decide el Banco de Inglaterra: 30 de 47 economistas consultados por Bloomberg esperan una segunda alza consecutiva hasta 4,25%. El viernes 18 cerrará el Banco de Japón (BoJ), donde el consenso prevé un aumento de 25 puntos básicos hasta 1,5%.\n\nEn América Latina, la semana muestra trayectorias diferenciadas: el mercado anticipa que Chile (4,5%) y México (6,25%) sostendrán sus tasas estables el martes y el jueves, mientras Colombia evalúa el viernes un posible aumento a 12,5% tras una inflación de 6,62% en noviembre.",
+        "imagen": {
+          "tipo": "grafico",
+          "archivo": "img/2026-12-13/eco-tasas-globales.svg",
+          "credito": "Gráfico: La Gaceta con datos de BCCh, Fed, Bloomberg y AFP",
+          "alt": "Gráfico de barras comparando las tasas de referencia vigentes o esperadas esta semana en Japón (1,50%), Eurozona (2,75%), Estados Unidos (4,25%), Reino Unido (4,25%) y Chile (4,50%)."
+        },
+        "fuentes": [
+          {
+            "medio": "The Edge Malaysia (vía Bloomberg)",
+            "url": "https://theedgemalaysia.com/node/829506",
+            "fecha": "2026-12-13"
+          },
+          {
+            "medio": "Daily Sabah (vía AFP)",
+            "url": "https://www.dailysabah.com/business/economy/ecb-set-to-close-year-with-another-rate-hike-amid-higher-inflation",
+            "fecha": "2026-12-13"
+          }
+        ],
+        "minutos": 1.5
+      },
+      {
+        "id": "eco-eeuu-evita-cierre-gobierno",
+        "tipo": "breve",
+        "titulo": "Estados Unidos extiende financiamiento federal hasta marzo y evita otro cierre fiscal",
+        "entrada": "La ley promulgada este sábado mantiene operativas las agencias públicas tras aprobarse en el Senado por 82 votos contra 14.",
+        "cuerpo": "El presidente Donald Trump firmó el sábado 12 de diciembre la resolución fiscal que prorroga el presupuesto de la mayoría de las reparticiones federales de Estados Unidos (EE.UU.) hasta el 19 de marzo de 2027. El texto había superado el viernes el Senado por 82 votos a favor y 14 en contra, tras aprobarse en la Cámara por 344 frente a 74.\n\nEl acuerdo evita una cuarta paralización administrativa en el segundo mandato de Trump —tras el cierre récord de 43 días de fines de 2025, que según la Oficina de Presupuesto del Congreso (CBO) restó cerca de US$ 11.000 millones no recuperables al Producto Interno Bruto (PIB) real— y traslada la negociación presupuestaria a enero, cuando la oposición demócrata asumirá el control de ambas cámaras.",
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "CEO Magazine Poland",
+            "url": "https://ceo.com.pl/en/us-government-funding-law-march-2027/",
+            "fecha": "2026-12-13"
+          },
+          {
+            "medio": "The Times of India",
+            "url": "https://timesofindia.indiatimes.com/education/study-abroad/us-senate-passes-stopgap-funding-bill-with-82-14-vote-shutdown-averted-until-march-19-2027-what-indian-f-1-students-opt-workers-and-h-1b-applicants-need-to-know-about-immigration-services-and-employment-related-filings/articleshow/136677665.cms",
+            "fecha": "2026-12-12"
+          }
+        ],
+        "minutos": 0.5
+      }
+    ],
+    "organizacion": [
+      {
+        "id": "org-codelco-reestructuracion-plana",
+        "tipo": "caso",
+        "titulo": "Cómo Codelco rearmó su plana mayor tras un año de caídas productivas",
+        "entrada": "Con el ingreso este lunes 14 de Paulina Andreoli a la División Ventanas, la minera estatal suma un nuevo relevo dentro de la reorganización ejecutiva más profunda de la última década.",
+        "cuerpo": "El lunes 14 de diciembre de 2026 marca un nuevo hito en el rediseño interno de la Corporación Nacional del Cobre. Ese día asume formalmente Paulina Andreoli Celis como gerenta general de División Ventanas, proveniente de la gerencia de Riesgos y Sostenibilidad de la Compañía Minera del Pacífico, en reemplazo del interinato que Claudio Flores ejercía desde agosto.\n\nEl movimiento forma parte del paquete de tres nombramientos informados el 26 de noviembre ante la Comisión para el Mercado Financiero (CMF) mediante un hecho esencial —comunicación formal de eventos relevantes de una sociedad ante el regulador—. El 1 de diciembre ya se había incorporado James Galatoire como vicepresidente de Proyectos tras dirigir el plan de expansión de Collahuasi y pasar por Bechtel y BHP, y el 1 de enero de 2027 Carlos Olavarría Brown ascenderá desde la gerencia de Cobre Refinado a la vicepresidencia de Comercialización tras la renuncia de Braim Chiple, quien dejó la estatal para integrarse al operador global Trafigura.\n\n## De la renovación del directorio a las divisiones\n\nLa secuencia de relevos comenzó arriba y bajó en siete meses por toda la estructura ejecutiva. El 14 de mayo de 2026, el biministro de Economía y Minería, Daniel Mas, presentó el nuevo directorio encabezado por Bernardo Fontaine —junto a Luz Granier, Alejandro Canut de Bon y Daniel Díaz por la Federación de Trabajadores del Cobre (FTC)—. Al asumir el 27 de mayo, Fontaine fijó el diagnóstico político y financiero: «Codelco corre con una mochila de plomo», afirmó por escrito tras denunciar que en los cuatro años previos la empresa entregó US$ 7.000 millones al Fisco mientras su deuda aumentó por encima de esa cifra.\n\nEn junio fue designado presidente ejecutivo Jorge Gómez —quien dirigió Collahuasi durante 14 años— en reemplazo de Rubén Alvarado, y en agosto se renovaron las gerencias de El Teniente y Chuquicamata junto con cuatro vicepresidencias de operaciones, desarrollo y control de gestión. Con el ajuste anunciado en noviembre, la administración combinó fichajes provenientes de mineras privadas como Collahuasi y BHP en proyectos y gestión de riesgos con una promoción interna para cuidar la continuidad comercial frente a sus compradores de cobre.\n\n## Las cifras detrás de la urgencia\n\nLos números publicados a septiembre explican la velocidad del recambio. Entre enero y septiembre de 2026, la producción propia retrocedió 9% interanual —de 937.000 a 853.000 toneladas— tras restricciones operativas en El Teniente y Chuquicamata. En el plano financiero, la compañía reportó pérdidas antes de impuestos por US$ 1.402 millones y una pérdida neta de US$ 377 millones, golpeada por deterioros contables de activos por US$ 4.820 millones en Chuquicamata, Salvador y Gabriela Mistral.\n\nA la menor extracción se sumaron fallas de control y seguridad. La empresa reconoció inconsistencias de registros que derivaron en una sobreestimación preliminar de 42.100 toneladas entre 2024 y 2025, con un ajuste de inventarios de US$ 123 millones, y enfrentó accidentes fatales en El Teniente en julio de 2025 y octubre de 2026. Paralelamente, la Superintendencia del Medio Ambiente (SMA) formuló dos cargos graves en Ministro Hales por control de polvo y aprobó un plan de cumplimiento por US$ 64,7 millones para el depósito de relaves Talabre.\n\n## La disyuntiva sobre fundiciones y disciplina de capital\n\nLa próxima decisión pondrá a prueba la nueva estructura. El 10 de diciembre, durante un seminario en Santiago, Fontaine sostuvo que «las fundiciones son muy mal negocio» ante el exceso global de capacidad, proyectó pérdidas de caja de US$ 700 millones a US$ 800 millones para esa área en 2026 —tras acumular US$ 1.780 millones entre 2022 y 2025— y cuestionó la eficacia de US$ 32.000 millones invertidos en años recientes mientras la empresa concluye en enero de 2027 un plan integral de reestructuración y eventual venta de activos.\n\nAhí reside el dilema organizacional de Codelco: demostrar que ejecutivos formados bajo estándares de minería privada pueden imponer disciplina presupuestaria, recuperar toneladas rentables y corregir la confiabilidad de sus balances metalúrgicos sin quebrar la convivencia sindical ni ceder posiciones estratégicas en refinación frente a un mercado cada vez más disputado.",
+        "imagen": {
+          "tipo": "foto_libre",
+          "archivo": "img/2026-12-13/org-codelco-cobre.jpg",
+          "credito": "Francesco Bandarin / Wikimedia Commons",
+          "licencia": "CC BY-SA 3.0 IGO",
+          "alt": "Vista de los edificios históricos e infraestructura industrial del campamento minero de Sewell en El Teniente, en plena cordillera de los Andes."
+        },
+        "fuentes": [
+          {
+            "medio": "Codelco (comunicado oficial / Hecho Esencial CMF)",
+            "url": "https://www.codelco.com/prensa/2026/codelco-anuncia-cambios-en-su-equipo-ejecutivo",
+            "fecha": "2026-11-26"
+          },
+          {
+            "medio": "BioBioChile",
+            "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/11/27/codelco-suma-nuevos-nombres-a-su-equipo-ejecutivo-y-profundiza-la-reestructuracion-de-este-2026.shtml",
+            "fecha": "2026-11-27"
+          },
+          {
+            "medio": "Minería & Desarrollo (con información de Bloomberg)",
+            "url": "https://www.mineriaydesarrollo.com/noticias/2026/11/30/28182-la-estatal-chilena-codelco-reorganiza-su-equipo-directivo-tras-un-ano-marcado-por-problemas-operativos-y-financieros",
+            "fecha": "2026-11-30"
+          },
+          {
+            "medio": "Radio Pauta",
+            "url": "https://www.pauta.cl/actualidad/2026/12/10/las-fundiciones-son-muy-mal-negocio-fontaine-advierte-mayores-perdidas-para-codelco-durante-2026.html",
+            "fecha": "2026-12-10"
+          }
+        ],
+        "minutos": 3.5
+      },
+      {
+        "id": "org-meta-australia-menores",
+        "tipo": "breve",
+        "titulo": "Meta bloquea 1,5 millones de cuentas bajo la ley australiana para menores de 16 años",
+        "entrada": "A un año de entrar en vigor la prohibición en Australia, el regulador local mantiene abiertas sus investigaciones y el Parlamento elevó la multa civil máxima.",
+        "cuerpo": "Al cumplirse un año de la entrada en vigencia de la prohibición australiana de redes sociales para menores de 16 años —aprobada el 10 de diciembre de 2025—, Meta informó en diciembre de 2026 haber eliminado o restringido el acceso a 1.536.000 cuentas en el país hasta el 30 de noviembre: 1.059.000 en Instagram y 477.000 en Facebook.\n\nLa cifra duplica los 750.000 perfiles bloqueados hasta mediados de año gracias a sistemas de detección por inteligencia artificial (IA) y controles contra el re-registro. Con todo, la autoridad de seguridad en línea eSafety mantiene investigaciones abiertas sobre Meta, Snapchat, TikTok y YouTube, respaldada por una reforma que duplicó el tope de sanción civil a 109,2 millones de dólares australianos.",
+        "imagen": {
+          "tipo": "foto_libre",
+          "archivo": "img/2026-12-13/org-meta-australia.jpg",
+          "credito": "Dietmar Rabich / Wikimedia Commons",
+          "licencia": "CC BY-SA 4.0",
+          "alt": "Vista nocturna del distrito financiero y la bahía de Darling Harbour en Sídney, Australia."
+        },
+        "fuentes": [
+          {
+            "medio": "The Guardian",
+            "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+            "fecha": "2026-12-06"
+          },
+          {
+            "medio": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked",
+            "fecha": "2026-12-09"
+          }
+        ],
+        "minutos": 0.5
+      }
+    ],
+    "emprendimiento": [
+      {
+        "id": "emp-allfree-alimentos-sin-gluten",
+        "tipo": "historia",
+        "titulo": "Allfree: de comprar alimentos para una alergia familiar a fabricar pan con residuo de oliva",
+        "entrada": "La pyme chilena fundada en 2016 superó la etapa de comercializar solo marcas externas y hoy atiende a más de 25.000 familias con una línea propia de más de veinte productos certificados.",
+        "cuerpo": "Allfree comenzó en 2016 sin capital institucional ni estructura comercial: durante los primeros dos años, su fundadora María Fernanda Fache trabajó prácticamente sin remuneración buscando consolidar una comunidad confiable en torno a dietas restringidas. El proyecto partió frente a una carencia concreta —la dificultad de hallar en un mismo punto productos certificados libres de gluten, sin azúcar y aptos para la alergia a la proteína de la leche de vaca (APLV)— en un mercado donde el Instituto de Nutrición y Tecnología de los Alimentos (INTA) de la Universidad de Chile estima entre 100.000 y 200.000 personas con enfermedad celíaca, alrededor de 70% de ellas sin diagnóstico.\n\n## De la tienda especializada a la manufactura propia\n\nEl salto operativo llegó tras validar el modelo mediante el programa Capital Semilla de la Corporación de Fomento de la Producción (Corfo) en la Región Metropolitana. Desde su tienda en Las Condes y su canal digital, la empresa pasó a acompañar a más de 25.000 familias, generar ocho empleos directos y articular una red de cerca de veinte colaboradores, asesores nutricionales y productores asociados.\n\nCon el consumo interno desacelerado y mayores costos en 2026, la dirección enfrentó una disyuntiva habitual del comercio de nicho: permanecer únicamente como vitrina minorista de proveedores externos —expuesta a márgenes estrechos y baja diferenciación— o invertir en formulaciones propias que otorgaran control técnico y trazabilidad.\n\nLa firma optó por integrar desarrollo propio. «Nunca había sido tan importante diferenciarse», explicó Fache a BioBioChile al detallar cómo una cartera superior a veinte artículos bajo marca propia permite responder con mayor seguridad en alergias severas, donde cualquier contaminación cruzada resulta crítica.\n\n## Economía circular en un nicho exigente\n\nEsa decisión abrió una segunda línea de crecimiento con el programa Innova Región de Corfo: aprovechar el alperujo de oliva —el subproducto sólido húmedo que queda tras extraer aceite de oliva extra virgen— para elaborar el primer pan sin gluten desarrollado en Chile con ese insumo. El ingrediente aporta fibra alimentaria y compuestos antioxidantes a una categoría históricamente penalizada por texturas secas y bajo valor nutricional.\n\nPara una empresa de ocho trabajadores, industrializar un subproducto agroalimentario prepara el terreno para saltar desde la venta directa hacia cadenas comerciales y supermercados sin perder el respaldo técnico ni la comunidad construida en diez años de operación.",
+        "imagen": {
+          "tipo": "foto_libre",
+          "archivo": "img/2026-12-13/emp-allfree-pan.jpg",
+          "credito": "Neeta Lind / Wikimedia Commons",
+          "licencia": "CC BY 2.0",
+          "alt": "Rebanadas de pan artesanal en una canasta acompañadas de un plato con aceite de oliva y sal."
+        },
+        "fuentes": [
+          {
+            "medio": "BioBioChile",
+            "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/07/12/la-historia-del-emprendimiento-alimentario-apoyado-por-la-corfo-y-que-impacta-a-mas-de-25-mil-familias.shtml",
+            "fecha": "2026-07-12"
+          },
+          {
+            "medio": "ProPyme",
+            "url": "https://propyme.com/noticiaspymes/allfree-el-emprendimiento-que-nacio-de-una-necesidad-familiar-y-hoy-beneficia-a-mas-de-25-mil-familias-gracias-al-apoyo-de-corfo-metropolitano",
+            "fecha": "2026-07-07"
+          }
+        ],
+        "minutos": 2.0
+      }
+    ],
+    "startups": [
+      {
+        "id": "sta-tirant-compra-eldigesto",
+        "tipo": "historia",
+        "titulo": "Grupo Tirant compra la startup chilena elDigesto para acelerar su IA jurídica",
+        "entrada": "La multinacional editorial española sumó en noviembre la herramienta creada por el abogado Gabriel Castro, su segunda adquisición latinoamericana de tecnología legal en menos de tres meses.",
+        "cuerpo": "El 12 de noviembre de 2026, Grupo Tirant —editorial jurídica fundada en Valencia hace cinco décadas y conocida por su sello Tirant lo Blanch— anunció en Santiago y España la compra total de elDigesto, startup chilena de inteligencia artificial (IA) aplicada al derecho creada por el abogado Gabriel Castro. La operación, cuyo monto no fue divulgado, se cerró apenas dos meses después de la integración de la firma argentina elDial en septiembre.\n\n## Por qué una startup local elige vender a un incumbente\n\nelDigesto nació para resolver un problema cotidiano de los estudios jurídicos chilenos: consultar normas y fallos mediante herramientas rápidas de trabajo con respaldo documental verificable. En un mercado mediano como Chile, escalar en solitario enfrenta un doble cuello de botella: el costo comercial de convencer despacho por despacho y la necesidad de construir bibliotecas jurídicas actualizadas y libres de errores de cita. Frente al dilema de levantar sucesivas rondas de capital para armar ese acervo desde cero o integrarse a un actor consolidado, Castro optó por sumarse a un grupo con red propia.\n\n«Integrar elDigesto en el Grupo era la mejor opción», afirmó el fundador al concretarse la venta. Tirant opera en Chile desde hace más de una década, suma más de 1.200 títulos jurídicos publicados en el país y edita cerca de 200 obras al año para facultades, tribunales y oficinas legales.\n\n## El giro estratégico de las editoriales tradicionales\n\nDesde la vereda del comprador, la transacción responde a la presión que ejercen los asistentes de IA generativa generalistas sobre la investigación legal clásica. En lugar de desarrollar todas las herramientas internamente, la compañía —con más de 400 profesionales y presencia en España, Chile, Argentina, Brasil, México, Colombia, Perú, Costa Rica y El Salvador— combinó su fondo documental en Tirant Prime y su asistente Sofía con software diseñado específicamente para la práctica chilena.\n\nSegún explicó la subdirectora del grupo, Laura Barrios, el objetivo es unir ese corpus jurídico histórico con flujos de trabajo diarios que exhiban cada fuente original. Queda por definir cómo y cuándo integrará elDigesto dentro de Tirant Prime o si mantendrá su marca independiente para los clientes actuales.",
+        "imagen": {
+          "tipo": "foto_libre",
+          "archivo": "img/2026-12-13/sta-eldigesto-legaltech.jpg",
+          "credito": "EllalineSeoul / Wikimedia Commons",
+          "licencia": "CC0",
+          "alt": "Fachada neoclásica de la biblioteca de una facultad de derecho integrada dentro de un edificio moderno de vidrio."
+        },
+        "fuentes": [
+          {
+            "medio": "growclub",
+            "url": "https://growclub.io/negocios/grupo-tirant-compra-la-startup-chilena-de-ia-juridica-eldigesto",
+            "fecha": "2026-11-12"
+          },
+          {
+            "medio": "Tekios",
+            "url": "https://tekiosmag.com/2026/11/13/tras-eldial-en-argentina-grupo-tirant-compra-eldigesto-en-chile-y-suma-una-nueva-startup-de-ia-juridica/",
+            "fecha": "2026-11-13"
+          }
+        ],
+        "minutos": 2.0
+      },
+      {
+        "id": "sta-langchain-serie-c-300m",
+        "tipo": "breve",
+        "titulo": "LangChain levanta US$ 300 millones y alcanza una valoración de US$ 3.000 millones",
+        "entrada": "La firma estadounidense de infraestructura para agentes de inteligencia artificial duplicó con creces su precio respecto de la ronda previa cerrada hace un año.",
+        "cuerpo": "LangChain, compañía fundada en San Francisco por Harrison Chase y Ankush Gola para construir y monitorear agentes de inteligencia artificial (IA), cerró en noviembre una ronda Serie C —financiamiento de expansión— por US$ 300 millones que la valora en US$ 3.000 millones, frente a los US$ 1.250 millones de octubre de 2025.\n\nLa inversión fue encabezada por CapitalG junto a IVP, Sapphire Ventures, el fondo soberano singapurense GIC y DFJ Growth. Sin revelar sus ingresos actuales, la firma utilizará el capital para ampliar su plataforma comercial LangSmith —empleada por más de 7.000 organizaciones— y crecer hacia unos 850 trabajadores hacia fines de 2027. Nota de transparencia: CapitalG es el fondo de crecimiento de Alphabet, matriz de Google.",
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "MLQ.ai (con información de The Wall Street Journal)",
+            "url": "https://mlq.ai/news/langchain-raises-300-million-at-a-3-billion-valuation-in-a-round-led-by-alphabets-capitalg/",
+            "fecha": "2026-11-13"
+          },
+          {
+            "medio": "Trending Topics",
+            "url": "https://www.trendingtopics.eu/langchain-series-c-300-million-dollars/",
+            "fecha": "2026-11-14"
+          }
+        ],
+        "minutos": 0.5
+      }
+    ]
+  },
+  "para_pensar": "Cuando una empresa estatal clave acumula pérdidas y menor producción, ¿conviene priorizar la disciplina financiera cerrando o concesionando áreas deficitarias como las fundiciones, o sostener esa capacidad como activo estratégico de largo plazo?",
+  "fe_de_erratas": [],
+  "verificacion": {
+    "piezas_descartadas": 1,
+    "notas": "Publicada con retraso respecto al horario de las 08:00 Chile porque la automatización diaria aún no estaba configurada en Antigravity. Mercados cerrados el fin de semana: Dólar observado, IPSA, S&P 500 y Brent reflejan el cierre del viernes 11 de diciembre y Cobre el último dato oficial de Cochilco (jueves 10, US$ 5,57/lb); UF corresponde al valor oficial del domingo 13 ($ 41.533,99). En Emprendimiento se reemplazó Open Group por Allfree por ausencia de una segunda fuente independiente abierta; en Startups se seleccionó la chilena elDigesto conforme a la pauta dominical. En el gráfico de tasas globales, Japón, Eurozona y Reino Unido muestran los niveles esperados por el consenso esta semana."
+  }
+}

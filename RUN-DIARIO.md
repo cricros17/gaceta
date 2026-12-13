@@ -134,6 +134,7 @@ Cada pieza: `id`, `tipo` (`noticia` | `caso` | `historia` | `breve`), `titulo`, 
 ## Si algo falla
 
 - **Después de 2 intentos sin validar, o si falla commit/push: no publiques.** No subas una edición a medias ni un JSON con errores.
+- **Regla anti-silencio:** nunca quedes en silencio tras un error o atraso; si a las 08:00 Chile no se pudo publicar, avisa a Cris el motivo exacto, deja el registro en `docs/BUZON-CLAUDE.md` (si hay acceso a push) y conserva lo avanzado en un borrador o rama local sin contaminar `main`.
 - Avisa a Cris exactamente qué falló (error del validador, de git o fuente no verificable) y en qué turno quedó.
 - La web seguirá mostrando la última edición válida con su fecha visible.
 

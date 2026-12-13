@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Trayectoria esperada de la TPM en Chile">
+<rect width="800" height="450" fill="#FAFAF7"/>
+<text x="20" y="40" font-family="Newsreader, Georgia, serif" font-size="34" font-weight="600" fill="#1B2430">Trayectoria esperada de la TPM en Chile</text>
+<text x="20" y="80" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#5E6670">Mediana operadores financieros (%)</text>
+<line x1="60" x2="770" y1="370.0" y2="370.0" stroke="#DDE3DC" stroke-width="1"/>
+<line x1="60" x2="770" y1="120.0" y2="120.0" stroke="#DDE3DC" stroke-width="1"/>
+<polyline points="119.2,345.8 237.5,345.8 355.8,345.8 474.2,241.0 592.5,144.2 710.8,144.2" fill="none" stroke="#1F6F5F" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="710.8" cy="144.2" r="6" fill="#A9562B"/>
+<text x="700.8" y="130.2" text-anchor="end" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">4,75</text>
+<text x="119.2" y="331.8" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#5E6670">4,50</text>
+<text x="119.2" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Dic 26</text>
+<text x="237.5" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Ene 27</text>
+<text x="355.8" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Mar 27</text>
+<text x="474.2" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Abr 27</text>
+<text x="592.5" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Jun 27</text>
+<text x="710.8" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Dic 27</text>
+<text x="20" y="440" font-family="Public Sans, Helvetica, sans-serif" font-size="17" fill="#5E6670">Fuente: Banco Central de Chile (EOF dic. 2026)</text>
+</svg>

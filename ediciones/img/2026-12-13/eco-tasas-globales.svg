@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Tasas de referencia en el cierre de 2026">
+<rect width="800" height="450" fill="#FAFAF7"/>
+<text x="20" y="40" font-family="Newsreader, Georgia, serif" font-size="34" font-weight="600" fill="#1B2430">Tasas de referencia en el cierre de 2026</text>
+<text x="20" y="80" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#5E6670">Nivel vigente o esperado esta semana (%)</text>
+<line x1="60" x2="770" y1="370.0" y2="370.0" stroke="#DDE3DC" stroke-width="2"/>
+<line x1="60" x2="770" y1="120.0" y2="120.0" stroke="#DDE3DC" stroke-width="1"/>
+<rect x="87.0" y="286.7" width="88.0" height="83.3" fill="#1F6F5F"/>
+<text x="131.0" y="276.7" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">1,50</text>
+<rect x="229.0" y="217.2" width="88.0" height="152.8" fill="#1F6F5F"/>
+<text x="273.0" y="207.2" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">2,75</text>
+<rect x="371.0" y="133.9" width="88.0" height="236.1" fill="#1F6F5F"/>
+<text x="415.0" y="123.9" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">4,25</text>
+<rect x="513.0" y="133.9" width="88.0" height="236.1" fill="#1F6F5F"/>
+<text x="557.0" y="123.9" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">4,25</text>
+<rect x="655.0" y="120.0" width="88.0" height="250.0" fill="#A9562B"/>
+<text x="699.0" y="110.0" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">4,50</text>
+<text x="131.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Japón*</text>
+<text x="273.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Eurozona*</text>
+<text x="415.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">EE.UU.</text>
+<text x="557.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">R. Unido*</text>
+<text x="699.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">Chile</text>
+<text x="20" y="440" font-family="Public Sans, Helvetica, sans-serif" font-size="17" fill="#5E6670">Fuente: BCCh, Fed, Bloomberg y AFP (dic. 2026)</text>
+</svg>

@@ -75,7 +75,7 @@ La interfaz única entre ambos agentes es el esquema JSON de `ediciones/AAAA-MM-
 
 ## 5. Tareas programadas en Antigravity
 
-Para que Antigravity ejecute la redacción de forma automática, crea dos tareas programadas en Antigravity (usando `/schedule` o el panel de automatizaciones sobre este proyecto con el repo `cricros17/gaceta` conectado):
+Para que Antigravity ejecute la redacción de forma automática sin depender de una sesión abierta, crea dos automatizaciones en **Automations** (pestaña **Automations** en la barra lateral izquierda de Antigravity App / `antigravity.google.com`, o `/automation` en la App, sobre el proyecto con el repo `cricros17/gaceta` conectado en modo **Remote** y con permisos en **Always proceed (Turbo)** — no uses `/schedule`, ya que `/schedule` solo vive dentro de una conversación abierta):
 
 ### Tarea 1 — Insumos de la semana (domingos, 14:00 hora de Chile)
 
