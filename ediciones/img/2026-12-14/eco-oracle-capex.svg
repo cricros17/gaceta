@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Inversión de capital trimestral de Oracle">
+<rect width="800" height="450" fill="#FAFAF7"/>
+<text x="20" y="40" font-family="Newsreader, Georgia, serif" font-size="34" font-weight="600" fill="#1B2430">Inversión de capital trimestral de Oracle</text>
+<text x="20" y="80" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#5E6670">US$ miles de millones por trimestre fiscal</text>
+<line x1="60" x2="770" y1="370.0" y2="370.0" stroke="#DDE3DC" stroke-width="2"/>
+<line x1="60" x2="770" y1="120.0" y2="120.0" stroke="#DDE3DC" stroke-width="1"/>
+<rect x="87.0" y="295.4" width="88.0" height="74.6" fill="#1F6F5F"/>
+<text x="131.0" y="285.4" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">8,5</text>
+<rect x="229.0" y="264.7" width="88.0" height="105.3" fill="#1F6F5F"/>
+<text x="273.0" y="254.7" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">12,0</text>
+<rect x="371.0" y="206.8" width="88.0" height="163.2" fill="#1F6F5F"/>
+<text x="415.0" y="196.8" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">18,6</text>
+<rect x="513.0" y="225.3" width="88.0" height="144.7" fill="#1F6F5F"/>
+<text x="557.0" y="215.3" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">16,5</text>
+<rect x="655.0" y="120.0" width="88.0" height="250.0" fill="#A9562B"/>
+<text x="699.0" y="110.0" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#1B2430">28,5</text>
+<text x="131.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">1T FY26</text>
+<text x="273.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">2T FY26</text>
+<text x="415.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">3T FY26</text>
+<text x="557.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">4T FY26</text>
+<text x="699.0" y="410" text-anchor="middle" font-family="Public Sans, Helvetica, sans-serif" font-size="22" fill="#1B2430">1T FY27</text>
+<text x="20" y="440" font-family="Public Sans, Helvetica, sans-serif" font-size="17" fill="#5E6670">Fuente: Formularios 10-K y 10-Q de Oracle vía i10X (dic. 2026)</text>
+</svg>

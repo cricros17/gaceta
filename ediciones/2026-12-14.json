@@ -1,0 +1,376 @@
+{
+  "fecha": "2026-12-14",
+  "datos": [
+    {
+      "nombre": "Dólar observado",
+      "valor": 1031.2,
+      "variacion": 0.21,
+      "variacion_unidad": "%",
+      "unidad": "CLP",
+      "fecha_dato": "2026-12-14",
+      "fuente": "Banco Central de Chile",
+      "serie": [
+        1035.9,
+        1028.39,
+        1024.18,
+        1029.09,
+        1031.2
+      ]
+    },
+    {
+      "nombre": "UF",
+      "valor": 41542.0,
+      "variacion": 0.02,
+      "variacion_unidad": "%",
+      "unidad": "CLP",
+      "fecha_dato": "2026-12-14",
+      "fuente": "Banco Central de Chile / SII",
+      "serie": [
+        41509.95,
+        41517.96,
+        41525.97,
+        41533.99,
+        41542.0
+      ]
+    },
+    {
+      "nombre": "IPSA",
+      "valor": 10700.92,
+      "variacion": 0.18,
+      "variacion_unidad": "%",
+      "unidad": "pts",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Bolsa de Santiago",
+      "serie": [
+        10681.96,
+        10700.92
+      ]
+    },
+    {
+      "nombre": "Cobre",
+      "valor": 5.44,
+      "variacion": null,
+      "unidad": "US$/lb",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Cochilco (Bolsa de Metales de Londres)"
+    },
+    {
+      "nombre": "IPC",
+      "valor": 0.6,
+      "variacion": null,
+      "unidad": "% mensual",
+      "periodo": "noviembre 2026",
+      "fecha_dato": "2026-11",
+      "fuente": "INE"
+    },
+    {
+      "nombre": "TPM",
+      "valor": 4.5,
+      "variacion": 0,
+      "variacion_unidad": "pb",
+      "unidad": "%",
+      "fecha_dato": "2026-12-14",
+      "fuente": "Banco Central de Chile"
+    },
+    {
+      "nombre": "S&P 500",
+      "valor": 7066.17,
+      "variacion": 0.28,
+      "variacion_unidad": "%",
+      "unidad": "pts",
+      "fecha_dato": "2026-12-11",
+      "fuente": "Nasdaq y Macrotrends",
+      "serie": [
+        7046.57,
+        7066.17
+      ]
+    },
+    {
+      "nombre": "Brent",
+      "valor": 84.77,
+      "variacion": -6.0,
+      "variacion_unidad": "%",
+      "unidad": "US$/bbl",
+      "fecha_dato": "2026-12-11",
+      "fuente": "CruxInvestor y Commodity Board"
+    }
+  ],
+  "titular": {
+    "titulo": "Boeing inicia recorte de 2.500 empleos en plena recuperación del 737",
+    "bajada": "El fabricante notificó a casi 500 ingenieros y mecánicos en Washington mientras intenta elevar su producción de 43 a 52 aviones mensuales sin debilitar el control de calidad.",
+    "pieza_id": "org-boeing-recorte-produccion",
+    "imagen": {
+      "tipo": "ilustracion",
+      "archivo": "img/2026-12-14/titular-boeing-planta.jpg",
+      "credito": "Ilustración: La Gaceta",
+      "alt": "Ilustración arquitectónica de estilo grabado de un hangar aeronáutico moderno con el fuselaje de un avión comercial y grúas de ensamblaje sin operarios."
+    }
+  },
+  "secciones": {
+    "economia": [
+      {
+        "id": "eco-bcch-ultima-rpm-2026",
+        "tipo": "noticia",
+        "titulo": "El Banco Central define mañana la tasa ante caída prevista del PIB",
+        "entrada": "El dólar observado abrió este lunes en $ 1.031,20 y los analistas ya incorporan una contracción económica de 0,4% para 2026 antes de la última reunión monetaria del año.",
+        "cuerpo": "La tensión entre actividad débil e inflación persistente domina la antesala de la Reunión de Política Monetaria (RPM), instancia en la que el Consejo del Banco Central fija el costo del crédito interbancario, este martes 15 de diciembre a las 18:00 horas. Un día después, el miércoles 16, el instituto emisor publicará su Informe de Política Monetaria (IPoM) trimestral.\n\nLas cifras más recientes estrecharon el margen de maniobra. El Índice de Precios al Consumidor (IPC) de noviembre subió 0,6% mensual, impulsado por alzas en transporte (1,1%) y vivienda y servicios básicos (0,7%), llevando la inflación anual a 4,8% y la acumulada en el año a 5,0%, según el Instituto Nacional de Estadísticas (INE).\n\nA esa presión se sumó el frente externo. La Reserva Federal de Estados Unidos elevó su tasa de referencia en 25 puntos base (0,25 puntos porcentuales) el 9 de diciembre, hasta un rango de 4,00% a 4,25%, fortaleciendo al dólar. En Santiago, el tipo de cambio observado subió 0,21% respecto del cierre del viernes ($ 1.029,09).\n\n## Qué esperan los analistas\n\nPese al repunte inflacionario, el consenso recogido en la Encuesta de Expectativas Económicas (EEE) de diciembre —publicada el día 10 con respuestas de unos 50 economistas y ejecutivos— proyecta que el Banco Central mantendrá la Tasa de Política Monetaria (TPM) en 4,50% mañana y durante todo 2027, con un primer recorte a 4,25% recién a 35 meses.\n\nEn actividad, la mediana de la encuesta recortó la estimación del Producto Interno Bruto (PIB) de 2026 a una caída de 0,40%, con una baja de 1,5% en la inversión (formación bruta de capital fijo). Para 2027 prevé un rebote de 2,90%, con la inflación anual moderándose a 3,20% y el dólar cediendo gradualmente a $ 1.000 en dos meses y $ 950 en once meses.",
+        "minutos": 1.5,
+        "imagen": {
+          "tipo": "ilustracion",
+          "archivo": "img/2026-12-14/eco-banco-central.jpg",
+          "credito": "Ilustración: La Gaceta",
+          "alt": "Ilustración de estilo grabado de la fachada neoclásica de piedra de un banco central sudamericano con columnas y puertas de bronce."
+        },
+        "fuentes": [
+          {
+            "medio": "Banco Central de Chile",
+            "url": "https://www.bcentral.cl/",
+            "fecha": "2026-12-14"
+          },
+          {
+            "medio": "INE",
+            "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/07/%C3%ADndice-de-precios-al-consumidor-(ipc)-de-noviembre-present%C3%B3-una-variaci%C3%B3n-mensual-de-0-6",
+            "fecha": "2026-12-07"
+          },
+          {
+            "medio": "El Periodista",
+            "url": "https://www.elperiodista.cl/2026/12/encuesta-de-expectativas-economicas-del-banco-central-anticipa-caida-de-04-del-pib-a-diciembre/",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "PYME Noticias",
+            "url": "https://www.pymenoticias.com/post/chile-expectativas-economicas-pib-contraccion-dolar",
+            "fecha": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "eco-oracle-deuda-centros-datos",
+        "tipo": "noticia",
+        "titulo": "Oracle rinde cuentas hoy tras perder 60% por centros de datos",
+        "entrada": "La tecnológica estadounidense publica sus resultados trimestrales al cierre de Wall Street bajo escrutinio por la deuda y la caja que exige su expansión en inteligencia artificial.",
+        "cuerpo": "La acción de Oracle cerró el viernes en US$ 97,18, un retroceso de 60,8% desde su máximo de cierre anual de US$ 248,15 alcanzado en junio. El mercado exige respuestas hoy sobre cómo financiará el salto desde contratos firmados hasta infraestructura eléctrica y de servidores operativa.\n\nEn el papel, la demanda comercial crece con fuerza. El consenso de analistas proyecta para el segundo trimestre fiscal de 2027 (cerrado en noviembre) ingresos de unos US$ 21.320 millones a US$ 21.330 millones (+32,8% anual) y una expansión superior a 122% en su negocio de nube (OCI). La cartera contratada aún no reconocida como venta suma US$ 664.000 millones, aunque solo 13% (unos US$ 86.000 millones) se convertiría en ingresos durante los próximos doce meses.\n\n## La brecha de caja\n\nUn análisis de los reportes trimestrales ante el regulador estadounidense publicado por i10X muestra el costo de esa carrera: en los últimos cuatro trimestres, Oracle destinó US$ 75.700 millones a inversión de capital (capex), equivalente a 105% de sus ventas, acumulando un flujo de caja libre negativo de US$ 28.700 millones. Solo entre junio y agosto el capex saltó a US$ 28.500 millones.\n\nEn ese trimestre, el flujo operacional de US$ 23.100 millones incluyó US$ 11.363 millones en prepagos de clientes con componente financiero; sin ese adelanto, el déficit de caja habría alcanzado US$ 16.760 millones. A fines de agosto la firma sumaba US$ 125.000 millones en deuda antes de emitir en noviembre otros US$ 10.000 millones en bonos a tasas de entre 7,00% y 8,65% y US$ 10.000 millones en acciones a US$ 116, además de arrastrar US$ 288.000 millones en arriendos futuros de centros de datos fuera de balance. El mercado vigila el reporte tras la pausa constructiva anunciada el 9 de diciembre por la firma de nube Nscale en Virginia Occidental por falta de financiamiento.",
+        "minutos": 1.5,
+        "imagen": {
+          "tipo": "grafico",
+          "archivo": "img/2026-12-14/eco-oracle-capex.svg",
+          "credito": "Gráfico: La Gaceta con datos de formularios 10-K y 10-Q vía i10X",
+          "alt": "Gráfico de barras que muestra el alza del gasto de capital trimestral de Oracle desde US$ 8,5 mil millones en el primer trimestre fiscal de 2026 hasta US$ 28,5 mil millones en el primero de 2027."
+        },
+        "fuentes": [
+          {
+            "medio": "i10X",
+            "url": "https://i10x.ai/news/analysis-oracle-earnings-december-14-prepayments-free-cash-flow-ai-data-centers",
+            "fecha": "2026-12-13"
+          },
+          {
+            "medio": "Nasdaq / Zacks",
+            "url": "https://www.nasdaq.com/articles/oracle-stock-down-60-can-dec-14-earnings-trigger-rebound",
+            "fecha": "2026-12-11"
+          },
+          {
+            "medio": "TradingKey",
+            "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262347581-stock-orcal-orcl-ai-oci-gpu-tradingkey",
+            "fecha": "2026-12-13"
+          }
+        ]
+      },
+      {
+        "id": "eco-tankan-japon-petroleo",
+        "tipo": "breve",
+        "titulo": "La confianza industrial japonesa toca su máximo en 35 años",
+        "entrada": "El índice trimestral Tankan del Banco de Japón subió a 27 puntos este lunes, su mejor marca desde 1991 antes de la reunión monetaria semanal.",
+        "cuerpo": "La encuesta entre unas 10.000 firmas elevó la lectura de los grandes manufactureros desde 24 a 27 puntos (y de 35 a 36 en servicios), aunque la previsión a tres meses baja a 23. El dato impulsó un alza de 1,94% en el Nikkei 225, hasta 58.683,56 puntos, con la tasa japonesa en 1,25% tras dos alzas en 2026.\n\nEl optimismo resiste un yen sobre 160 por dólar y la tensión petrolera: tras caer 6,0% el viernes a US$ 84,77, el crudo Brent avanzaba cerca de 1% la mañana del lunes hacia US$ 85,68 ante nuevos incidentes en Oriente Medio mientras abre la cumbre del G20 en Miami.",
+        "minutos": 0.5,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Associated Press / KSAT",
+            "url": "https://www.ksat.com/business/2026/12/14/bank-of-japan-finds-in-tankan-report-that-businesses-are-optimistic-about-the-economy/",
+            "fecha": "2026-12-14"
+          },
+          {
+            "medio": "Newsquawk",
+            "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+            "fecha": "2026-12-14"
+          },
+          {
+            "medio": "CruxInvestor",
+            "url": "https://www.cruxinvestor.com/posts/houthi-threats-to-saudi-exports-give-non-gulf-oil-producers-pricing-power",
+            "fecha": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "organizacion": [
+      {
+        "id": "org-boeing-recorte-produccion",
+        "tipo": "caso",
+        "titulo": "Boeing recorta 2.500 puestos sin frenar la línea del 737 MAX",
+        "entrada": "Casi 500 ingenieros y operarios en Washington recibieron avisos de despido desde el 9 de diciembre, abriendo la prueba más delicada para la gestión industrial del fabricante estadounidense.",
+        "cuerpo": "Dos semanas antes de Navidad, Boeing empezó a entregar cartas de preaviso legal de despido (WARN, notificación obligatoria con 60 días de antelación en Estados Unidos) a 478 trabajadores en el estado de Washington y a seis en Oregón. Es la primera ola concreta del plan comunicado en noviembre para suprimir cerca del 5% de su división de aviones comerciales —alrededor de 2.500 empleos de una dotación cercana a 50.000 personas— mediante desvinculaciones y rotación natural.\n\nLa medida reabre una tensión estructural en la manufactura aeronáutica: cómo reducir la estructura fija tras años de pérdidas sin debilitar las áreas de ingeniería que sostienen el control de calidad y el aumento de cadencia productiva.\n\n## Quién sale y bajo qué reglas\n\nEl sindicato profesional de ingenieros y técnicos aeroespaciales (SPEEA) informó que 332 de sus afiliados recibieron notificaciones el miércoles 9 de diciembre: 326 en Washington y seis en Oregón. La mayoría trabaja en ingeniería de producción o soporte al desarrollo, con unos 250 puestos concentrados en la unidad técnica. En paralelo, el sindicato de maquinistas IAM Distrito 751 reportó 152 avisos entre el 9 y el 11 de diciembre.\n\nAunque el último día en nómina será el 12 de febrero de 2027, SPEEA precisó que se trata de una salida sin trabajo presencial inmediato para buena parte del grupo: 124 empleados dejan sus funciones esta semana y otros 157 el 18 de diciembre. La organización gremial además exigió aplicar el contrato colectivo ratificado en octubre, que obliga a desvincular primero a contratistas externos y servicios comprados en códigos laborales sindicalizados antes de despedir personal de planta.\n\n## Por qué recorta ahora\n\nLa presión financiera no cede. En la presentación de resultados de octubre, la división de aviones comerciales reportó una caída de 3% interanual en sus ingresos del tercer trimestre, pese a acumular pedidos pendientes récord por US$ 612.000 millones equivalentes a más de 6.300 aeronaves.\n\nDesde 2018 Boeing arrastra pérdidas por US$ 30.000 millones. Tras asumir la presidencia ejecutiva en 2024, Kelly Ortberg ya había anunciado un recorte global de 10% en la plantilla y el año pasado suprimió 1.422 puestos en las plantas de Everett en dos rondas. La nueva poda busca alinear los costos generales con un plan de negocios revisado mientras el flujo de caja sigue tensionado.\n\n## El dilema de calidad y ritmo\n\nEl problema operativo radica en que la fábrica aún no estabiliza su producto principal. Según estimaciones de Jefferies citadas por Reuters, en los últimos tres meses Boeing promedió 43 aviones 737 mensuales. Su meta es subir a 47 unidades por mes a comienzos de 2027 y alcanzar 52 en el segundo semestre, lo que exige certificar e incorporar la línea norte de Everett, además de destrabar cuellos de botella en la fabricación de alas en Renton y fuselajes en Wichita, Kansas.\n\nAl mismo tiempo, el fabricante opera bajo estrecha vigilancia regulatoria tras los accidentes fatales de 2018 y 2019 (346 fallecidos) y el desprendimiento de un panel de puerta en un 737-9 MAX de Alaska Airlines en enero de 2024. La Administración Federal de Aviación (FAA) recién devolvió en 2026 a Boeing la facultad de emitir certificados de aeronavegabilidad para el 737 MAX, manteniendo auditorías continuas sobre el sistema de calidad. A ello se sumó esta semana la confirmación de que una solución de GE Aerospace para sellos del motor GE9X no superó las pruebas de validación, amenazando con retrasar aún más el programa 777X.\n\n## Cómo intenta proteger la fábrica\n\nPara evitar que la reducción de personal golpee la línea de montaje, la compañía aseguró en un comunicado que «mantenemos el equipo de producción y apoyo para cumplir nuestros aumentos de tasa» y comprometió beneficios de transición y recolocación laboral para los afectados. Sin embargo, los analistas industriales observan que en aeronáutica la frontera entre soporte administrativo e ingeniería de piso suele ser difusa: retirar técnicos experimentados de desarrollo y producción puede ahorrar salarios hoy a costa de retrasar la certificación de la línea de Everett o multiplicar reprocesos en 2027.\n\nEl impacto inmediato recae sobre los proveedores y las aerolíneas que esperan entregas atrasadas del 737 MAX y del 777X. Si la firma logra sostener la subida hacia 47 aviones mensuales el próximo trimestre sin incidentes de inspección, validará su ajuste quirúrgico; si las demoras en alas y fuselajes persisten tras perder casi 500 especialistas en el Pacífico Noroeste, el ahorro laboral habrá estrechado el margen técnico cuando más lo necesitaba.",
+        "minutos": 4.0,
+        "imagen": {
+          "tipo": "grafico",
+          "archivo": "img/2026-12-14/org-boeing-737-ritmo.svg",
+          "credito": "Gráfico: La Gaceta con datos de Jefferies/Reuters y Boeing",
+          "alt": "Gráfico de barras que compara la producción mensual reciente del Boeing 737 (43 unidades) con las metas de inicio de 2027 (47) y del segundo semestre de 2027 (52)."
+        },
+        "fuentes": [
+          {
+            "medio": "KING 5",
+            "url": "https://www.king5.com/article/tech/science/aerospace/boeing-lays-off-500-washington-workers-struggles-to-ramp-up-737-max-production/281-f90cc5e4-4da9-4d8e-baa3-d88dd2d2b15d",
+            "fecha": "2026-12-10"
+          },
+          {
+            "medio": "The Daily Herald",
+            "url": "https://www.heraldnet.com/2026/12/09/boeing-to-lay-off-hundreds-in-commercial-airplanes-division/",
+            "fecha": "2026-12-09"
+          },
+          {
+            "medio": "Newsquawk",
+            "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---14th-december-2026",
+            "fecha": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "org-rio-tinto-venta-boratos",
+        "tipo": "noticia",
+        "titulo": "Rio Tinto vende control de boratos para priorizar cobre y hierro",
+        "entrada": "La minera angloaustraliana acordó transferir el 60% de su división de boratos por un valor empresa de US$ 1.700 millones y vender activos de infraestructura por más de US$ 6.000 millones.",
+        "cuerpo": "La reorganización de portafolio busca concentrar capital, deuda y foco gerencial en hierro y cobre. En su jornada para inversionistas celebrada este lunes, Rio Tinto informó principios de acuerdo para ceder el 60% de su negocio de boratos a Freedom Borates —sociedad estadounidense formada por fondos de Orion Resource Partners y el grupo Ciner—, conservando el 40% restante de la propiedad.\n\nAl explicar la decisión ante los analistas, el director comercial de la minera, Bold Baatar, subrayó que «esto también refleja nuestro enfoque disciplinado hacia la gestión del portafolio». En paralelo, la compañía pactó ventas de infraestructura energética vinculada a sus operaciones de mineral de hierro en Australia a IFM Investors por US$ 3.500 millones y de activos eléctricos en Canadá a Global Infrastructure Partners (de BlackRock) por US$ 2.500 millones.\n\n## Meta en cobre y ahorros\n\nLa firma ratificó que superó su meta anual de US$ 1.800 millones en ahorros anualizados de costos durante 2026 y proyecta recortar otros US$ 1.000 millones durante 2027. En cobre, prevé cerrar este año en la parte alta de su rango de 800.000 a 870.000 toneladas métricas y acelerar el próximo ejercicio hasta entre 890.000 y 980.000 toneladas, impulsada por el despliegue subterráneo de la mina Oyu Tolgoi, en Mongolia.",
+        "minutos": 1.0,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Alliance News / Morningstar",
+            "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797233534229618300/rio-tinto-sells-majority-of-borates-business-confirms-2026-outlook",
+            "fecha": "2026-12-13"
+          },
+          {
+            "medio": "Newsquawk",
+            "url": "https://www.newsquawk.com/headlines/rio-tinto-rio-at-sees-2026-copper-output-near-top-of-guidance-range-and-productivity-gains-to-exceed-aud-18bn",
+            "fecha": "2026-12-13"
+          }
+        ]
+      }
+    ],
+    "emprendimiento": [
+      {
+        "id": "emp-monarch-automatizacion-macul",
+        "tipo": "historia",
+        "titulo": "Monarch automatizó en Macul cuando la industria textil cerraba plantas",
+        "entrada": "La empresa familiar fundada en 1937 produce más de 14 millones de prendas anuales en Chile tras invertir en maquinaria automatizada, fibras de cobre y un gobierno corporativo abierto.",
+        "cuerpo": "Mientras la mayoría de las textileras chilenas desmanteló sus fábricas para transformarse en importadoras frente a la competencia asiática, Monarch tomó el camino opuesto en su planta de Macul, Región Metropolitana. En 2019 ejecutó una inversión de US$ 14 millones para incorporar 200 máquinas de última tecnología, capaces de fabricar un millón de prendas mensuales y sumar 400 puestos a los 1.200 que ya mantenía entonces, bajo la presidencia de Aldo Magnasco.\n\nNo era la primera vez que la firma defendía la manufactura local en una coyuntura adversa. En la década de 1980, cuando el tipo de cambio bajo abarataba las importaciones desde Corea del Sur, la familia decidió modernizar equipos y mantuvo en planilla durante más de seis meses a sobre 80 trabajadores sin producción activa, optando por conservar su capital técnico para el repunte posterior.\n\n## Diferenciación en fibra y planta propia\n\nCon casi nueve décadas de trayectoria —siendo una empresa familiar consolidada y no una startup reciente—, la compañía entendió que no podía competir por precio contra las grandes tiendas ni las importaciones chinas. Por ello enfocó su ingeniería textil en el valor agregado: desarrolló calcetines con hilos de cobre y de bambú, además de nuevos formatos de prenda.\n\nEse músculo fabril le permitió responder durante la pandemia de 2020, cuando la demanda tradicional se detuvo: lanzó mascarillas con fibra de cobre fabricadas en Chile y destinó el 50% de esa producción al sector público, hospitales y Carabineros prácticamente al costo para sostener el empleo. Según expuso en septiembre de 2025 su gerente comercial, Alejandro Magnasco, en la Universidad de Valparaíso, la operación actual supera los 14 millones de prendas al año, abastece más de 70 tiendas propias y 800 puntos de venta, y da empleo directo a más de 1.000 personas y a otras 2.000 de manera indirecta.\n\n## Cuarta generación y directorio externo\n\nLa continuidad del negocio obligó a revisar tanto la tienda física como la mesa familiar. En 2023 la firma redefinió todas sus marcas y en 2024 rediseñó sus locales para hacer los pasillos más abiertos e incorporar tótems de autoatención, mientras avanza en la integración de herramientas de inteligencia artificial en sus procesos.\n\nEl cambio más profundo ocurrió en la estructura de mando. Al llegar a la cuarta generación con una propiedad más atomizada entre herederos, la familia profesionalizó el control estratégico. «Nuestro directorio lo integra un cincuenta por ciento de personas externas», detalló Alejandro Magnasco. Esa apertura busca evitar el conformismo interno en una industria expuesta a cambios rápidos de costos y consumo, combinando disciplina industrial local con gestión comercial moderna.",
+        "minutos": 2.5,
+        "imagen": {
+          "tipo": "ilustracion",
+          "archivo": "img/2026-12-14/emp-textil-planta.jpg",
+          "credito": "Ilustración: La Gaceta",
+          "alt": "Ilustración de estilo grabado de máquinas tejedoras circulares automatizadas y bobinas de hilo en una planta textil moderna sin operarios."
+        },
+        "fuentes": [
+          {
+            "medio": "Universidad de Valparaíso",
+            "url": "https://www.uv.cl/archivo-noticias-uv/28269-gerente-comercial-de-monarch-destaco-que-una-forma-importante-de-aportar-al-pais-es-dar-trabajo-de-calidad-y-con-perspectivas-de-crecimiento",
+            "fecha": "2025-09-03"
+          },
+          {
+            "medio": "BioBioChile",
+            "url": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2019/03/21/monarch-tendra-la-planta-textil-mas-moderna-de-sudamerica-generara-400-puestos-de-trabajo.shtml",
+            "fecha": "2019-03-21"
+          },
+          {
+            "medio": "Radio Infinita",
+            "url": "https://www.infinita.cl/podcasts/mas-que-un-pitch-podcast/2025/07/01/monarch-la-logica-siempre-fue-hacer-productos-de-calidad-en-chile.html",
+            "fecha": "2025-07-01"
+          }
+        ]
+      },
+      {
+        "id": "emp-befun-eventos-europa",
+        "tipo": "breve",
+        "titulo": "BeFun factura US$ 15 millones en eventos y abre en Madrid",
+        "entrada": "La productora chilena fundada por Tomás y Gonzalo Carrasco duplicará su meta a US$ 30 millones en 2027 con nuevas oficinas europeas.",
+        "cuerpo": "Surgida en 2017 tras invertir US$ 1 millón en Lego Fun Fest en Santiago, BeFun facturó US$ 15 millones en 2026 con 15 eventos en centros comerciales, según explicó Tomás Carrasco a Forbes Chile. Cerca del 40% de sus ingresos proviene de merchandising y gastronomía.\n\nCon más de 2,5 millones de visitantes en 12 países —donde Brasil y México concentran 60% de las ventas—, la empresa abrirá sede en Madrid y prepara su exhibición de la NBA en Argentina antes de llevarla a Chile a fines de 2027.",
+        "minutos": 0.5,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "Forbes Chile",
+            "url": "https://forbes.cl/negocios/2026-12-11/de-lego-a-la-nba-esta-empresa-chilena-ha-logrado-abrirse-paso-en-el-entretenimiento-inmersivo-y-prepara-su-llegada-a-europa/",
+            "fecha": "2026-12-11"
+          },
+          {
+            "medio": "Bulb! Magazine",
+            "url": "https://bulb.cl/entrevistas/entrevista-a-tomas-carrasco-ceo-y-fundador-de-befun/",
+            "fecha": "2026-06-15"
+          }
+        ]
+      }
+    ],
+    "startups": [
+      {
+        "id": "sta-vambe-expansion-brasil",
+        "tipo": "historia",
+        "titulo": "Vambe acelera en Brasil pese a tardar el doble en implementar",
+        "entrada": "La startup chilena de agentes comerciales con IA proyecta cerrar 2026 con US$ 20 millones en ingresos recurrentes anuales y busca convertir a São Paulo en su futuro centro de operaciones.",
+        "cuerpo": "Poner en marcha a un nuevo cliente empresarial en Brasil le toma a Vambe un promedio de 40 días, más del doble que los 18 días que requiere en Chile. Lejos de frenar su despliegue, la firma chilena decidió concentrar allí los recursos de la Serie A (primera ronda institucional de capital de riesgo) por US$ 14 millones que levantó en diciembre de 2025 con liderazgo del fondo brasileño Monashees, junto a Cathay Latam, Atlantico y Tekton Ventures.\n\nFundada en 2023 por los ingenieros de la Universidad Católica Nicolás Camhi (director ejecutivo), Matías Pérez Pefaur (director de inteligencia artificial) y Diego Chahuán (director técnico), la empresa partió ofreciendo software de cobranza y en 2024 dio un giro hacia agentes conversacionales con IA para gestionar marketing, ventas y posventa.\n\n## Escala regional y costo de entrada\n\nLa tracción en Hispanoamérica respalda la ofensiva: durante el primer semestre de 2026 cuadruplicó sus nuevas ventas mensuales, superó los US$ 11 millones en ingresos recurrentes anuales (ARR, facturación anualizada por suscripciones) hacia agosto y proyecta cerrar el año en US$ 20 millones, con un equipo que pasó de 22 a cerca de 200 trabajadores repartidos entre Chile, México y Brasil.\n\nEn el mercado brasileño, donde desembarcó hace seis meses con oficinas en São Paulo bajo la gerencia local de Luiza Batista, la empresa apunta a firmas medianas que facturan entre US$ 8,5 millones y US$ 34 millones anuales en seguros, finanzas, automotoras, belleza y salud, además de explorar el mercado de mascotas. «Hoy buscan soluciones capaces de generar resultados concretos para el negocio», explicó Camhi al detallar la demanda corporativa.\n\n## Disciplina de caja e integraciones\n\nEl salto a Brasil obliga a adaptar la arquitectura técnica. Para recortar el plazo de 40 días en la puesta en marcha, Vambe suma a sus más de 100 integraciones nativas —como HubSpot, Salesforce, Shopify y Nuvemshop— conexiones específicas con herramientas locales como RD Station.\n\nAl mismo tiempo, la startup impuso una regla comercial estricta: no realiza pruebas piloto gratuitas. Todo cliente que evalúa la plataforma paga desde el primer día para proteger los márgenes mientras busca alcanzar al menos 100 implementaciones en Brasil a mediados de 2027, sobre una base regional que ya suma más de 2.500 despliegues, 500.000 citas agendadas y 60 millones de conversaciones procesadas.",
+        "minutos": 2.0,
+        "imagen": {
+          "tipo": "ilustracion",
+          "archivo": "img/2026-12-14/sta-vambe-saopaulo.jpg",
+          "credito": "Ilustración: La Gaceta",
+          "alt": "Ilustración arquitectónica de estilo grabado del puente atirantado sobre el río Pinheiros y los rascacielos del distrito financiero de São Paulo al amanecer."
+        },
+        "fuentes": [
+          {
+            "medio": "Startups.com.br",
+            "url": "https://startups.com.br/negocios/apos-captar-us-14m-vambe-quer-fazer-do-brasil-seu-principal-mercado/",
+            "fecha": "2026-11-18"
+          },
+          {
+            "medio": "The Startup Journal",
+            "url": "https://www.startupjournal.io/article/vambe-brasil-mercado-principal-20-millones-arr-agentes-ia-ventas",
+            "fecha": "2026-11-20"
+          },
+          {
+            "medio": "The Clinic",
+            "url": "https://www.theclinic.cl/2026/08/21/startup-chilena-vambe-continua-con-su-acelerado-crecimiento-y-proyecta-superar-los-us2-millones-en-nuevas-ventas-mensuales-durante-el-tercer-trimestre/",
+            "fecha": "2026-08-21"
+          }
+        ]
+      },
+      {
+        "id": "sta-karman-enfriamiento-ia",
+        "tipo": "breve",
+        "titulo": "Karman capta US$ 320 millones para enfriar centros de datos sin agua",
+        "entrada": "La startup estadounidense alcanzó una valoración de US$ 1.600 millones para fabricar unidades térmicas sin agua basadas en propulsión espacial.",
+        "cuerpo": "Creada hace dos años en Los Ángeles por exingenieros de SpaceX, Rocket Lab y Tesla, Karman Industries cerró el 11 de diciembre una Serie B (segunda gran ronda institucional) de US$ 320 millones coliderada por Interlagos y Riot Ventures, con Vertiv, Microsoft, Google y Jane Street. (Nota de transparencia: Google participa como inversionista minoritario en esta ronda).\n\nCada unidad de 10 megavatios opera con dióxido de carbono supercrítico y reemplaza cinco enfriadores tradicionales usando 80% menos espacio y más de 10% menos electricidad; con demanda superior a 3 gigavatios, financiará su planta Gigawerx-1 en California para despachar en 2027.",
+        "minutos": 0.5,
+        "imagen": null,
+        "fuentes": [
+          {
+            "medio": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+            "fecha": "2026-12-11"
+          },
+          {
+            "medio": "GlobeNewswire (Karman Industries)",
+            "url": "https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html",
+            "fecha": "2026-12-11"
+          }
+        ]
+      }
+    ]
+  },
+  "para_pensar": "Cuando un fabricante industrial arrastra pérdidas acumuladas y cuellos de botella en su línea principal, ¿conviene recortar ingenieros y técnicos de soporte para aliviar la caja de corto plazo, o blindar todo el equipo técnico aunque eso retrase el ajuste financiero?",
+  "fe_de_erratas": [
+    "En la edición del 13 de diciembre informamos que el IPSA cerró el viernes 11 en 10.718,40 puntos (+0,34%); según el boletín oficial de cierre de la Bolsa de Santiago, el MSCI IPSA terminó en 10.700,92 puntos (+0,18%)."
+  ],
+  "verificacion": {
+    "piezas_descartadas": 0,
+    "notas": "Publicada con retraso respecto al horario de las 08:00 Chile porque git push devolvió HTTP 403 durante la corrida automática de las 07:07; reintentada y publicada en la tarde. Indicadores de cierre al viernes 11 de diciembre para IPSA (MSCI IPSA oficial Bolsa de Santiago), Cobre (Cochilco LME viernes 11), S&P 500 y Brent por horario previo a la apertura local y estadounidense del lunes 14; Dólar observado ($ 1.031,20), UF ($ 41.542,00) y TPM (4,50%) corresponden a datos oficiales vigentes al 14 de diciembre del Banco Central de Chile. IPC de noviembre (0,6% mensual) según INE. Grupo Textil Monarch y BeFun verificados con fuentes abiertas independientes de 2019–2026; nota de transparencia añadida en Karman Industries por participación minoritaria de Google."
+  }
+}
